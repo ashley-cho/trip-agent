@@ -1,0 +1,1713 @@
+{
+  "id": "washington-dc",
+  "name": "Washington DC: Alexandria, Annapolis, Harpers Ferry",
+  "provenance": "researched",
+  "places": 73,
+  "cities": 4,
+  "pack": {
+    "cities": [
+      {
+        "id": "washington-dc-washington",
+        "lat": 38.8925,
+        "lng": -77.0233,
+        "base": "Penn Quarter: the Mall, the Archives and the Portrait Gallery on foot, Zaytinya and Oyamel round the corner, and Metro everywhere else.",
+        "name": "Washington",
+        "scale": "walkable",
+        "maxNights": 4,
+        "minNights": 3,
+        "nightlyUsd": 250,
+        "destinationId": "washington-dc"
+      },
+      {
+        "id": "washington-dc-alexandria",
+        "lat": 38.8056,
+        "lng": -77.0436,
+        "base": "Old Town, between King Street and the waterfront: the house museums are a few blocks apart and King St-Old Town Metro is 20 minutes to the Mall.",
+        "name": "Alexandria",
+        "scale": "walkable",
+        "maxNights": 2,
+        "minNights": 1,
+        "nightlyUsd": 140,
+        "transitMode": "train",
+        "destinationId": "washington-dc",
+        "transitFromHubMin": 20,
+        "transitFromHubUsd": 2.25
+      },
+      {
+        "id": "washington-dc-annapolis",
+        "lat": 38.9786,
+        "lng": -76.4911,
+        "base": "The historic district between City Dock and State Circle, where everything is walkable, the Naval Academy included.",
+        "name": "Annapolis",
+        "scale": "walkable",
+        "maxNights": 2,
+        "minNights": 1,
+        "nightlyUsd": 140,
+        "transitMode": "bus",
+        "destinationId": "washington-dc",
+        "transitFromHubMin": 50,
+        "transitFromHubUsd": 12
+      },
+      {
+        "id": "washington-dc-harpersferry",
+        "lat": 39.323,
+        "lng": -77.7296,
+        "base": "The Lower Town or Bolivar to walk into the park; Charles Town or Brunswick for cheaper chains. Antietam and Frederick need a car.",
+        "name": "Harpers Ferry",
+        "scale": "driving",
+        "maxNights": 2,
+        "minNights": 1,
+        "nightlyUsd": 110,
+        "transitMode": "train",
+        "destinationId": "washington-dc",
+        "transitFromHubMin": 84,
+        "transitFromHubUsd": 13
+      }
+    ],
+    "places": [
+      {
+        "id": "washington-dc-was-zaytinya",
+        "lat": 38.8985,
+        "lng": -77.0238,
+        "kind": "meal",
+        "name": "Zaytinya",
+        "note": "José Andrés mezze, Michelin Bib Gourmand 2025. Order the spread, the falafel and the shrimp, about $45 before drinks. Fri to 23:00, Sat 11:00 to 23:00.",
+        "tags": [
+          "food"
+        ],
+        "opens": "11:30",
+        "cityId": "washington-dc-washington",
+        "closes": "22:00",
+        "costUsd": 45,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Penn Quarter, 701 9th St NW"
+      },
+      {
+        "id": "washington-dc-was-oyamel",
+        "lat": 38.8949,
+        "lng": -77.0218,
+        "kind": "meal",
+        "name": "Oyamel",
+        "note": "Mexican small plates and a ceviche bar, Bib Gourmand. A three-taco kit and one plate is about $31. Fri to 23:00, Sat 11:00 to 23:00, Sun 11:00 to 22:00.",
+        "tags": [
+          "food"
+        ],
+        "opens": "11:30",
+        "cityId": "washington-dc-washington",
+        "closes": "22:00",
+        "costUsd": 31,
+        "bestTime": "midday",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 80,
+        "neighborhood": "Penn Quarter, 401 7th St NW"
+      },
+      {
+        "id": "washington-dc-was-red-hen",
+        "lat": 38.9149,
+        "lng": -77.0123,
+        "kind": "meal",
+        "name": "The Red Hen",
+        "note": "Bib Gourmand and on the Washingtonian 100 Very Best for 2026. Order the mezzi rigatoni with fennel sausage and the arancini, about $42. Usually booked; the bar takes walk-ins. Fri to Sun from 17:00.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "17:30",
+        "cityId": "washington-dc-washington",
+        "closes": "22:00",
+        "costUsd": 42,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 100,
+        "neighborhood": "Bloomingdale, 1822 1st St NW"
+      },
+      {
+        "id": "washington-dc-was-old-ebbitt",
+        "lat": 38.8979,
+        "lng": -77.0332,
+        "kind": "meal",
+        "name": "Old Ebbitt Grill",
+        "note": "The saloon that traces to 1856, a block from the White House. Meatloaf or fish and chips at $26.99. Weekdays from 08:00, weekends from 09:00, open to 02:00; book.",
+        "tags": [
+          "food",
+          "history"
+        ],
+        "opens": "09:00",
+        "cityId": "washington-dc-washington",
+        "closes": "02:00",
+        "costUsd": 27,
+        "bestTime": "evening",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "By the White House, 675 15th St NW"
+      },
+      {
+        "id": "washington-dc-was-round-robin",
+        "lat": 38.8967,
+        "lng": -77.0322,
+        "kind": "drink",
+        "name": "Round Robin Bar (Willard)",
+        "note": "The bar of the Willard, a hotel on this site since 1847 and in this building since 1901. Have the $26 mint julep. Fri and Sat 13:00 to 01:00, Sun 13:00 to midnight.",
+        "tags": [
+          "nightlife",
+          "history"
+        ],
+        "opens": "16:00",
+        "cityId": "washington-dc-washington",
+        "closes": "00:00",
+        "costUsd": 26,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Willard InterContinental, Pennsylvania Ave"
+      },
+      {
+        "id": "washington-dc-was-off-the-record",
+        "lat": 38.9004,
+        "lng": -77.037,
+        "kind": "drink",
+        "name": "Off the Record (Hay-Adams)",
+        "note": "The basement bar of the 1928 Hay-Adams, across from the White House. The house Old Fashioned is $30. Hours vary, check.",
+        "tags": [
+          "nightlife",
+          "history"
+        ],
+        "cityId": "washington-dc-washington",
+        "costUsd": 30,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Lafayette Square, 800 16th St NW"
+      },
+      {
+        "id": "washington-dc-was-capitol",
+        "lat": 38.8897,
+        "lng": -77.0089,
+        "kind": "sight",
+        "name": "United States Capitol",
+        "note": "Free. Congress's building; see the Rotunda on the tour. Tour passes open 90 days ahead at visitthecapitol.gov or through your member of Congress, same-day passes are few. Closed Sunday. Allow 2.5 hours, go in the morning.",
+        "tags": [
+          "history",
+          "architecture",
+          "iconic"
+        ],
+        "opens": "08:30",
+        "cityId": "washington-dc-washington",
+        "closes": "16:30",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [
+          0
+        ],
+        "durationMin": 150,
+        "neighborhood": "Capitol Hill"
+      },
+      {
+        "id": "washington-dc-was-library-of-congress",
+        "lat": 38.8888,
+        "lng": -77.0045,
+        "kind": "sight",
+        "name": "Library of Congress, Jefferson Building",
+        "note": "Free, the national library in its 19th century building. Timed pass needed, released 30 days ahead, same-day ones at 09:00. Closed Sunday and Monday. Thursday runs to 20:00, the best time to go.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "opens": "10:00",
+        "cityId": "washington-dc-washington",
+        "closes": "17:00",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [
+          0,
+          1
+        ],
+        "durationMin": 75,
+        "neighborhood": "Capitol Hill"
+      },
+      {
+        "id": "washington-dc-was-supreme-court",
+        "lat": 38.8908,
+        "lng": -77.0044,
+        "kind": "sight",
+        "name": "Supreme Court",
+        "note": "Free, no tickets: where Brown v. Board was decided. Weekdays only. On argument days it is shut except for oral argument seating, which is the thing to see if the court is sitting. 45 minutes.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "opens": "09:00",
+        "cityId": "washington-dc-washington",
+        "closes": "15:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [
+          0,
+          6
+        ],
+        "durationMin": 45,
+        "neighborhood": "Capitol Hill"
+      },
+      {
+        "id": "washington-dc-was-washington-monument",
+        "lat": 38.8897,
+        "lng": -77.0358,
+        "kind": "sight",
+        "name": "Washington Monument",
+        "note": "The one high view in the city, over the whole Mall. $1 timed tickets open 30 days ahead at 10:00; free walk-up window at 08:45. Shut one day in the first week of each month. Hours vary, check.",
+        "tags": [
+          "history",
+          "viewpoint",
+          "iconic"
+        ],
+        "cityId": "washington-dc-washington",
+        "costUsd": 1,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "National Mall"
+      },
+      {
+        "id": "washington-dc-was-lincoln-memorial",
+        "lat": 38.8892,
+        "lng": -77.05,
+        "kind": "sight",
+        "name": "Lincoln Memorial",
+        "note": "Free and open-air; King gave the 1963 March on Washington speech from these steps. The new Undercroft needs a $1 timed ticket, 30 days ahead. Look down the Reflecting Pool at dusk or early morning.",
+        "tags": [
+          "history",
+          "iconic"
+        ],
+        "cityId": "washington-dc-washington",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "West Potomac Park"
+      },
+      {
+        "id": "washington-dc-was-jefferson-memorial",
+        "lat": 38.8811,
+        "lng": -77.0369,
+        "kind": "sight",
+        "name": "Thomas Jefferson Memorial",
+        "note": "Free memorial to the author of the Declaration, on the Tidal Basin. Walk the basin round in the late afternoon; at cherry blossom time it is packed.",
+        "tags": [
+          "history",
+          "walk"
+        ],
+        "cityId": "washington-dc-washington",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 40,
+        "neighborhood": "Tidal Basin"
+      },
+      {
+        "id": "washington-dc-was-vietnam-memorial",
+        "lat": 38.8908,
+        "lng": -77.0472,
+        "kind": "sight",
+        "name": "Vietnam Veterans Memorial",
+        "note": "Free, open-air: the wall of the names of the Vietnam dead, next to the Lincoln Memorial. Walk its full length. Half an hour, best in the morning.",
+        "tags": [
+          "history"
+        ],
+        "cityId": "washington-dc-washington",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "National Mall"
+      },
+      {
+        "id": "washington-dc-was-korean-memorial",
+        "lat": 38.8878,
+        "lng": -77.0472,
+        "kind": "sight",
+        "name": "Korean War Veterans Memorial",
+        "note": "Free memorial to the 1950-53 war, across the Reflecting Pool from the Vietnam wall. Come after dark for the soldier statues. 25 minutes.",
+        "tags": [
+          "history"
+        ],
+        "cityId": "washington-dc-washington",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 25,
+        "neighborhood": "National Mall"
+      },
+      {
+        "id": "washington-dc-was-national-archives",
+        "lat": 38.8925,
+        "lng": -77.0233,
+        "kind": "museum",
+        "name": "National Archives Museum",
+        "note": "Free. Open daily; reservations optional. Head for the Rotunda, and be there at 10:00 before the line builds. 75 minutes.",
+        "tags": [
+          "history",
+          "museum"
+        ],
+        "opens": "10:00",
+        "cityId": "washington-dc-washington",
+        "closes": "17:30",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Penn Quarter / Mall"
+      },
+      {
+        "id": "washington-dc-was-nmaahc",
+        "lat": 38.8911,
+        "lng": -77.0328,
+        "kind": "museum",
+        "name": "National Museum of African American History and Culture",
+        "note": "Free; the national museum of Black American history, slavery to now. Free timed pass always on weekends and before 13:00 March to August; weekday walk-ups otherwise. Mon from 12:00. Allow 3.5 hours.",
+        "tags": [
+          "history",
+          "museum"
+        ],
+        "opens": "10:00",
+        "cityId": "washington-dc-washington",
+        "closes": "17:30",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 210,
+        "neighborhood": "National Mall"
+      },
+      {
+        "id": "washington-dc-was-american-history",
+        "lat": 38.8911,
+        "lng": -77.03,
+        "kind": "museum",
+        "name": "National Museum of American History",
+        "note": "Free. The Star-Spangled Banner, the flag that inspired the anthem, is on the 2nd floor centre. Daily except Dec 25; go at opening. 2.5 hours.",
+        "tags": [
+          "history",
+          "museum"
+        ],
+        "opens": "10:00",
+        "cityId": "washington-dc-washington",
+        "closes": "17:30",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 150,
+        "neighborhood": "National Mall"
+      },
+      {
+        "id": "washington-dc-was-natural-history",
+        "lat": 38.8914,
+        "lng": -77.0258,
+        "kind": "museum",
+        "name": "National Museum of Natural History",
+        "note": "Free; the big family natural history collection. Crowded with school groups, so be there at 10:00. Daily except Dec 25. Two hours.",
+        "tags": [
+          "museum",
+          "nature"
+        ],
+        "opens": "10:00",
+        "cityId": "washington-dc-washington",
+        "closes": "17:30",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 120,
+        "neighborhood": "National Mall"
+      },
+      {
+        "id": "washington-dc-was-air-and-space",
+        "lat": 38.8883,
+        "lng": -77.02,
+        "kind": "museum",
+        "name": "National Air and Space Museum",
+        "note": "Free; the national aviation and spaceflight collection, with the last renovated galleries due to reopen by July 2026. Free timed pass needed, released about a month ahead, same-day at 08:30. Go on a weekday.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "10:00",
+        "cityId": "washington-dc-washington",
+        "closes": "17:30",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 150,
+        "neighborhood": "National Mall"
+      },
+      {
+        "id": "washington-dc-was-national-gallery",
+        "lat": 38.8914,
+        "lng": -77.02,
+        "kind": "museum",
+        "name": "National Gallery of Art",
+        "note": "Free, the national art collection in two buildings and a sculpture garden. Do the East Building for modern. Closed Dec 25 and Jan 1. 2.5 hours, an afternoon.",
+        "tags": [
+          "art",
+          "museum"
+        ],
+        "opens": "10:00",
+        "cityId": "washington-dc-washington",
+        "closes": "17:00",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 150,
+        "neighborhood": "National Mall"
+      },
+      {
+        "id": "washington-dc-was-portrait-gallery",
+        "lat": 38.8978,
+        "lng": -77.0231,
+        "kind": "museum",
+        "name": "National Portrait Gallery",
+        "note": "Free; American history told through faces. Opens 11:30 and runs to 19:00 daily, so it is the museum for after 17:00 when the Mall shuts. 90 minutes.",
+        "tags": [
+          "art",
+          "history",
+          "museum"
+        ],
+        "opens": "11:30",
+        "cityId": "washington-dc-washington",
+        "closes": "19:00",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Penn Quarter"
+      },
+      {
+        "id": "washington-dc-was-freer",
+        "lat": 38.8881,
+        "lng": -77.0278,
+        "kind": "museum",
+        "name": "Freer Gallery (National Museum of Asian Art)",
+        "note": "Free; the Smithsonian's Asian art, and the quiet one on the Mall when the neighbours are full. 75 minutes at midday.",
+        "tags": [
+          "art",
+          "museum"
+        ],
+        "opens": "10:00",
+        "cityId": "washington-dc-washington",
+        "closes": "17:30",
+        "costUsd": 0,
+        "bestTime": "midday",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "National Mall"
+      },
+      {
+        "id": "washington-dc-was-holocaust-museum",
+        "lat": 38.8867,
+        "lng": -77.0325,
+        "kind": "museum",
+        "name": "United States Holocaust Memorial Museum",
+        "note": "The national record of the Holocaust. Entry is free; the online timed pass for the Permanent Exhibition is $1 and needed March to August, so check by date. Allow three hours from opening.",
+        "tags": [
+          "history",
+          "museum"
+        ],
+        "opens": "10:00",
+        "cityId": "washington-dc-washington",
+        "closes": "17:30",
+        "costUsd": 1,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 180,
+        "neighborhood": "Southwest, by the Mall"
+      },
+      {
+        "id": "washington-dc-was-fords-theatre",
+        "lat": 38.8964,
+        "lng": -77.0261,
+        "kind": "museum",
+        "name": "Ford's Theatre",
+        "note": "Where Lincoln was shot in 1865; the Petersen House is across the street. $5 booked online, free at the box office same day, entries every half hour. Shut Thanksgiving, Dec 25 and some rehearsal days. Two hours.",
+        "tags": [
+          "history",
+          "museum"
+        ],
+        "opens": "09:00",
+        "cityId": "washington-dc-washington",
+        "closes": "16:00",
+        "costUsd": 5,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 120,
+        "neighborhood": "Penn Quarter"
+      },
+      {
+        "id": "washington-dc-was-national-cathedral",
+        "lat": 38.9306,
+        "lng": -77.0708,
+        "kind": "sight",
+        "name": "Washington National Cathedral",
+        "note": "The national cathedral, on a hill above the city. $15 self-guided, $20 guided. 10:00 to 17:00 weekdays; weekend hours vary, check. The gardens are open dawn to dusk. 90 minutes.",
+        "tags": [
+          "church",
+          "architecture"
+        ],
+        "opens": "10:00",
+        "cityId": "washington-dc-washington",
+        "closes": "17:00",
+        "costUsd": 15,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Northwest, Wisconsin Ave"
+      },
+      {
+        "id": "washington-dc-was-arlington-cemetery",
+        "lat": 38.8792,
+        "lng": -77.0722,
+        "kind": "sight",
+        "name": "Arlington National Cemetery",
+        "note": "Free; the national military cemetery. See the guard change at the Tomb of the Unknown (hourly in winter, half-hourly in summer) and Arlington House, free, 09:30 to 16:30. Long walks, little shade.",
+        "tags": [
+          "history",
+          "walk"
+        ],
+        "opens": "08:00",
+        "cityId": "washington-dc-washington",
+        "closes": "17:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 150,
+        "neighborhood": "Arlington, VA (Blue line)"
+      },
+      {
+        "id": "washington-dc-was-old-stone-house",
+        "lat": 38.9056,
+        "lng": -77.0606,
+        "kind": "sight",
+        "name": "Old Stone House",
+        "note": "Free. Built 1765, a pre-Revolution house still on M Street; see the garden. Mon and Fri 12:00 to 19:00, weekends 11:00 to 19:00, shut Tue to Thu, though Wikipedia says daily, so check. 30 minutes.",
+        "tags": [
+          "history",
+          "garden"
+        ],
+        "opens": "11:00",
+        "cityId": "washington-dc-washington",
+        "closes": "19:00",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [
+          2,
+          3,
+          4
+        ],
+        "durationMin": 30,
+        "neighborhood": "Georgetown, M Street"
+      },
+      {
+        "id": "washington-dc-was-dumbarton-oaks",
+        "lat": 38.9142,
+        "lng": -77.0633,
+        "kind": "museum",
+        "name": "Dumbarton Oaks",
+        "note": "The 1944 conference here drafted the plan for the United Nations. Museum free; the Beatrix Farrand gardens are $15 in season, free in winter, Tue to Sun 14:00 to 18:00 (17:00 in winter). Book ahead.",
+        "tags": [
+          "history",
+          "garden",
+          "museum"
+        ],
+        "opens": "11:30",
+        "cityId": "washington-dc-washington",
+        "closes": "17:30",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [
+          0,
+          1
+        ],
+        "durationMin": 105,
+        "neighborhood": "Georgetown"
+      },
+      {
+        "id": "washington-dc-was-douglass-house",
+        "lat": 38.8633,
+        "lng": -76.9853,
+        "kind": "sight",
+        "name": "Frederick Douglass National Historic Site",
+        "note": "Douglass's own house. Visitor center and grounds free; the timed house tour has a small fee, book ahead. Tue to Sat. 90 minutes, a morning.",
+        "tags": [
+          "history"
+        ],
+        "opens": "09:00",
+        "cityId": "washington-dc-washington",
+        "closes": "17:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 2,
+        "closedDays": [
+          0,
+          1
+        ],
+        "durationMin": 90,
+        "neighborhood": "Anacostia"
+      },
+      {
+        "id": "washington-dc-ale-hanks-oyster",
+        "lat": 38.8139,
+        "lng": -77.044,
+        "kind": "meal",
+        "name": "Hank's Oyster Bar, Old Town",
+        "note": "Oysters and a crab cake sandwich or fish and chips at $25; the lobster roll is $35. Fri and Sat to 22:00.",
+        "tags": [
+          "food",
+          "coast"
+        ],
+        "opens": "11:00",
+        "cityId": "washington-dc-alexandria",
+        "closes": "21:00",
+        "costUsd": 25,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 80,
+        "neighborhood": "Old Town north, 818 N St Asaph St"
+      },
+      {
+        "id": "washington-dc-ale-virtue",
+        "lat": 38.8038,
+        "lng": -77.0401,
+        "kind": "meal",
+        "name": "Virtue Feed & Grain",
+        "note": "Big waterfront room; entrees from $26, sandwiches $19 to $26. Weekend brunch from 10:00, Fri and Sat to 23:00. Doubles as the evening out: drafts $8 to $11, cocktails $14 to $16.",
+        "tags": [
+          "food",
+          "nightlife"
+        ],
+        "opens": "11:00",
+        "cityId": "washington-dc-alexandria",
+        "closes": "22:00",
+        "costUsd": 26,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Old Town waterfront, 106 S Union St"
+      },
+      {
+        "id": "washington-dc-ale-caphe-banh-mi",
+        "lat": 38.8059,
+        "lng": -77.0438,
+        "kind": "meal",
+        "name": "Caphe Banh Mi",
+        "note": "Banh mi under $10, the cheap lunch in Old Town. Closed Tuesday; shut 15:00 to 17:00 Mon and Wed to Fri; Sun to 20:00.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "11:00",
+        "cityId": "washington-dc-alexandria",
+        "closes": "21:00",
+        "costUsd": 10,
+        "bestTime": "midday",
+        "touristy": 2,
+        "closedDays": [
+          2
+        ],
+        "durationMin": 40,
+        "neighborhood": "Old Town, 407 Cameron St"
+      },
+      {
+        "id": "washington-dc-ale-taverna-cretekou",
+        "lat": 38.8052,
+        "lng": -77.0488,
+        "kind": "meal",
+        "name": "Taverna Cretekou",
+        "note": "Greek on King Street; order the moussaka, $20.95 on an undated menu. Closed Monday, shut 14:30 to 16:00 Tue to Fri, Sat from 12:00, Sun 11:00 to 20:00.",
+        "tags": [
+          "food"
+        ],
+        "opens": "11:30",
+        "cityId": "washington-dc-alexandria",
+        "closes": "21:00",
+        "costUsd": 21,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 90,
+        "neighborhood": "Old Town, 818 King St"
+      },
+      {
+        "id": "washington-dc-ale-mount-vernon",
+        "lat": 38.708,
+        "lng": -77.0861,
+        "kind": "sight",
+        "name": "Mount Vernon",
+        "note": "Washington's house and tomb. $28 age 12 and up; buy ahead, the mansion runs on timed tickets. Be there at 09:00 and give it four hours.",
+        "tags": [
+          "history",
+          "garden",
+          "iconic"
+        ],
+        "opens": "09:00",
+        "cityId": "washington-dc-alexandria",
+        "closes": "17:00",
+        "costUsd": 28,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 240,
+        "neighborhood": "13 km south of Old Town"
+      },
+      {
+        "id": "washington-dc-ale-gadsbys-tavern",
+        "lat": 38.8056,
+        "lng": -77.0436,
+        "kind": "museum",
+        "name": "Gadsby's Tavern Museum",
+        "note": "The 18th century tavern of Washington's Alexandria. $5, guided $8. Winter (Nov to mid-March) Thu and Fri 11:00 to 16:00, Sat 11:00 to 17:00, Sun 13:00 to 17:00; summer hours vary, check. An hour.",
+        "tags": [
+          "history",
+          "museum"
+        ],
+        "opens": "11:00",
+        "cityId": "washington-dc-alexandria",
+        "closes": "16:00",
+        "costUsd": 5,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [
+          1,
+          2,
+          3
+        ],
+        "durationMin": 60,
+        "neighborhood": "Old Town, 134 N Royal St"
+      },
+      {
+        "id": "washington-dc-ale-carlyle-house",
+        "lat": 38.8053,
+        "lng": -77.0419,
+        "kind": "museum",
+        "name": "Carlyle House",
+        "note": "A colonial merchant's mansion, seen on the guided tour: on the hour, last at 15:00. $8. Closed Wednesday; Sun 12:00 to 16:00. An hour, a morning.",
+        "tags": [
+          "history",
+          "architecture",
+          "museum"
+        ],
+        "opens": "10:00",
+        "cityId": "washington-dc-alexandria",
+        "closes": "16:00",
+        "costUsd": 8,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [
+          3
+        ],
+        "durationMin": 60,
+        "neighborhood": "Old Town, 121 N Fairfax St"
+      },
+      {
+        "id": "washington-dc-ale-apothecary",
+        "lat": 38.8044,
+        "lng": -77.0428,
+        "kind": "museum",
+        "name": "Stabler-Leadbeater Apothecary Museum",
+        "note": "A family apothecary kept with its stock. $5, guided $8. Winter Wed to Fri 11:00 to 16:00, Sat 11:00 to 17:00, Sun 13:00 to 17:00. 45 minutes.",
+        "tags": [
+          "history",
+          "museum"
+        ],
+        "opens": "11:00",
+        "cityId": "washington-dc-alexandria",
+        "closes": "16:00",
+        "costUsd": 5,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [
+          1,
+          2
+        ],
+        "durationMin": 45,
+        "neighborhood": "Old Town, 105 S Fairfax St"
+      },
+      {
+        "id": "washington-dc-ale-freedom-house",
+        "lat": 38.8039,
+        "lng": -77.0544,
+        "kind": "museum",
+        "name": "Freedom House Museum",
+        "note": "The offices of Franklin and Armfield, the big domestic slave trading firm; see the whole exhibit. $5. Thu and Fri 11:00 to 16:00, Sat 11:00 to 17:00, Sun 13:00 to 17:00. 75 minutes.",
+        "tags": [
+          "history",
+          "museum"
+        ],
+        "opens": "11:00",
+        "cityId": "washington-dc-alexandria",
+        "closes": "16:00",
+        "costUsd": 5,
+        "bestTime": "midday",
+        "touristy": 1,
+        "closedDays": [
+          1,
+          2,
+          3
+        ],
+        "durationMin": 75,
+        "neighborhood": "1315 Duke St"
+      },
+      {
+        "id": "washington-dc-ale-lyceum",
+        "lat": 38.8039,
+        "lng": -77.0475,
+        "kind": "museum",
+        "name": "Alexandria History Museum at The Lyceum",
+        "note": "The city's own history museum, with a rotating exhibit. $3. Thu and Fri 11:00 to 16:00, Sat 11:00 to 17:00, Sun 13:00 to 17:00. 45 minutes.",
+        "tags": [
+          "history",
+          "museum"
+        ],
+        "opens": "11:00",
+        "cityId": "washington-dc-alexandria",
+        "closes": "16:00",
+        "costUsd": 3,
+        "bestTime": "afternoon",
+        "touristy": 1,
+        "closedDays": [
+          1,
+          2,
+          3
+        ],
+        "durationMin": 45,
+        "neighborhood": "201 S Washington St"
+      },
+      {
+        "id": "washington-dc-ale-lee-fendall",
+        "lat": 38.8094,
+        "lng": -77.0458,
+        "kind": "museum",
+        "name": "Lee-Fendall House",
+        "note": "The Lee family house, seen on the guided tour on the hour. $10. Wed to Sat 10:00 to 16:00, Sun 13:00 to 16:00. An hour.",
+        "tags": [
+          "history",
+          "museum"
+        ],
+        "opens": "10:00",
+        "cityId": "washington-dc-alexandria",
+        "closes": "16:00",
+        "costUsd": 10,
+        "bestTime": "morning",
+        "touristy": 2,
+        "closedDays": [
+          1,
+          2
+        ],
+        "durationMin": 60,
+        "neighborhood": "614 Oronoco St"
+      },
+      {
+        "id": "washington-dc-ale-gw-masonic",
+        "lat": 38.8075,
+        "lng": -77.0661,
+        "kind": "sight",
+        "name": "George Washington Masonic National Memorial",
+        "note": "The tower on the Alexandria skyline, a memorial to Washington as a Mason; take in the view from the steps. $20, reservation and photo ID required, tours 09:30, 11:00, 12:30, 14:00, 15:30. Closed Tue, Wed and federal holidays.",
+        "tags": [
+          "history",
+          "viewpoint",
+          "architecture"
+        ],
+        "cityId": "washington-dc-alexandria",
+        "costUsd": 20,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [
+          2,
+          3
+        ],
+        "durationMin": 75,
+        "neighborhood": "By King Street Metro"
+      },
+      {
+        "id": "washington-dc-ale-fort-ward",
+        "lat": 38.8306,
+        "lng": -77.1022,
+        "kind": "museum",
+        "name": "Fort Ward Museum and Historic Site",
+        "note": "One of the Civil War forts that ringed Washington. $3 museum. Thu and Fri 11:00 to 16:00, Sat 11:00 to 17:00, Sun 13:00 to 17:00. Needs a bus or car.",
+        "tags": [
+          "history",
+          "museum"
+        ],
+        "opens": "11:00",
+        "cityId": "washington-dc-alexandria",
+        "closes": "16:00",
+        "costUsd": 3,
+        "bestTime": "morning",
+        "touristy": 1,
+        "closedDays": [
+          1,
+          2,
+          3
+        ],
+        "durationMin": 75,
+        "neighborhood": "West Alexandria, 4301 W Braddock Rd"
+      },
+      {
+        "id": "washington-dc-ann-iron-rooster",
+        "lat": 38.9783,
+        "lng": -76.4873,
+        "kind": "meal",
+        "name": "Iron Rooster",
+        "note": "All-day breakfast by the dock; burgers $16.99 to $18.25. A 2025 r/Annapolis local calls it a tourist trap, so make it breakfast. Online ordering shuts earlier, 18:30 or 19:30.",
+        "tags": [
+          "food"
+        ],
+        "opens": "08:00",
+        "cityId": "washington-dc-annapolis",
+        "closes": "20:00",
+        "costUsd": 17,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Market Space"
+      },
+      {
+        "id": "washington-dc-ann-boatyard",
+        "lat": 38.9713,
+        "lng": -76.4824,
+        "kind": "meal",
+        "name": "Boatyard Bar & Grill",
+        "note": "The Eastport pick of r/Annapolis in April 2025. Fish and chips $20.99; the crab cake is market price. Sat from 10:00, Sun from 09:00; kitchen to 22:00 Sun to Thu, 23:00 Fri and Sat.",
+        "tags": [
+          "food",
+          "coast"
+        ],
+        "opens": "11:00",
+        "cityId": "washington-dc-annapolis",
+        "closes": "23:30",
+        "costUsd": 21,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Eastport, 400 Fourth St"
+      },
+      {
+        "id": "washington-dc-ann-galway-bay",
+        "lat": 38.9797,
+        "lng": -76.4897,
+        "kind": "meal",
+        "name": "Galway Bay Irish Restaurant and Pub",
+        "note": "Irish pub by State Circle; bangers and mash $17, mains to $28. Sat and Sun from 11:00; Sun and Mon to 23:00.",
+        "tags": [
+          "food",
+          "nightlife"
+        ],
+        "opens": "11:30",
+        "cityId": "washington-dc-annapolis",
+        "closes": "00:00",
+        "costUsd": 17,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 80,
+        "neighborhood": "63 Maryland Ave"
+      },
+      {
+        "id": "washington-dc-ann-reynolds-tavern",
+        "lat": 38.9781,
+        "lng": -76.4934,
+        "kind": "meal",
+        "name": "Reynolds Tavern and 1747 Pub",
+        "note": "Historic tavern with a pub, afternoon tea to 16:30 and dinner 17:30 to 20:30, Tue to Sun. Shepherd's pie $20 in the pub. The pub's closing time is not posted.",
+        "tags": [
+          "food",
+          "history"
+        ],
+        "opens": "11:00",
+        "cityId": "washington-dc-annapolis",
+        "closes": "20:30",
+        "costUsd": 20,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 80,
+        "neighborhood": "Church Circle, 7"
+      },
+      {
+        "id": "washington-dc-ann-rams-head",
+        "lat": 38.9781,
+        "lng": -76.4944,
+        "kind": "meal",
+        "name": "Rams Head Tavern",
+        "note": "Tavern with a live music room; fish and chips $19. The posted hours look garbled, so check before you go.",
+        "tags": [
+          "food",
+          "music",
+          "nightlife"
+        ],
+        "opens": "11:00",
+        "cityId": "washington-dc-annapolis",
+        "closes": "00:00",
+        "costUsd": 19,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 80,
+        "neighborhood": "33 West St"
+      },
+      {
+        "id": "washington-dc-ann-state-house",
+        "lat": 38.9786,
+        "lng": -76.4911,
+        "kind": "sight",
+        "name": "Maryland State House",
+        "note": "Free. See the Old Senate Chamber. Photo ID and a bag search; closed Dec 25 and Jan 1. An hour in the morning.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "opens": "08:30",
+        "cityId": "washington-dc-annapolis",
+        "closes": "17:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "State Circle"
+      },
+      {
+        "id": "washington-dc-ann-naval-academy-museum",
+        "lat": 38.9827,
+        "lng": -76.487,
+        "kind": "museum",
+        "name": "U.S. Naval Academy Museum",
+        "note": "Free; the Navy's history where it trains its officers, and the same ID gets you a walk round the Yard. Adults need photo ID; park outside and walk in Gate 1. Closed Tuesday and federal holidays; Sun 10:00 to 16:00.",
+        "tags": [
+          "history",
+          "museum"
+        ],
+        "opens": "09:00",
+        "cityId": "washington-dc-annapolis",
+        "closes": "17:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [
+          2
+        ],
+        "durationMin": 90,
+        "neighborhood": "Preble Hall, 118 Maryland Ave"
+      },
+      {
+        "id": "washington-dc-ann-paca-house",
+        "lat": 38.9797,
+        "lng": -76.4883,
+        "kind": "sight",
+        "name": "William Paca House and Garden",
+        "note": "House of a signer of the Declaration; the terraced garden is the point. Tour $12, garden $5. Shut January to March 18; Nov and Dec Fri to Mon only; spring and summer to 17:00. 90 minutes.",
+        "tags": [
+          "history",
+          "garden"
+        ],
+        "opens": "10:00",
+        "cityId": "washington-dc-annapolis",
+        "closes": "16:00",
+        "costUsd": 12,
+        "bestTime": "midday",
+        "touristy": 3,
+        "closedDays": [
+          0,
+          2,
+          3,
+          4,
+          6
+        ],
+        "durationMin": 90,
+        "neighborhood": "186 Prince George St"
+      },
+      {
+        "id": "washington-dc-ann-hammond-harwood",
+        "lat": 38.9808,
+        "lng": -76.4886,
+        "kind": "sight",
+        "name": "Hammond-Harwood House",
+        "note": "A colonial Georgian house museum. $15, or $10 for the half-hour tour; the garden and intro gallery are free. Last tour 16:00, closed Tuesday, and shut for the season Dec 31 to early April.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "opens": "12:00",
+        "cityId": "washington-dc-annapolis",
+        "closes": "17:00",
+        "costUsd": 15,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [
+          2
+        ],
+        "durationMin": 75,
+        "neighborhood": "19 Maryland Ave"
+      },
+      {
+        "id": "washington-dc-ann-banneker-douglass",
+        "lat": 38.9775,
+        "lng": -76.4939,
+        "kind": "museum",
+        "name": "Banneker-Douglass-Tubman Museum",
+        "note": "Free; Maryland's African American history museum, in an old AME church. Tue to Sat; guided tours paused since April 2026. An hour.",
+        "tags": [
+          "history",
+          "museum"
+        ],
+        "opens": "10:00",
+        "cityId": "washington-dc-annapolis",
+        "closes": "16:00",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [
+          0,
+          1
+        ],
+        "durationMin": 60,
+        "neighborhood": "84 Franklin St"
+      },
+      {
+        "id": "washington-dc-ann-historic-annapolis",
+        "lat": 38.9772,
+        "lng": -76.4876,
+        "kind": "museum",
+        "name": "Museum of Historic Annapolis",
+        "note": "The town's history in one building near the dock, self-guided; start the trip here. $7 ages 8 and up. Closed Tue and Wed. An hour.",
+        "tags": [
+          "history",
+          "museum"
+        ],
+        "opens": "10:00",
+        "cityId": "washington-dc-annapolis",
+        "closes": "16:00",
+        "costUsd": 7,
+        "bestTime": "morning",
+        "touristy": 2,
+        "closedDays": [
+          2,
+          3
+        ],
+        "durationMin": 60,
+        "neighborhood": "99 Main St"
+      },
+      {
+        "id": "washington-dc-ann-maritime-museum",
+        "lat": 38.9688,
+        "lng": -76.4763,
+        "kind": "museum",
+        "name": "Annapolis Maritime Museum and Park",
+        "note": "The oyster and Bay working waterfront, with a waterfront park. $7. Tue to Sun, closes 15:00, so go late morning.",
+        "tags": [
+          "coast",
+          "museum",
+          "history"
+        ],
+        "opens": "10:00",
+        "cityId": "washington-dc-annapolis",
+        "closes": "15:00",
+        "costUsd": 7,
+        "bestTime": "morning",
+        "touristy": 2,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 75,
+        "neighborhood": "Eastport, 723 Second St"
+      },
+      {
+        "id": "washington-dc-ann-london-town",
+        "lat": 38.9417,
+        "lng": -76.5403,
+        "kind": "sight",
+        "name": "Historic London Town and Gardens",
+        "note": "Site of a vanished colonial port town; see the William Brown House. $11. Winter Fri and Sat only, with a break to Jan 8; Wed to Sun otherwise. Hours vary, check. Needs a car.",
+        "tags": [
+          "history",
+          "garden"
+        ],
+        "cityId": "washington-dc-annapolis",
+        "costUsd": 11,
+        "bestTime": "morning",
+        "touristy": 1,
+        "closedDays": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "durationMin": 105,
+        "neighborhood": "Edgewater, about 10 km"
+      },
+      {
+        "id": "washington-dc-har-white-horse",
+        "lat": 39.3172,
+        "lng": -77.7662,
+        "kind": "meal",
+        "name": "White Horse Tavern",
+        "note": "The dinner option outside the park: sirloin $24, salmon $25. Fri and Sat to 22:00; the online menu lists 12:00 to 20:00, so check.",
+        "tags": [
+          "food"
+        ],
+        "opens": "12:00",
+        "cityId": "washington-dc-harpersferry",
+        "closes": "21:00",
+        "costUsd": 25,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "US-340, about 3 km west"
+      },
+      {
+        "id": "washington-dc-har-battle-grounds",
+        "lat": 39.3239,
+        "lng": -77.7316,
+        "kind": "meal",
+        "name": "Battle Grounds Bakery & Coffee",
+        "note": "Coffee and sandwiches at $10.95 in the Lower Town. Sat and Sun 08:00 to 17:00. Breakfast before the park.",
+        "tags": [
+          "food",
+          "coffee"
+        ],
+        "opens": "09:00",
+        "cityId": "washington-dc-harpersferry",
+        "closes": "16:00",
+        "costUsd": 11,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 40,
+        "neighborhood": "180 High St, Lower Town"
+      },
+      {
+        "id": "washington-dc-har-almost-heaven",
+        "lat": 39.324,
+        "lng": -77.7312,
+        "kind": "meal",
+        "name": "Almost Heaven Pub and Grill",
+        "note": "Here for the location, not the cooking (Google 3.7): a BLT $12, entrees $14 to $20 per a reviewer. Fri to Sun to 20:00.",
+        "tags": [
+          "food"
+        ],
+        "opens": "11:00",
+        "cityId": "washington-dc-harpersferry",
+        "closes": "17:00",
+        "costUsd": 12,
+        "bestTime": "midday",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 70,
+        "neighborhood": "177 Potomac St, Lower Town"
+      },
+      {
+        "id": "washington-dc-har-alstadts",
+        "lat": 39.3157,
+        "lng": -77.769,
+        "kind": "meal",
+        "name": "Alstadt's Ale House",
+        "note": "Brewpub, Wed to Sun; the smashburger is $15.99. Its own page says 12:00 in one place and 16:00 in another, so check.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "12:00",
+        "cityId": "washington-dc-harpersferry",
+        "closes": "20:00",
+        "costUsd": 16,
+        "bestTime": "evening",
+        "touristy": 1,
+        "closedDays": [
+          1,
+          2
+        ],
+        "durationMin": 80,
+        "neighborhood": "408 Alstadts Hill Rd, about 4 km"
+      },
+      {
+        "id": "washington-dc-har-john-browns-fort",
+        "lat": 39.323,
+        "lng": -77.7296,
+        "kind": "sight",
+        "name": "John Brown's Fort",
+        "note": "The 1848 armoury fire engine house where Brown made his last stand in 1859, moved four times since. The $10 park pass (3 days, no cash, $20 a car) covers it, Jefferson Rock and Storer College.",
+        "tags": [
+          "history"
+        ],
+        "cityId": "washington-dc-harpersferry",
+        "costUsd": 10,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 25,
+        "neighborhood": "Lower Town"
+      },
+      {
+        "id": "washington-dc-har-jefferson-rock",
+        "lat": 39.3226,
+        "lng": -77.7333,
+        "kind": "walk",
+        "name": "Jefferson Rock",
+        "note": "Jefferson wrote up this view of the river gap in Notes on the State of Virginia. Steep steps; no climbing on the rock. Covered by the park pass. Late afternoon.",
+        "tags": [
+          "viewpoint",
+          "history",
+          "walk"
+        ],
+        "cityId": "washington-dc-harpersferry",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Above Lower Town"
+      },
+      {
+        "id": "washington-dc-har-storer-college",
+        "lat": 39.3238,
+        "lng": -77.7354,
+        "kind": "sight",
+        "name": "Storer College campus",
+        "note": "A college for freedpeople from 1865 to 1955 and a root of the NAACP: the Niagara Movement met here in 1906. Walk the campus; covered by the park pass.",
+        "tags": [
+          "history",
+          "walk"
+        ],
+        "cityId": "washington-dc-harpersferry",
+        "costUsd": 0,
+        "bestTime": "midday",
+        "touristy": 1,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Camp Hill"
+      },
+      {
+        "id": "washington-dc-har-burnside-bridge",
+        "lat": 39.4506,
+        "lng": -77.7319,
+        "kind": "sight",
+        "name": "Burnside's Bridge",
+        "note": "Stone arch over Antietam Creek where about 500 Georgians held up Burnside's corps for a morning. Look from the Confederate bank. Antietam fee $10 a person or $20 a car, no cash. Car needed.",
+        "tags": [
+          "history"
+        ],
+        "cityId": "washington-dc-harpersferry",
+        "costUsd": 10,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 40,
+        "neighborhood": "Antietam, Sharpsburg MD"
+      },
+      {
+        "id": "washington-dc-har-civil-war-medicine",
+        "lat": 39.4139,
+        "lng": -77.4094,
+        "kind": "museum",
+        "name": "National Museum of Civil War Medicine",
+        "note": "How the war changed battlefield medicine. $9.50. Sun from 11:00, last entry 16:00; shut Jan 1, Easter, July 4, Thanksgiving, Dec 24 and 25. 90 minutes.",
+        "tags": [
+          "history",
+          "museum"
+        ],
+        "opens": "10:00",
+        "cityId": "washington-dc-harpersferry",
+        "closes": "17:00",
+        "costUsd": 9.5,
+        "bestTime": "midday",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Frederick MD, about 29 km"
+      },
+      {
+        "id": "washington-dc-har-john-brown-museum",
+        "lat": 39.32316,
+        "lng": -77.73017,
+        "kind": "museum",
+        "name": "John Brown Museum",
+        "note": "The raid that pushed the country toward war, told a few doors from the engine house where it ended. Allow 45 minutes. Covered by the $10 park entry per person on foot; open daily except Thanksgiving, Dec 25 and Jan 1.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "09:00",
+        "cityId": "washington-dc-harpersferry",
+        "closes": "17:00",
+        "costUsd": 10,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "168 High Street"
+      },
+      {
+        "id": "washington-dc-har-st-peters",
+        "lat": 39.32272,
+        "lng": -77.73133,
+        "kind": "sight",
+        "name": "St. Peter's Roman Catholic Church",
+        "note": "Built in 1833 and the one church in town to survive the Civil War. Climb the steps for the outside and the river view. Allow 20 minutes. Check whether it is open inside; check the price.",
+        "tags": [
+          "history",
+          "church",
+          "architecture",
+          "viewpoint"
+        ],
+        "cityId": "washington-dc-harpersferry",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 20,
+        "neighborhood": "Harpers Ferry Lower Town"
+      },
+      {
+        "id": "washington-dc-har-harper-house",
+        "lat": 39.32296,
+        "lng": -77.73084,
+        "kind": "sight",
+        "name": "Harper House",
+        "note": "The mansion on the hill above the Lower Town, a short walk from John Brown's Fort. Look back over the old streets. Allow 20 minutes. Inside the national park ($10 per person on foot). Hours vary, check.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "washington-dc-harpersferry",
+        "costUsd": 10,
+        "bestTime": "any",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 20,
+        "neighborhood": "Harpers Ferry Lower Town"
+      },
+      {
+        "id": "washington-dc-har-naval-battery",
+        "lat": 39.33078,
+        "lng": -77.72955,
+        "kind": "sight",
+        "name": "Naval Battery on Maryland Heights",
+        "note": "Remains of a Union gun position on the heights across the Potomac. A steep climb; wear real shoes and allow 90 minutes or more. Go in the morning. Check the price of park entry and parking.",
+        "tags": [
+          "history",
+          "hike"
+        ],
+        "cityId": "washington-dc-harpersferry",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 1,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Maryland Heights"
+      },
+      {
+        "id": "washington-dc-har-kennedy-farm",
+        "lat": 39.37972,
+        "lng": -77.71556,
+        "kind": "sight",
+        "name": "Kennedy Farm",
+        "note": "John Brown rented this farmhouse in 1859, posing as a mining prospector, and planned the raid here for about three months. Allow 45 minutes. Visiting hours vary, check ahead before driving out; check the price.",
+        "tags": [
+          "history",
+          "local"
+        ],
+        "cityId": "washington-dc-harpersferry",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 1,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Samples Manor, Maryland"
+      },
+      {
+        "id": "washington-dc-har-antietam-visitor-center",
+        "lat": 39.47422,
+        "lng": -77.74452,
+        "kind": "museum",
+        "name": "Antietam Battlefield Visitor Center",
+        "note": "Start here to make sense of the 1862 battle before driving the field. Allow an hour. $10 per person or $20 per car, card only. Open daily; closed Thanksgiving, Dec 25 and Jan 1.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "09:00",
+        "cityId": "washington-dc-harpersferry",
+        "closes": "17:00",
+        "costUsd": 10,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Antietam, Sharpsburg"
+      },
+      {
+        "id": "washington-dc-har-dunker-church",
+        "lat": 39.47537,
+        "lng": -77.74679,
+        "kind": "sight",
+        "name": "Dunker Church",
+        "note": "The small white church that Union attacks aimed at, later an aid station; rebuilt and rededicated in 1962. Walk over from the visitor center. Allow 30 minutes. Park pass $10 per person; grounds open in daylight.",
+        "tags": [
+          "history",
+          "church"
+        ],
+        "cityId": "washington-dc-harpersferry",
+        "costUsd": 10,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Antietam, Sharpsburg"
+      },
+      {
+        "id": "washington-dc-har-antietam-cemetery",
+        "lat": 39.45944,
+        "lng": -77.74149,
+        "kind": "sight",
+        "name": "Antietam National Cemetery",
+        "note": "Union soldiers from the battle lie here, 1,836 of them unidentified. See the 44-foot Private Soldier Monument. Allow 30 minutes. Hours vary, check; check the price.",
+        "tags": [
+          "history",
+          "garden"
+        ],
+        "cityId": "washington-dc-harpersferry",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Sharpsburg"
+      },
+      {
+        "id": "washington-dc-har-washington-monument",
+        "lat": 39.50056,
+        "lng": -77.62333,
+        "kind": "sight",
+        "name": "Washington Monument State Park tower",
+        "note": "A dry-laid stone tower first raised by Boonsboro citizens in 1827 and used as a Union signal post. Climb it for the valley view. Allow an hour. Check the price and seasonal opening.",
+        "tags": [
+          "history",
+          "viewpoint",
+          "walk"
+        ],
+        "cityId": "washington-dc-harpersferry",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Boonsboro, South Mountain"
+      }
+    ],
+    "outings": [],
+    "sources": [
+      "https://www.crapo.senate.gov/imo/media/doc/dc_visitor_book_2026.pdf",
+      "https://washington.org/node/18561",
+      "https://washington.org/vi/groups/timed-entry-free-dc-attractions",
+      "https://www.si.edu/visit/hours",
+      "https://www.loc.gov/visit/",
+      "https://nps.gov/wamo/planyourvisit/fees.htm",
+      "https://www.nps.gov/foth/planyourvisit/fees.htm",
+      "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/zaytinya",
+      "https://washingtonian.com/100-very-best-restaurants-2026/the-red-hen-2/",
+      "https://www.alexandriava.gov/Museums",
+      "https://novaparks.com/CarlyleHouse",
+      "https://gwmemorial.org/pages/plan-your-visit",
+      "https://msa.maryland.gov/msa/mdstatehouse/html/visitor.html",
+      "https://usna.edu/Museum/Visitors.php",
+      "https://annapolis.org/other/visit-paca-house",
+      "https://hammondharwoodhouse.org/visit/",
+      "https://www.nps.gov/hafe/planyourvisit/fees.htm",
+      "https://www.civilwarmed.org/nmcwm/plan/",
+      "https://www.axios.com/2025/10/12/government-shutdown-smithsonian-national-zoo-dc-close",
+      "https://www.kayak.com/flight-routes/San-Francisco-SFO/Washington-WAS",
+      "sights-v2 2026-12-22 (sights standard met in every bed)"
+    ],
+    "destination": {
+      "id": "washington-dc",
+      "name": "Washington DC: Alexandria, Annapolis, Harpers Ferry",
+      "pitch": "Four nights on the Mall for the Capitol, the Archives and a free Smithsonian a day, then Old Town Alexandria and Mount Vernon, the Naval Academy at Annapolis, and John Brown's Harpers Ferry above the Potomac.",
+      "caveat": "The Capitol, Washington Monument, Library of Congress, Air and Space and Ford's run on timed passes, NMAAHC needs one on weekends, spring rooms are the dearest, and the October 2025 shutdown closed every Smithsonian. Put together for you just now from a live search, so check anything you're pinning the trip on.",
+      "warmth": 3,
+      "aliases": [
+        "Washington DC",
+        "Washington",
+        "D.C.",
+        "District of Columbia",
+        "Alexandria",
+        "Old Town Alexandria",
+        "Annapolis",
+        "Harpers Ferry",
+        "Chesapeake",
+        "Potomac",
+        "Mount Vernon"
+      ],
+      "arrival": "fly",
+      "because": {
+        "city": "Penn Quarter puts the Mall, the Portrait Gallery open to 19:00 and Zaytinya on foot, with Metro to Georgetown's Old Stone House and King Street in Alexandria in 20 minutes.",
+        "food": "Mezze at Zaytinya, rigatoni at The Red Hen, ceviche at Oyamel, oysters at Hank's in Old Town and fish and chips by the water at the Boatyard in Eastport.",
+        "culture": "The Declaration's Archives, NMAAHC, Air and Space and the National Gallery are all free, then Ford's Theatre, Mount Vernon, Freedom House in Alexandria and John Brown's Fort at Harpers Ferry.",
+        "exploration": "Four towns on two rivers and a bay: Old Town Alexandria, the State House and Naval Academy in Annapolis, and Harpers Ferry where the Shenandoah meets the Potomac, with Antietam close by."
+      },
+      "minDays": 4,
+      "paceFit": [
+        "mixed",
+        "busy"
+      ],
+      "flightUsd": 500,
+      "hubCityId": "washington-dc-washington",
+      "strengths": {
+        "city": 4,
+        "food": 3,
+        "nature": 2,
+        "culture": 5,
+        "adventure": 1,
+        "relaxation": 2,
+        "exploration": 3
+      },
+      "floorPerDayUsd": 150
+    }
+  }
+}
