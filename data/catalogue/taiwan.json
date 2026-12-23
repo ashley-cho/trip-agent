@@ -1,0 +1,2188 @@
+{
+  "id": "taiwan",
+  "name": "Taiwan: Taipei, Jiufen, Sun Moon Lake, Tainan, Hualien",
+  "provenance": "researched",
+  "places": 93,
+  "cities": 5,
+  "pack": {
+    "cities": [
+      {
+        "id": "taiwan-taipei",
+        "lat": 25.0567,
+        "lng": 121.5154,
+        "base": "Zhongshan or round Taipei Main Station: on the MRT, near Ningxia night market, and next to the HSR and TRA trains for every other bed.",
+        "name": "Taipei",
+        "scale": "walkable",
+        "maxNights": 4,
+        "minNights": 3,
+        "nightlyUsd": 90,
+        "destinationId": "taiwan"
+      },
+      {
+        "id": "taiwan-jiufen",
+        "lat": 25.1098,
+        "lng": 121.8452,
+        "base": "On or beside the Old Street, or upper Shuqi Road, for the lanterns at night and the empty lanes at dawn. Expect stairs with your luggage.",
+        "name": "Jiufen",
+        "scale": "walkable",
+        "maxNights": 2,
+        "minNights": 1,
+        "nightlyUsd": 95,
+        "transitMode": "train",
+        "destinationId": "taiwan",
+        "transitFromHubMin": 60,
+        "transitFromHubUsd": 3
+      },
+      {
+        "id": "taiwan-sunmoonlake",
+        "lat": 23.8486,
+        "lng": 120.9305,
+        "base": "Shuishe, where the bus ends and most hotels are, or Ita Thao for the evenings and the ropeway. Restaurants close by 20:30.",
+        "name": "Sun Moon Lake",
+        "scale": "driving",
+        "maxNights": 2,
+        "minNights": 1,
+        "nightlyUsd": 140,
+        "transitMode": "train",
+        "destinationId": "taiwan",
+        "transitFromHubMin": 150,
+        "transitFromHubUsd": 27
+      },
+      {
+        "id": "taiwan-tainan",
+        "lat": 22.9966,
+        "lng": 120.2015,
+        "base": "West Central, the walkable old town, with Chihkan Tower, the Confucius Temple and most breakfast shops close by. The HSR station is outside town.",
+        "name": "Tainan",
+        "scale": "walkable",
+        "maxNights": 3,
+        "minNights": 2,
+        "nightlyUsd": 140,
+        "transitMode": "train",
+        "destinationId": "taiwan",
+        "transitFromHubMin": 105,
+        "transitFromHubUsd": 41
+      },
+      {
+        "id": "taiwan-hualien",
+        "lat": 23.9736,
+        "lng": 121.6109,
+        "base": "Near Hualien Station or the city centre, for the 310 shuttle. Most Taroko trails are still closed after the 2024 quake, so keep this a short stop.",
+        "name": "Hualien",
+        "scale": "walkable",
+        "maxNights": 2,
+        "minNights": 1,
+        "nightlyUsd": 63,
+        "transitMode": "train",
+        "destinationId": "taiwan",
+        "transitFromHubMin": 135,
+        "transitFromHubUsd": 18
+      }
+    ],
+    "places": [
+      {
+        "id": "taiwan-tpe-huang-chi",
+        "lat": 25.0637,
+        "lng": 121.5242,
+        "kind": "meal",
+        "name": "Huang Chi Lu Rou Fan",
+        "note": "A Bib Gourmand counter for braised pork rice: order it with the pork soup and the stewed cabbage rolls, NT$80 to 200 a head. Closed Mondays and Thursdays.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "11:30",
+        "cityId": "taiwan-taipei",
+        "closes": "20:00",
+        "costUsd": 4,
+        "bestTime": "midday",
+        "touristy": 3,
+        "closedDays": [
+          1,
+          4
+        ],
+        "durationMin": 75,
+        "neighborhood": "Zhongshan"
+      },
+      {
+        "id": "taiwan-tpe-da-qiao-tou",
+        "lat": 25.065,
+        "lng": 121.5112,
+        "kind": "meal",
+        "name": "Da-Qiao-Tou Tube Rice Pudding",
+        "note": "Tube-steamed sticky rice, lean or fatty, with pork liver soup, NT$60 to 150 and a Bib Gourmand. Closed Tuesdays and done by 16:00, so make it breakfast before Dihua Street.",
+        "tags": [
+          "food",
+          "local",
+          "earlystart"
+        ],
+        "opens": "07:00",
+        "cityId": "taiwan-taipei",
+        "closes": "16:00",
+        "costUsd": 3,
+        "bestTime": "morning",
+        "touristy": 2,
+        "closedDays": [
+          2
+        ],
+        "durationMin": 75,
+        "neighborhood": "Datong, Yanping North Road"
+      },
+      {
+        "id": "taiwan-tpe-yi-jia-zi",
+        "lat": 25.0404,
+        "lng": 121.5022,
+        "kind": "meal",
+        "name": "Yi Jia Zi",
+        "note": "Stewed pork belly rice, gua bao and pork blood soup for NT$60 to 150, a Bib Gourmand near Longshan Temple. No cards, closed Sundays, and on Saturdays it shuts at 14:00.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "09:00",
+        "cityId": "taiwan-taipei",
+        "closes": "19:00",
+        "costUsd": 3,
+        "bestTime": "midday",
+        "touristy": 2,
+        "closedDays": [
+          0
+        ],
+        "durationMin": 75,
+        "neighborhood": "Wanhua, Kangding Road"
+      },
+      {
+        "id": "taiwan-tpe-lao-shan-dong",
+        "lat": 25.0436,
+        "lng": 121.506,
+        "kind": "meal",
+        "name": "Lao Shan Dong Homemade Noodles",
+        "note": "A basement beef noodle shop, Bib Gourmand in 2026: the signature bowl is NT$200, half-tendon NT$230. Cash only, open daily 10:30 to 21:30.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "10:30",
+        "cityId": "taiwan-taipei",
+        "closes": "21:30",
+        "costUsd": 7,
+        "bestTime": "midday",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Ximending, Xining South Road"
+      },
+      {
+        "id": "taiwan-tpe-wangs-broth",
+        "lat": 25.0392,
+        "lng": 121.4985,
+        "kind": "meal",
+        "name": "Wang's Broth (Hsiao Wang)",
+        "note": "Stall 153: pork-and-pickle broth and the black gold braised pork rice, NT$80 to 180. Cash only, closed Tuesdays, and it shuts at 20:00, before the night market peaks.",
+        "tags": [
+          "food",
+          "local",
+          "market"
+        ],
+        "opens": "09:30",
+        "cityId": "taiwan-taipei",
+        "closes": "20:00",
+        "costUsd": 4,
+        "bestTime": "midday",
+        "touristy": 3,
+        "closedDays": [
+          2
+        ],
+        "durationMin": 75,
+        "neighborhood": "Huaxi Street Night Market"
+      },
+      {
+        "id": "taiwan-tpe-tien-hsia",
+        "lat": 25.0389,
+        "lng": 121.5453,
+        "kind": "meal",
+        "name": "Tien Hsia San Chueh",
+        "note": "Beef noodles from NT$290, half-tendon NT$380, the signature about NT$530; Bib Gourmand 2026. Lunch 11:30 to 14:30, dinner from 17:30, but those hours date from 2024 and the closing day is unknown, so check.",
+        "tags": [
+          "food"
+        ],
+        "opens": "11:30",
+        "cityId": "taiwan-taipei",
+        "closes": "20:30",
+        "costUsd": 11,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Da'an, Ren'ai Road"
+      },
+      {
+        "id": "taiwan-tpe-palace-museum",
+        "lat": 25.1013,
+        "lng": 121.5496,
+        "kind": "museum",
+        "name": "National Palace Museum",
+        "note": "The Qing imperial collection the Nationalists carried out of the Forbidden City through the war. NT$350, closed Mondays except selected dates; be there at 09:00 opening, no booking needed, and give it three hours.",
+        "tags": [
+          "museum",
+          "art",
+          "history",
+          "iconic"
+        ],
+        "opens": "09:00",
+        "cityId": "taiwan-taipei",
+        "closes": "17:00",
+        "costUsd": 11,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 180,
+        "neighborhood": "Shilin"
+      },
+      {
+        "id": "taiwan-tpe-cks-hall",
+        "lat": 25.0347,
+        "lng": 121.5219,
+        "kind": "sight",
+        "name": "Chiang Kai-shek Memorial Hall",
+        "note": "C.C. Yang's hall, built from 1976, free, with the grounds open 05:00 to midnight. Time it for the honour guard change, on the hour from 09:00 to 17:00.",
+        "tags": [
+          "history",
+          "architecture",
+          "iconic"
+        ],
+        "opens": "09:00",
+        "cityId": "taiwan-taipei",
+        "closes": "18:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Zhongzheng"
+      },
+      {
+        "id": "taiwan-tpe-longshan",
+        "lat": 25.0373,
+        "lng": 121.4999,
+        "kind": "sight",
+        "name": "Mengjia Longshan Temple",
+        "note": "Founded in 1738 by Fujian settlers, bombed on 31 May 1945 and rebuilt. Free to enter, 06:00 to 22:00; the evening is the time to go.",
+        "tags": [
+          "church",
+          "history"
+        ],
+        "opens": "06:00",
+        "cityId": "taiwan-taipei",
+        "closes": "22:00",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Wanhua"
+      },
+      {
+        "id": "taiwan-tpe-taipei-101",
+        "lat": 25.0332,
+        "lng": 121.5648,
+        "kind": "sight",
+        "name": "Taipei 101 Observatory",
+        "note": "NT$600 now, rising in mid-January 2027 when the 91st-floor outdoor deck reopens with glass rails. Go for sunset; 11:00 to 21:30, to 22:00 on Fridays and Saturdays.",
+        "tags": [
+          "viewpoint",
+          "architecture",
+          "iconic"
+        ],
+        "opens": "11:00",
+        "cityId": "taiwan-taipei",
+        "closes": "21:30",
+        "costUsd": 18,
+        "bestTime": "evening",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Xinyi"
+      },
+      {
+        "id": "taiwan-tpe-dihua",
+        "lat": 25.0585,
+        "lng": 121.5096,
+        "kind": "walk",
+        "name": "Dihua Street",
+        "note": "The old Dadaocheng trading street of tea, Chinese herb and cloth shops, free to walk. It jams solid in the weeks before Lunar New Year.",
+        "tags": [
+          "history",
+          "market",
+          "shopping",
+          "walk"
+        ],
+        "cityId": "taiwan-taipei",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Dadaocheng"
+      },
+      {
+        "id": "taiwan-tpe-bopiliao",
+        "lat": 25.0369,
+        "lng": 121.5021,
+        "kind": "sight",
+        "name": "Bopiliao Historic Block",
+        "note": "Restored Qing-era brick shophouses, the set of the 2010 film Monga. Free; the street is open 09:00 to 21:00, the indoor rooms 09:00 to 18:00 and shut on Mondays.",
+        "tags": [
+          "history",
+          "architecture",
+          "film"
+        ],
+        "opens": "09:00",
+        "cityId": "taiwan-taipei",
+        "closes": "21:00",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Wanhua"
+      },
+      {
+        "id": "taiwan-tpe-presidential-office",
+        "lat": 25.04,
+        "lng": 121.5127,
+        "kind": "sight",
+        "name": "Presidential Office Building",
+        "note": "Finished in 1919 as the Japanese Governor-General's office, then Taiwan's tallest building. Free weekday tours 09:00 to 12:00: arrive by 11:30 with photo ID, no booking under 15 people. Weekends closed bar a few listed Saturdays.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "opens": "09:00",
+        "cityId": "taiwan-taipei",
+        "closes": "12:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [
+          0,
+          6
+        ],
+        "durationMin": 60,
+        "neighborhood": "Zhongzheng"
+      },
+      {
+        "id": "taiwan-tpe-national-taiwan-museum",
+        "lat": 25.0428,
+        "lng": 121.515,
+        "kind": "museum",
+        "name": "National Taiwan Museum",
+        "note": "Founded in 1908, Taiwan's oldest museum, in a 1913 domed building in 228 Peace Park. NT$30, closed Mondays.",
+        "tags": [
+          "museum",
+          "history",
+          "architecture"
+        ],
+        "opens": "09:30",
+        "cityId": "taiwan-taipei",
+        "closes": "17:00",
+        "costUsd": 1,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 90,
+        "neighborhood": "228 Peace Park"
+      },
+      {
+        "id": "taiwan-tpe-beitou-hot-spring-museum",
+        "lat": 25.1374,
+        "lng": 121.5072,
+        "kind": "museum",
+        "name": "Beitou Hot Spring Museum",
+        "note": "A Japanese-era public bathhouse in Tudor-style brick and timber, saved by locals. Free, closed Mondays; take the MRT to Xinbeitou.",
+        "tags": [
+          "museum",
+          "history",
+          "architecture"
+        ],
+        "opens": "10:00",
+        "cityId": "taiwan-taipei",
+        "closes": "18:00",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 60,
+        "neighborhood": "Xinbeitou"
+      },
+      {
+        "id": "taiwan-tpe-confucius-temple",
+        "lat": 25.0724,
+        "lng": 121.516,
+        "kind": "sight",
+        "name": "Taipei Confucius Temple",
+        "note": "The only Confucius temple in Taiwan decorated with southern-Fujian ceramic applique. Free (no price listed), closed Mondays, ceremony on 28 September; Baoan Temple is next door.",
+        "tags": [
+          "church",
+          "history",
+          "architecture"
+        ],
+        "opens": "08:30",
+        "cityId": "taiwan-taipei",
+        "closes": "21:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 2,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 45,
+        "neighborhood": "Datong"
+      },
+      {
+        "id": "taiwan-tpe-baoan-temple",
+        "lat": 25.0731,
+        "lng": 121.5154,
+        "kind": "sight",
+        "name": "Dalongdong Baoan Temple",
+        "note": "Built by immigrants from Tongan in Fujian, now a Secondary National Heritage Site. Free (no price listed), 06:00 to 21:00 daily, next door to the Confucius Temple.",
+        "tags": [
+          "church",
+          "history"
+        ],
+        "opens": "06:00",
+        "cityId": "taiwan-taipei",
+        "closes": "21:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Datong"
+      },
+      {
+        "id": "taiwan-tpe-fine-arts-museum",
+        "lat": 25.0729,
+        "lng": 121.5243,
+        "kind": "museum",
+        "name": "Taipei Fine Arts Museum",
+        "note": "The city's art museum, a short walk from the Confucius and Baoan temples. NT$30, closed Mondays, open to 20:30 on Saturdays.",
+        "tags": [
+          "museum",
+          "art"
+        ],
+        "opens": "09:30",
+        "cityId": "taiwan-taipei",
+        "closes": "17:30",
+        "costUsd": 1,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 90,
+        "neighborhood": "Zhongshan"
+      },
+      {
+        "id": "taiwan-tpe-elephant-mountain",
+        "lat": 25.0274,
+        "lng": 121.571,
+        "kind": "outdoor",
+        "name": "Elephant Mountain trail",
+        "note": "The postcard view of Taipei 101, for 1.5 km of steep steps and 183 m of climb. Free and open all hours; go up at dusk.",
+        "tags": [
+          "hike",
+          "viewpoint",
+          "walk"
+        ],
+        "cityId": "taiwan-taipei",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 100,
+        "neighborhood": "Xinyi"
+      },
+      {
+        "id": "taiwan-tpe-huashan",
+        "lat": 25.0438,
+        "lng": 121.5289,
+        "kind": "sight",
+        "name": "Huashan 1914 Creative Park",
+        "note": "An old winery turned culture park. The grounds are free and open all day; the shows inside charge.",
+        "tags": [
+          "architecture",
+          "art",
+          "contemporary"
+        ],
+        "cityId": "taiwan-taipei",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Zhongzheng"
+      },
+      {
+        "id": "taiwan-tpe-songshan-park",
+        "lat": 25.0438,
+        "lng": 121.5606,
+        "kind": "sight",
+        "name": "Songshan Cultural and Creative Park",
+        "note": "A 1937 Japanese-era tobacco factory, closed in 1998 and now a culture park. Free to walk in, 08:00 to 22:00; the exhibitions charge.",
+        "tags": [
+          "architecture",
+          "history",
+          "contemporary"
+        ],
+        "opens": "08:00",
+        "cityId": "taiwan-taipei",
+        "closes": "22:00",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Xinyi"
+      },
+      {
+        "id": "taiwan-tpe-red-house",
+        "lat": 25.0421,
+        "lng": 121.5069,
+        "kind": "sight",
+        "name": "Red House, Ximending",
+        "note": "Kondo Juro's 1908 market hall. Free, closed Mondays, open to 21:00 Fridays and Sundays and 22:00 Saturdays; come at the weekend for the craft market.",
+        "tags": [
+          "history",
+          "architecture",
+          "shopping"
+        ],
+        "opens": "11:00",
+        "cityId": "taiwan-taipei",
+        "closes": "20:00",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 4,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 45,
+        "neighborhood": "Ximending"
+      },
+      {
+        "id": "taiwan-tpe-raohe",
+        "lat": 25.0509,
+        "lng": 121.5775,
+        "kind": "market",
+        "name": "Raohe Street Night Market",
+        "note": "Free to walk in, 17:00 to midnight. Eat the pepper buns, the herbal pork rib soup and the oyster vermicelli.",
+        "tags": [
+          "food",
+          "market",
+          "nightlife"
+        ],
+        "opens": "17:00",
+        "cityId": "taiwan-taipei",
+        "closes": "23:59",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Songshan"
+      },
+      {
+        "id": "taiwan-tpe-ningxia",
+        "lat": 25.0567,
+        "lng": 121.5154,
+        "kind": "market",
+        "name": "Ningxia Night Market",
+        "note": "The night market by the Zhongshan and Main Station beds, free entry from 17:00 to 23:30: the easy first-night dinner.",
+        "tags": [
+          "food",
+          "market",
+          "local"
+        ],
+        "opens": "17:00",
+        "cityId": "taiwan-taipei",
+        "closes": "23:30",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Datong"
+      },
+      {
+        "id": "taiwan-jif-jie-jiao",
+        "lat": 25.109,
+        "lng": 121.8455,
+        "kind": "meal",
+        "name": "Jiufen Jie Jiao Traditional Diner",
+        "note": "A sit-down lunch on the old street: xiao long bao set NT$120, greens NT$50, beer NT$100. Google 4.6 from 1,340 reviews; open daily 11:00 to 20:00.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "11:00",
+        "cityId": "taiwan-jiufen",
+        "closes": "20:00",
+        "costUsd": 6,
+        "bestTime": "midday",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Jiufen Old Street"
+      },
+      {
+        "id": "taiwan-jif-grandma-lai",
+        "lat": 25.1084,
+        "lng": 121.844,
+        "kind": "meal",
+        "name": "Grandma Lai's Taro Balls",
+        "note": "Taro balls, the Jiufen dessert, at NT$100 a large bowl. Google 3.9 from 2,591 reviews, famous more than loved; 08:00 to 20:00 daily.",
+        "tags": [
+          "food",
+          "iconic"
+        ],
+        "opens": "08:00",
+        "cityId": "taiwan-jiufen",
+        "closes": "20:00",
+        "costUsd": 3,
+        "bestTime": "afternoon",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Jiufen Old Street"
+      },
+      {
+        "id": "taiwan-jif-ah-lan",
+        "lat": 25.1088,
+        "lng": 121.8444,
+        "kind": "meal",
+        "name": "Ah Lan Herb Rice Cakes",
+        "note": "Herb rice cakes at about NT$20 each; buy a few and eat as you walk. 09:00 to 19:00, to 20:30 on Saturdays and Sundays.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "09:00",
+        "cityId": "taiwan-jiufen",
+        "closes": "19:00",
+        "costUsd": 2,
+        "bestTime": "afternoon",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 20,
+        "neighborhood": "Jiufen Old Street"
+      },
+      {
+        "id": "taiwan-jif-teahouse",
+        "lat": 25.1082,
+        "lng": 121.8435,
+        "kind": "drink",
+        "name": "Jiufen Teahouse",
+        "note": "A tea set with the hillside below you, about NT$500 to 800 a head by one reviewer's count; Google 4.8. Open 11:00 to 20:00, best late afternoon once the day tours leave.",
+        "tags": [
+          "viewpoint",
+          "local"
+        ],
+        "opens": "11:00",
+        "cityId": "taiwan-jiufen",
+        "closes": "20:00",
+        "costUsd": 18,
+        "bestTime": "afternoon",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "142 Jishan Street"
+      },
+      {
+        "id": "taiwan-jif-gold-museum",
+        "lat": 25.1061,
+        "lng": 121.8596,
+        "kind": "museum",
+        "name": "Gold Museum, Jinguashi",
+        "note": "A Japanese-era mine with a 220 kg gold bar you can touch and Crown Prince Hirohito's chalet. NT$80; gold panning needs a ticket in advance. Weekends to 18:00; closed the first Monday of each month.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "09:30",
+        "cityId": "taiwan-jiufen",
+        "closes": "17:00",
+        "costUsd": 2,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 180,
+        "neighborhood": "Jinguashi"
+      },
+      {
+        "id": "taiwan-jif-shengping-theater",
+        "lat": 25.1086,
+        "lng": 121.8434,
+        "kind": "museum",
+        "name": "Shengping Theater",
+        "note": "A restored 1910s Japanese-era theatre. Free, 09:30 to 17:00 (18:00 at weekends), shut the first Monday of each month.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "opens": "09:30",
+        "cityId": "taiwan-jiufen",
+        "closes": "17:00",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Jiufen Old Street"
+      },
+      {
+        "id": "taiwan-jif-old-street",
+        "lat": 25.1098,
+        "lng": 121.8452,
+        "kind": "walk",
+        "name": "Jiufen Old Street (Jishan Street)",
+        "note": "The covered lane of the old gold town, free, shops roughly 10:00 to 20:00. Worst Friday to Sunday; walk it after the day tours have gone back to Taipei.",
+        "tags": [
+          "history",
+          "food",
+          "shopping",
+          "iconic"
+        ],
+        "opens": "10:00",
+        "cityId": "taiwan-jiufen",
+        "closes": "20:00",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 120,
+        "neighborhood": "Jishan Street"
+      },
+      {
+        "id": "taiwan-jif-golden-waterfall",
+        "lat": 25.1171,
+        "lng": 121.8615,
+        "kind": "outdoor",
+        "name": "Golden Waterfall",
+        "note": "Water stained orange by minerals from the old mines. Free, open all hours, 20 minutes is enough; best after rain.",
+        "tags": [
+          "nature",
+          "viewpoint"
+        ],
+        "cityId": "taiwan-jiufen",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 20,
+        "neighborhood": "Jinguashi"
+      },
+      {
+        "id": "taiwan-jif-ogon-shrine",
+        "lat": 25.1049,
+        "lng": 121.8587,
+        "kind": "sight",
+        "name": "Jinguashi Shinto Shrine ruins",
+        "note": "Built in 1898; the torii and stone pillars still stand at the top of about 30 minutes of stone steps. Free, open all hours.",
+        "tags": [
+          "history",
+          "hike",
+          "viewpoint"
+        ],
+        "cityId": "taiwan-jiufen",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Jinguashi"
+      },
+      {
+        "id": "taiwan-jif-qitang",
+        "lat": 25.1095,
+        "lng": 121.8587,
+        "kind": "walk",
+        "name": "Qitang Old Street",
+        "note": "The old miners' quarter of painted stairs, free and far quieter than Jiufen.",
+        "tags": [
+          "history",
+          "walk",
+          "local"
+        ],
+        "cityId": "taiwan-jiufen",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Jinguashi"
+      },
+      {
+        "id": "taiwan-jif-mount-keelung",
+        "lat": 25.1117,
+        "lng": 121.8475,
+        "kind": "outdoor",
+        "name": "Mount Keelung trail",
+        "note": "About 1 km of stone steps to a view over Jiufen and the East China Sea. Free, open all hours.",
+        "tags": [
+          "hike",
+          "viewpoint"
+        ],
+        "cityId": "taiwan-jiufen",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Jiufen"
+      },
+      {
+        "id": "taiwan-jif-shifen-waterfall",
+        "lat": 25.049,
+        "lng": 121.7875,
+        "kind": "outdoor",
+        "name": "Shifen Waterfall",
+        "note": "A 40 m wide fall on the Pingxi line, with trains about hourly. Free, 09:00 to 16:30.",
+        "tags": [
+          "nature"
+        ],
+        "opens": "09:00",
+        "cityId": "taiwan-jiufen",
+        "closes": "16:30",
+        "costUsd": 0,
+        "bestTime": "midday",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Shifen, Pingxi line"
+      },
+      {
+        "id": "taiwan-jif-shifen-old-street",
+        "lat": 25.0424,
+        "lng": 121.7764,
+        "kind": "experience",
+        "name": "Shifen Old Street",
+        "note": "Where sky lanterns go up from the rail tracks: about NT$250 for a small one, up to NT$600. Do it on the same Pingxi line trip as the waterfall.",
+        "tags": [
+          "local",
+          "iconic"
+        ],
+        "cityId": "taiwan-jiufen",
+        "costUsd": 8,
+        "bestTime": "afternoon",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Shifen, Pingxi line"
+      },
+      {
+        "id": "taiwan-sml-thao-chief",
+        "lat": 23.8486,
+        "lng": 120.9305,
+        "kind": "meal",
+        "name": "Thao Chief Yuan's Kitchen",
+        "note": "Thao cooking: president fish, bamboo-tube rice and the ailanthus prickly-ash omelet, about NT$250 a head. Closed Wednesdays and Thursdays, weekday break 15:00 to 16:00; some reviewers call it overpriced.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "11:00",
+        "cityId": "taiwan-sunmoonlake",
+        "closes": "20:00",
+        "costUsd": 8,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [
+          3,
+          4
+        ],
+        "durationMin": 90,
+        "neighborhood": "Ita Thao, Yiyong Street"
+      },
+      {
+        "id": "taiwan-sml-tea-eggs",
+        "lat": 23.8525,
+        "lng": 120.9131,
+        "kind": "meal",
+        "name": "Grandma's Tea Eggs",
+        "note": "Tea eggs cooked with Puli shiitake, NT$15 each, by the pier where the boats stop. A snack, not lunch; 09:30 to 17:00 daily.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "09:30",
+        "cityId": "taiwan-sunmoonlake",
+        "closes": "17:00",
+        "costUsd": 1,
+        "bestTime": "midday",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 15,
+        "neighborhood": "Xuanguang Pier"
+      },
+      {
+        "id": "taiwan-sml-oriental-brasserie",
+        "lat": 23.863,
+        "lng": 120.9086,
+        "kind": "meal",
+        "name": "Oriental Brasserie, The Lalu",
+        "note": "The Lalu's 7th-floor restaurant: lunch set or weekend buffet NT$1,580 plus service. Lunch 11:30 to 14:00, dinner 18:00 to 22:00, daily.",
+        "tags": [
+          "food",
+          "viewpoint"
+        ],
+        "opens": "11:30",
+        "cityId": "taiwan-sunmoonlake",
+        "closes": "22:00",
+        "costUsd": 48,
+        "bestTime": "midday",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 120,
+        "neighborhood": "The Lalu, 7th floor"
+      },
+      {
+        "id": "taiwan-sml-ken-can",
+        "lat": 23.8709,
+        "lng": 120.9235,
+        "kind": "meal",
+        "name": "KEN CAN",
+        "note": "Cantonese set menus from NT$2,980, the splurge dinner. Dinner 18:00 to 21:00; only one source lists lunch, so check before planning on it.",
+        "tags": [
+          "food"
+        ],
+        "opens": "18:00",
+        "cityId": "taiwan-sunmoonlake",
+        "closes": "21:00",
+        "costUsd": 90,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 120,
+        "neighborhood": "Fleur de Chine, 2nd floor"
+      },
+      {
+        "id": "taiwan-sml-wen-wu",
+        "lat": 23.87,
+        "lng": 120.9275,
+        "kind": "sight",
+        "name": "Wen Wu Temple",
+        "note": "Built in 1938 after the 1919 dam flooded two temples; the halls standing now date from 1969. Free, 08:00 to 20:00; go round the back for the lake view.",
+        "tags": [
+          "church",
+          "history",
+          "viewpoint"
+        ],
+        "opens": "08:00",
+        "cityId": "taiwan-sunmoonlake",
+        "closes": "20:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "North shore"
+      },
+      {
+        "id": "taiwan-sml-ci-en-pagoda",
+        "lat": 23.842,
+        "lng": 120.9208,
+        "kind": "sight",
+        "name": "Ci En Pagoda",
+        "note": "A 46 m pagoda Chiang Kai-shek finished in April 1971 for his mother, on a 954 m hill. Free, 09:00 to 16:30.",
+        "tags": [
+          "history",
+          "viewpoint",
+          "hike"
+        ],
+        "opens": "09:00",
+        "cityId": "taiwan-sunmoonlake",
+        "closes": "16:30",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "South shore"
+      },
+      {
+        "id": "taiwan-sml-xuanguang",
+        "lat": 23.8521,
+        "lng": 120.9136,
+        "kind": "sight",
+        "name": "Xuanguang Temple",
+        "note": "A small temple at the pier and the start of the trail up to Xuanzang Temple. Free, 08:00 to 17:00.",
+        "tags": [
+          "church",
+          "walk"
+        ],
+        "opens": "08:00",
+        "cityId": "taiwan-sunmoonlake",
+        "closes": "17:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Xuanguang Pier"
+      },
+      {
+        "id": "taiwan-sml-aboriginal-village",
+        "lat": 23.8653,
+        "lng": 120.9482,
+        "kind": "experience",
+        "name": "Formosan Aboriginal Culture Village",
+        "note": "Reconstructed indigenous villages plus rides on one NT$1,100 ticket, which makes it most of a day. 09:30 to 17:00 (17:30 at weekends); booking online is optional.",
+        "tags": [
+          "history",
+          "adventure"
+        ],
+        "opens": "09:30",
+        "cityId": "taiwan-sunmoonlake",
+        "closes": "17:00",
+        "costUsd": 33,
+        "bestTime": "midday",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 300,
+        "neighborhood": "East of the lake"
+      },
+      {
+        "id": "taiwan-sml-ropeway",
+        "lat": 23.8521,
+        "lng": 120.9348,
+        "kind": "sight",
+        "name": "Sun Moon Lake Ropeway",
+        "note": "The lake from above, NT$420 return since 1 June 2026. 10:30 to 16:00 weekdays, 10:00 to 16:30 weekends, with a monthly maintenance day to check.",
+        "tags": [
+          "viewpoint"
+        ],
+        "opens": "10:30",
+        "cityId": "taiwan-sunmoonlake",
+        "closes": "16:00",
+        "costUsd": 13,
+        "bestTime": "afternoon",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Ita Thao"
+      },
+      {
+        "id": "taiwan-sml-xiangshan",
+        "lat": 23.852,
+        "lng": 120.9023,
+        "kind": "sight",
+        "name": "Xiangshan Visitor Center",
+        "note": "Dan Norihiko's visitor centre and the start of the lake bikeway. No fee is listed, so treat it as free but check the price; 09:00 to 17:00.",
+        "tags": [
+          "architecture",
+          "walk"
+        ],
+        "opens": "09:00",
+        "cityId": "taiwan-sunmoonlake",
+        "closes": "17:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Xiangshan"
+      },
+      {
+        "id": "taiwan-sml-puli-brewery",
+        "lat": 23.9681,
+        "lng": 120.9606,
+        "kind": "museum",
+        "name": "Puli Brewery",
+        "note": "A Shaoxing wine museum and shop about 15 km north of the lake. Free, 09:00 to 17:00 (17:30 at weekends).",
+        "tags": [
+          "museum",
+          "wine"
+        ],
+        "opens": "09:00",
+        "cityId": "taiwan-sunmoonlake",
+        "closes": "17:00",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Puli, 15 km north"
+      },
+      {
+        "id": "taiwan-tnn-a-hsing-congee",
+        "lat": 23.0001,
+        "lng": 120.1922,
+        "kind": "meal",
+        "name": "A Hsing Congee",
+        "note": "Milkfish congee from NT$80, bowls up to NT$145, a Bib Gourmand on Minzu Road. Breakfast and early lunch, 06:00 to 12:50; cash, closed Mondays.",
+        "tags": [
+          "food",
+          "local",
+          "earlystart"
+        ],
+        "opens": "06:00",
+        "cityId": "taiwan-tainan",
+        "closes": "12:50",
+        "costUsd": 3,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 60,
+        "neighborhood": "West Central, Minzu Road"
+      },
+      {
+        "id": "taiwan-tnn-yi-wei-pin",
+        "lat": 22.9976,
+        "lng": 120.1989,
+        "kind": "meal",
+        "name": "Yi Wei Pin",
+        "note": "Wa gui, the steamed bowl rice cake, at NT$35 to 40 and fish thick soup at NT$35, Bib Gourmand. Cash, closed Tuesdays.",
+        "tags": [
+          "food",
+          "local",
+          "market"
+        ],
+        "opens": "05:00",
+        "cityId": "taiwan-tainan",
+        "closes": "17:00",
+        "costUsd": 2,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [
+          2
+        ],
+        "durationMin": 60,
+        "neighborhood": "Yongle Market"
+      },
+      {
+        "id": "taiwan-tnn-a-xing-milkfish",
+        "lat": 23.0065,
+        "lng": 120.1934,
+        "kind": "meal",
+        "name": "A Xing Milkfish",
+        "note": "Garlic rice NT$30 with milkfish skin or fishball soup NT$90, Bib Gourmand. Cash, open daily 07:30 to 14:00.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "07:30",
+        "cityId": "taiwan-tainan",
+        "closes": "14:00",
+        "costUsd": 4,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "North, Wenxian Road"
+      },
+      {
+        "id": "taiwan-tnn-hsi-lo-tien",
+        "lat": 23.0015,
+        "lng": 120.2074,
+        "kind": "meal",
+        "name": "Hsi Lo Tien Beef Soup",
+        "note": "Sesame beef soup at NT$120, 150 or 200 from 04:30: the Tainan breakfast. Cash, closed Mondays and Tuesdays, done by 13:00.",
+        "tags": [
+          "food",
+          "local",
+          "earlystart"
+        ],
+        "opens": "04:30",
+        "cityId": "taiwan-tainan",
+        "closes": "13:00",
+        "costUsd": 4,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [
+          1,
+          2
+        ],
+        "durationMin": 60,
+        "neighborhood": "North, Gongyuan South Road"
+      },
+      {
+        "id": "taiwan-tnn-yuan-zai-hui",
+        "lat": 22.9905,
+        "lng": 120.1967,
+        "kind": "meal",
+        "name": "Yuan Zai Hui (Guohua Street)",
+        "note": "Eight-treasure shaved ice for NT$60, cash. Michelin has it closed Mondays and Thursdays, another guide says Mondays alone, so check before a Thursday.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "09:00",
+        "cityId": "taiwan-tainan",
+        "closes": "22:00",
+        "costUsd": 2,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [
+          1,
+          4
+        ],
+        "durationMin": 30,
+        "neighborhood": "Guohua Street"
+      },
+      {
+        "id": "taiwan-tnn-anping-fort",
+        "lat": 23.0009,
+        "lng": 120.1606,
+        "kind": "sight",
+        "name": "Anping Old Fort (Fort Zeelandia)",
+        "note": "The Dutch fort of 1624 to 1634, taken by Koxinga in 1662; find the surviving south wall under the banyan roots. NT$70. Sources disagree on the times, so hours vary, check.",
+        "tags": [
+          "history",
+          "castle",
+          "iconic"
+        ],
+        "cityId": "taiwan-tainan",
+        "costUsd": 2,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Anping"
+      },
+      {
+        "id": "taiwan-tnn-chihkan-tower",
+        "lat": 22.9975,
+        "lng": 120.2028,
+        "kind": "sight",
+        "name": "Chihkan Tower (Fort Provintia)",
+        "note": "A Dutch outpost of 1653, surrendered in 1662. NT$70, open to 21:30; under restoration as of October 2026, so the Sea God Temple and turtle stelae may be screened.",
+        "tags": [
+          "history",
+          "castle"
+        ],
+        "opens": "08:30",
+        "cityId": "taiwan-tainan",
+        "closes": "21:30",
+        "costUsd": 2,
+        "bestTime": "evening",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "West Central"
+      },
+      {
+        "id": "taiwan-tnn-confucius-temple",
+        "lat": 22.9906,
+        "lng": 120.2041,
+        "kind": "sight",
+        "name": "Confucius Temple",
+        "note": "Taiwan's first Confucian academy, more than 300 years old. NT$70, open to 21:00 on Fridays and Saturdays; the ceremony is on 28 September.",
+        "tags": [
+          "church",
+          "history",
+          "architecture"
+        ],
+        "opens": "08:30",
+        "cityId": "taiwan-tainan",
+        "closes": "17:20",
+        "costUsd": 2,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "West Central"
+      },
+      {
+        "id": "taiwan-tnn-museum-taiwan-history",
+        "lat": 23.0579,
+        "lng": 120.235,
+        "kind": "museum",
+        "name": "National Museum of Taiwan History",
+        "note": "The national history museum, out in Annan beside the silted Taijiang lagoon, so take a taxi or bus. NT$100, closed Mondays.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "09:00",
+        "cityId": "taiwan-tainan",
+        "closes": "17:00",
+        "costUsd": 3,
+        "bestTime": "morning",
+        "touristy": 2,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 150,
+        "neighborhood": "Annan"
+      },
+      {
+        "id": "taiwan-tnn-museum-literature",
+        "lat": 22.992,
+        "lng": 120.2046,
+        "kind": "museum",
+        "name": "National Museum of Taiwan Literature",
+        "note": "In Moriyama Matsunosuke's 1916 prefectural hall, bombed in the war and restored. Free, closed Mondays.",
+        "tags": [
+          "museum",
+          "history",
+          "architecture"
+        ],
+        "opens": "09:00",
+        "cityId": "taiwan-tainan",
+        "closes": "18:00",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 75,
+        "neighborhood": "West Central"
+      },
+      {
+        "id": "taiwan-tnn-chimei",
+        "lat": 22.9346,
+        "lng": 120.2259,
+        "kind": "museum",
+        "name": "Chimei Museum",
+        "note": "Founded in 1992 by Chi Mei's Shi Wen-long, with more than 1,370 violins. NT$200, closed Wednesdays, last entry 16:30 to 17:00.",
+        "tags": [
+          "museum",
+          "art",
+          "music"
+        ],
+        "opens": "09:30",
+        "cityId": "taiwan-tainan",
+        "closes": "17:30",
+        "costUsd": 6,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [
+          3
+        ],
+        "durationMin": 180,
+        "neighborhood": "South of the centre"
+      },
+      {
+        "id": "taiwan-tnn-anping-tree-house",
+        "lat": 23.0033,
+        "lng": 120.1596,
+        "kind": "sight",
+        "name": "Anping Tree House",
+        "note": "A late-19th-century Tait & Co warehouse swallowed by banyan. NT$70, 08:30 to 17:30, a few minutes' walk from Anping Old Fort.",
+        "tags": [
+          "history",
+          "nature"
+        ],
+        "opens": "08:30",
+        "cityId": "taiwan-tainan",
+        "closes": "17:30",
+        "costUsd": 2,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Anping"
+      },
+      {
+        "id": "taiwan-tnn-eternal-golden-fort",
+        "lat": 22.9884,
+        "lng": 120.16,
+        "kind": "sight",
+        "name": "Eternal Golden Fort",
+        "note": "A moated fort with four bastions on the Anping side. NT$70, 08:30 to 17:30.",
+        "tags": [
+          "history",
+          "castle"
+        ],
+        "opens": "08:30",
+        "cityId": "taiwan-tainan",
+        "closes": "17:30",
+        "costUsd": 2,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Anping"
+      },
+      {
+        "id": "taiwan-tnn-grand-mazu",
+        "lat": 22.9966,
+        "lng": 120.2015,
+        "kind": "sight",
+        "name": "Grand Mazu Temple",
+        "note": "The mansion of the Ming Prince Ningjing, turned into a Mazu temple after 1683. Free, 06:00 to 21:00.",
+        "tags": [
+          "church",
+          "history"
+        ],
+        "opens": "06:00",
+        "cityId": "taiwan-tainan",
+        "closes": "21:00",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "West Central"
+      },
+      {
+        "id": "taiwan-tnn-koxinga-shrine",
+        "lat": 22.988,
+        "lng": 120.2082,
+        "kind": "sight",
+        "name": "Koxinga Shrine",
+        "note": "A shrine to Koxinga since 1662; look for the blue-eyed door gods. Free, 08:30 to 17:30.",
+        "tags": [
+          "history",
+          "church"
+        ],
+        "opens": "08:30",
+        "cityId": "taiwan-tainan",
+        "closes": "17:30",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "West Central"
+      },
+      {
+        "id": "taiwan-tnn-shennong-street",
+        "lat": 22.9976,
+        "lng": 120.1966,
+        "kind": "walk",
+        "name": "Shennong Street",
+        "note": "A Qing-era street of the old Five Channels port. Free; come in the evening.",
+        "tags": [
+          "history",
+          "walk",
+          "architecture"
+        ],
+        "cityId": "taiwan-tainan",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "West Central"
+      },
+      {
+        "id": "taiwan-tnn-hayashi",
+        "lat": 22.9923,
+        "lng": 120.2024,
+        "kind": "sight",
+        "name": "Hayashi Department Store",
+        "note": "A 1932 Japanese department store: go up to the rooftop shrine and find the WWII bomb damage. Free to enter, 11:00 to 21:00.",
+        "tags": [
+          "history",
+          "architecture",
+          "shopping"
+        ],
+        "opens": "11:00",
+        "cityId": "taiwan-tainan",
+        "closes": "21:00",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 40,
+        "neighborhood": "West Central"
+      },
+      {
+        "id": "taiwan-hua-yeh-hsiang",
+        "lat": 23.9746,
+        "lng": 121.6041,
+        "kind": "meal",
+        "name": "Yeh-hsiang Wonton",
+        "note": "Wonton soup, about NT$80 for a bowl of ten, with more than 8,000 Google reviews. Mornings, 09:30 to 13:30, and closed Sundays.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "09:30",
+        "cityId": "taiwan-hualien",
+        "closes": "13:30",
+        "costUsd": 2,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [
+          0
+        ],
+        "durationMin": 45,
+        "neighborhood": "City centre"
+      },
+      {
+        "id": "taiwan-hua-zhou-jia",
+        "lat": 23.9771,
+        "lng": 121.6091,
+        "kind": "meal",
+        "name": "Zhou Jia Steamed Dumplings",
+        "note": "Steamed dumplings and xiaolongbao, about NT$70 for ten; Google 3.9 from over 6,000 reviews. Closed Wednesdays, open to 22:00.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "09:00",
+        "cityId": "taiwan-hualien",
+        "closes": "22:00",
+        "costUsd": 2,
+        "bestTime": "any",
+        "touristy": 4,
+        "closedDays": [
+          3
+        ],
+        "durationMin": 45,
+        "neighborhood": "City centre"
+      },
+      {
+        "id": "taiwan-hua-gongzheng",
+        "lat": 23.9734,
+        "lng": 121.606,
+        "kind": "meal",
+        "name": "Gongzheng Baozi",
+        "note": "Xiaolongbao at NT$5 each, 10 for NT$50 in late 2023, so expect a little more; it has moved to 46 Ren'ai Street. Open daily 09:20 to 21:20.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "09:20",
+        "cityId": "taiwan-hualien",
+        "closes": "21:20",
+        "costUsd": 2,
+        "bestTime": "any",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "46 Ren'ai Street"
+      },
+      {
+        "id": "taiwan-hua-mr-goose",
+        "lat": 23.9812,
+        "lng": 121.6052,
+        "kind": "meal",
+        "name": "Mr Goose, Linsen branch",
+        "note": "Goose plate NT$150 and greens NT$70, so about NT$220 a head; Google 4.2. Closed Wednesdays, 11:00 to 21:00.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "11:00",
+        "cityId": "taiwan-hualien",
+        "closes": "21:00",
+        "costUsd": 7,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [
+          3
+        ],
+        "durationMin": 75,
+        "neighborhood": "Linsen Road"
+      },
+      {
+        "id": "taiwan-hua-taroko-visitor-center",
+        "lat": 24.1581,
+        "lng": 121.6222,
+        "kind": "sight",
+        "name": "Taroko National Park Visitor Center",
+        "note": "Most Taroko trails are still closed after the 2024 quake; the Taroko Terrace trail here is partly open. No fee listed, so check the price. Shut the 2nd Monday monthly; shuttle 310, NT$154.",
+        "tags": [
+          "nature",
+          "walk",
+          "museum"
+        ],
+        "opens": "08:30",
+        "cityId": "taiwan-hualien",
+        "closes": "17:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Taroko entrance"
+      },
+      {
+        "id": "taiwan-hua-tianxiang",
+        "lat": 24.1822,
+        "lng": 121.4944,
+        "kind": "outdoor",
+        "name": "Tianxiang Recreation Area (Tabido trail)",
+        "note": "Open, unlike most of the gorge, but Highway 8 only lets traffic through in timed windows that change monthly (Dec 2026: 06:30 to 08:00 first). The Tabido and Wen Tianxiang trails start here. Free; monkeys grab food.",
+        "tags": [
+          "walk",
+          "nature",
+          "viewpoint"
+        ],
+        "cityId": "taiwan-hualien",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Tianxiang, Taroko"
+      },
+      {
+        "id": "taiwan-hua-qingshui-cliffs",
+        "lat": 24.2189,
+        "lng": 121.6931,
+        "kind": "outdoor",
+        "name": "Qingshui Cliffs",
+        "note": "Cliffs dropping straight into the Pacific on Highway 9. The viewpoint is open, the trails near it are closed, and you need a car or taxi. Free.",
+        "tags": [
+          "coast",
+          "viewpoint",
+          "iconic"
+        ],
+        "cityId": "taiwan-hualien",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Highway 9"
+      },
+      {
+        "id": "taiwan-hua-qixingtan",
+        "lat": 24.0314,
+        "lng": 121.6272,
+        "kind": "outdoor",
+        "name": "Qixingtan Beach",
+        "note": "A pebble bay north of the city on the 310 shuttle route. Free; leave the stones where they are.",
+        "tags": [
+          "beach",
+          "coast"
+        ],
+        "cityId": "taiwan-hualien",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Qixingtan"
+      },
+      {
+        "id": "taiwan-hua-katsuo-museum",
+        "lat": 24.0272,
+        "lng": 121.6291,
+        "kind": "museum",
+        "name": "Chihsingtan Katsuo Museum",
+        "note": "A former bonito-flake factory by Qixingtan. Free to enter by reviewers' accounts, the DIY session about NT$150; 09:00 to 18:00 daily.",
+        "tags": [
+          "museum",
+          "food",
+          "history"
+        ],
+        "opens": "09:00",
+        "cityId": "taiwan-hualien",
+        "closes": "18:00",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Qixingtan"
+      },
+      {
+        "id": "taiwan-hua-pine-garden",
+        "lat": 23.9829,
+        "lng": 121.6155,
+        "kind": "sight",
+        "name": "Pine Garden",
+        "note": "A 1940s Japanese military compound over the river mouth, now a gallery. About NT$60, 09:00 to 18:00 daily.",
+        "tags": [
+          "history",
+          "art",
+          "viewpoint"
+        ],
+        "opens": "09:00",
+        "cityId": "taiwan-hualien",
+        "closes": "18:00",
+        "costUsd": 2,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Above the river mouth"
+      },
+      {
+        "id": "taiwan-hua-railway-park",
+        "lat": 23.9746,
+        "lng": 121.6105,
+        "kind": "museum",
+        "name": "Hualien Railway Culture Park",
+        "note": "The 1932 railway buildings, free. Open Wednesday to Sunday, 10:00 to 18:00.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "10:00",
+        "cityId": "taiwan-hualien",
+        "closes": "18:00",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [
+          1,
+          2
+        ],
+        "durationMin": 60,
+        "neighborhood": "City centre"
+      },
+      {
+        "id": "taiwan-hua-stone-sculpture",
+        "lat": 23.9896,
+        "lng": 121.6282,
+        "kind": "museum",
+        "name": "Hualien County Stone Sculpture Museum",
+        "note": "Hualien's marble trade, in carved stone. About NT$20 by reviewers' accounts; Tuesday to Sunday, 09:00 to 17:00.",
+        "tags": [
+          "museum",
+          "art"
+        ],
+        "opens": "09:00",
+        "cityId": "taiwan-hualien",
+        "closes": "17:00",
+        "costUsd": 1,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 60,
+        "neighborhood": "Seafront"
+      },
+      {
+        "id": "taiwan-hua-jian-qingxiu",
+        "lat": 23.9737,
+        "lng": 121.5647,
+        "kind": "sight",
+        "name": "Ji'an Qingxiu Temple",
+        "note": "A Shingon temple from the Japanese-era Yoshino immigrant village, with 88 statues. About NT$30; Tuesday to Sunday, 08:30 to 17:00.",
+        "tags": [
+          "church",
+          "history"
+        ],
+        "opens": "08:30",
+        "cityId": "taiwan-hualien",
+        "closes": "17:00",
+        "costUsd": 1,
+        "bestTime": "morning",
+        "touristy": 2,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 45,
+        "neighborhood": "Ji'an"
+      },
+      {
+        "id": "taiwan-hua-dongdamen",
+        "lat": 23.9736,
+        "lng": 121.6109,
+        "kind": "market",
+        "name": "Dongdamen Night Market",
+        "note": "Free to walk in, 18:00 to midnight: dinner on the evening you get back from Taroko.",
+        "tags": [
+          "food",
+          "market",
+          "nightlife"
+        ],
+        "opens": "18:00",
+        "cityId": "taiwan-hualien",
+        "closes": "23:59",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "City centre"
+      },
+      {
+        "id": "taiwan-jif-crown-prince-chalet",
+        "lat": 25.1077,
+        "lng": 121.8584,
+        "kind": "sight",
+        "name": "Crown Prince Chalet, Jinguashi",
+        "note": "A Japanese wooden mansion the Tanaka Mining Co. built in 1922 for a visit by Crown Prince Hirohito, who never came. It stands in the Gold Museum park and is reportedly not regularly open inside, so see the timber exterior and grounds. Hours vary, check, and check the price.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "taiwan-jiufen",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 20,
+        "neighborhood": "Jinguashi, Gold Museum park"
+      },
+      {
+        "id": "taiwan-jif-13-levels",
+        "lat": 25.1183,
+        "lng": 121.8647,
+        "kind": "sight",
+        "name": "Remains of the 13 Levels",
+        "note": "A copper and gold smelter the Japanese built in 1933, stepped up the hillside; Allied prisoners of war were held at mines nearby from 1942 to 1945. Look at the tiers from the roadside viewpoint. Free, open all hours; lit at night since 2019 (schedule unchecked).",
+        "tags": [
+          "history",
+          "viewpoint"
+        ],
+        "cityId": "taiwan-jiufen",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 20,
+        "neighborhood": "Shuinandong"
+      },
+      {
+        "id": "taiwan-jif-houtong",
+        "lat": 25.0869,
+        "lng": 121.8279,
+        "kind": "sight",
+        "name": "Houtong Coal Mine Ecological Park",
+        "note": "A coal mine worked from 1930 until 1990, now a free park by Houtong station. Do not miss the coal transport bridge, the Ruisan coal preparation plant and the Japanese shrine remains. 08:00 to 18:00; go on a weekday morning. Google 4.5.",
+        "tags": [
+          "history"
+        ],
+        "opens": "08:00",
+        "cityId": "taiwan-jiufen",
+        "closes": "18:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Houtong, Ruifang (TRA station)"
+      },
+      {
+        "id": "taiwan-jif-ershawan",
+        "lat": 25.1375,
+        "lng": 121.7575,
+        "kind": "sight",
+        "name": "Ershawan Battery (Haimen Tianxian)",
+        "note": "A battery first built in 1840 in the Opium War, rebuilt by Liu Ming-chuan in 1884 for the Sino-French War, and now a class-one national monument. See the Haimen Tianxian gate and the gun positions. Free; one source says 09:00 to 17:00, another all hours, so check.",
+        "tags": [
+          "history",
+          "castle"
+        ],
+        "cityId": "taiwan-jiufen",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Zhongzheng, Keelung"
+      },
+      {
+        "id": "taiwan-jif-heping-island",
+        "lat": 25.161,
+        "lng": 121.7639,
+        "kind": "sight",
+        "name": "Heping Island Park",
+        "note": "Rock coast carved by wind and waves, under military control until the 1960s and fully reopened in June 2012. About US$3.70; 08:00 to 18:00 November to April, to 19:00 May to October, last entry an hour before, shut in bad weather. Google 4.4.",
+        "tags": [
+          "coast",
+          "nature"
+        ],
+        "opens": "08:00",
+        "cityId": "taiwan-jiufen",
+        "closes": "18:00",
+        "costUsd": 3.7,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Heping Island, Keelung"
+      },
+      {
+        "id": "taiwan-jif-marine-museum",
+        "lat": 25.14,
+        "lng": 121.7986,
+        "kind": "museum",
+        "name": "National Museum of Marine Science and Technology",
+        "note": "Opened in 2014 inside the North Thermal Power Plant, built by the Japanese in 1937 and shut in 1981. NT$200 for the main halls, IMAX extra. 09:00 to 17:00 (one source says 18:00 at weekends), closed Mondays; a good rainy-day pick. Google 4.2.",
+        "tags": [
+          "museum"
+        ],
+        "opens": "09:00",
+        "cityId": "taiwan-jiufen",
+        "closes": "17:00",
+        "costUsd": 6,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 150,
+        "neighborhood": "Badouzi, Keelung (Haikeguan station)"
+      },
+      {
+        "id": "taiwan-sml-chung-tai-museum",
+        "lat": 24.0126,
+        "lng": 120.9497,
+        "kind": "museum",
+        "name": "Chung Tai World Museum",
+        "note": "Opened in 2016 by Chung Tai monastery in a Tang Chang'an-style building: Buddhist statues and steles, plus 1,273 stele rubbings from Xi'an's Beilin Museum (what is on show varies). NT$200, 09:00 to 17:00, tickets to 16:30; closed Mondays and the day after holidays.",
+        "tags": [
+          "museum",
+          "art"
+        ],
+        "opens": "09:00",
+        "cityId": "taiwan-sunmoonlake",
+        "closes": "17:00",
+        "costUsd": 6,
+        "bestTime": "morning",
+        "touristy": 2,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 150,
+        "neighborhood": "Puli, 19 km north"
+      },
+      {
+        "id": "taiwan-sml-muh-sheng",
+        "lat": 23.9656,
+        "lng": 120.9458,
+        "kind": "museum",
+        "name": "Muh Sheng Museum of Entomology",
+        "note": "An insect museum in Puli since 1974, for its butterfly and insect specimens. NT$160, 09:00 to 17:00, closed Wednesdays; pair it with Puli Brewery.",
+        "tags": [
+          "museum",
+          "nature"
+        ],
+        "opens": "09:00",
+        "cityId": "taiwan-sunmoonlake",
+        "closes": "17:00",
+        "costUsd": 4.8,
+        "bestTime": "midday",
+        "touristy": 2,
+        "closedDays": [
+          3
+        ],
+        "durationMin": 75,
+        "neighborhood": "Puli, 6-2 Nancun Road"
+      },
+      {
+        "id": "taiwan-sml-chung-tai-monastery",
+        "lat": 24.0091,
+        "lng": 120.9446,
+        "kind": "sight",
+        "name": "Chung Tai Chan Monastery",
+        "note": "Grand Master Weichueh's monastery, built 1990 to 2001 to a design by C.Y. Lee, with a tower-like main hall. No fee is mentioned, so check the price; 08:00 to 17:00, closing day unknown. Go the same morning as the Chung Tai World Museum.",
+        "tags": [
+          "church",
+          "architecture"
+        ],
+        "opens": "08:00",
+        "cityId": "taiwan-sunmoonlake",
+        "closes": "17:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Puli"
+      },
+      {
+        "id": "taiwan-sml-paper-dome",
+        "lat": 23.9414,
+        "lng": 120.927,
+        "kind": "sight",
+        "name": "Paper Dome, Taomi",
+        "note": "Shigeru Ban's church of 58 paper tubes, built in Kobe after the 1995 quake and rebuilt here in 2008 in a village hit by the 1999 quake. About NT$70; 09:30 to 17:00, listed as closed Wednesdays and Thursdays by one source, so check.",
+        "tags": [
+          "architecture",
+          "church"
+        ],
+        "opens": "09:30",
+        "cityId": "taiwan-sunmoonlake",
+        "closes": "17:00",
+        "costUsd": 2.1,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [
+          3,
+          4
+        ],
+        "durationMin": 60,
+        "neighborhood": "Taomi Village, Puli"
+      },
+      {
+        "id": "taiwan-hua-generals-house",
+        "lat": 23.9805,
+        "lng": 121.6128,
+        "kind": "sight",
+        "name": "Hualien General's House 1936",
+        "note": "Eight 1930s wooden officers' houses of the Japanese port unit; senior Allied prisoners were held at the camp next door in WWII, and campaigners saved it in 2005. See the cypress houses and air-raid shelter. Free grounds, some rooms need a minimum spend; 10:00 to 22:30.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "opens": "10:00",
+        "cityId": "taiwan-hualien",
+        "closes": "22:30",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Meilun riverside, Zhongzheng Road"
+      },
+      {
+        "id": "taiwan-hua-cultural-park",
+        "lat": 23.9761,
+        "lng": 121.6045,
+        "kind": "sight",
+        "name": "Hualien Cultural and Creative Industries Park",
+        "note": "A Japanese-era red and rice wine works, a county heritage site since 2002 and now a culture park; walk the old brewery warehouses. The operator changed in 2020, so check the price and what is showing. 10:00 to 18:00, closed Mondays.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "opens": "10:00",
+        "cityId": "taiwan-hualien",
+        "closes": "18:00",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 45,
+        "neighborhood": "144 Zhonghua Road"
+      },
+      {
+        "id": "taiwan-hua-lintianshan",
+        "lat": 23.7185,
+        "lng": 121.4015,
+        "kind": "sight",
+        "name": "Lintianshan Forestry Culture Park",
+        "note": "A logging settlement from 1918, worked by the Japanese from 1925 until logging stopped in 1988. Walk the wooden village and the old forest-railway remains. Free, 09:00 to 16:00, closed Mondays and Lunar New Year's Eve; you need a car.",
+        "tags": [
+          "history",
+          "nature"
+        ],
+        "opens": "09:00",
+        "cityId": "taiwan-hualien",
+        "closes": "16:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 2,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 90,
+        "neighborhood": "Fenglin, 36 km south by car"
+      },
+      {
+        "id": "taiwan-hua-sugar-factory",
+        "lat": 23.6591,
+        "lng": 121.4221,
+        "kind": "sight",
+        "name": "Hualien Tourist Sugar Factory",
+        "note": "A sugar mill from 1913, bombed in WWII and milling until 2002: old mill buildings and an ice cream shop. Free, tours and DIY extra, 09:00 to 18:00. Guangfu was flooded in September 2025 and an August 2026 report says exhibits are open again, so check.",
+        "tags": [
+          "history"
+        ],
+        "opens": "09:00",
+        "cityId": "taiwan-hualien",
+        "closes": "18:00",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Guangfu, 40 km south, by Guangfu station"
+      }
+    ],
+    "outings": [],
+    "sources": [
+      "https://guide.michelin.com/en/tw/taipei-region/taipei/restaurants/bib-gourmand",
+      "https://guide.michelin.com/en/tw/tainan-region/tainan/restaurants/bib-gourmand",
+      "https://www.travel.taipei/en/attraction/details/441",
+      "https://www.twtainan.net/en/attractions/detail/4493/",
+      "https://www.taipeitourism.org/taipei-museums/",
+      "https://www.taipeitravelgeek.com/michelin-bib-gourmand-taiwanese-small-eats-taipei",
+      "https://insidetainan.com/things-to-do/museums/",
+      "https://insidetainan.com/things-to-do/top-attractions/",
+      "https://insidetaichung.com/day-trips/sun-moon-lake/best-restaurants/",
+      "https://sun-moon-lake.org/things-to-do/",
+      "https://taiwanderers.com/2-day-sun-moon-lake-itinerary/",
+      "https://insidehualien.com/taroko/",
+      "https://jiufen.org/where-to-stay-in-jiufen/",
+      "https://taiwanderers.com/jiufen-taiwan-guide/",
+      "https://english.president.gov.tw/Page/124",
+      "https://focustaiwan.tw/society/202612080025",
+      "https://flights.evaair.com/en-us/flights-from-san-francisco-to-taipei",
+      "https://www.taipeitourism.org/taiwan-train-travel-guide/",
+      "https://www.thetraveler.org/2027-taiwan-budget-guide-taipei-hualien-kaohsiung/",
+      "https://currency.wiki/usd-twd?amount=100",
+      "https://newtaipei.travel/en/attractions/detail/111585",
+      "https://en.wikipedia.org/wiki/Ershawan_Battery",
+      "https://en.wikivoyage.org/wiki/Keelung",
+      "https://www.ctwm.org.tw/en/visiting",
+      "https://www.forest.gov.tw/EN/0000221",
+      "https://www.ctee.com.tw/news/20260813700016-430902",
+      "https://spectralcodex.com/ruifang-jinguashi-prince-guesthouse/",
+      "https://www.gep-en.ntpc.gov.tw/files/file_pool/1/0G279374193057919748/A4_Brochure_e.pdf",
+      "sights-v2 2026-12-22: every bed has 8+ sights incl. 2 museums and 3 historic sites (Google Maps categories, official pages, Wanderlog, Wikipedia)"
+    ],
+    "destination": {
+      "id": "taiwan",
+      "name": "Taiwan: Taipei, Jiufen, Sun Moon Lake, Tainan, Hualien",
+      "pitch": "Taipei carries the week: the Palace Museum, Bib Gourmand pork rice and a night market a night. Add a night in Jiufen, one at Sun Moon Lake, two or three for Tainan's forts and breakfasts, and a short Hualien stop.",
+      "caveat": "Most of Taroko Gorge has been closed since the April 2024 earthquake with its best trails not due back before 2029, Jiufen is packed Friday to Sunday, and many small eateries are cash only with odd closing days. Put together for you just now from a live search, so check anything you're pinning the trip on.",
+      "warmth": 3,
+      "aliases": [
+        "Taiwan",
+        "Formosa",
+        "Taipei",
+        "Taibei",
+        "Jiufen",
+        "Jioufen",
+        "Chiufen",
+        "Sun Moon Lake",
+        "Riyuetan",
+        "Tainan",
+        "Hualien",
+        "Taroko"
+      ],
+      "arrival": "fly",
+      "because": {
+        "city": "Taipei by MRT: Dihua Street by day, the Elephant Mountain view of Taipei 101 at dusk, then Ningxia or Raohe night market for dinner.",
+        "food": "Braised pork rice at Huang Chi, beef noodles at Lao Shan Dong, sesame beef soup from 04:30 at Hsi Lo Tien in Tainan, milkfish congee at A Hsing, and pepper buns at Raohe night market.",
+        "nature": "Sun Moon Lake from Ci En Pagoda's 954 m hill, the Qingshui Cliffs dropping into the Pacific and Shifen Waterfall on the Pingxi line, though most of Taroko is still shut.",
+        "culture": "The Qing imperial collection at the National Palace Museum, Longshan Temple from 1738, Tainan's Dutch forts and first Confucian academy, and 1,370 violins at the Chimei Museum.",
+        "exploration": "Jinguashi's gold mine and Shinto shrine ruins, the miners' stairs of Qitang, a Japanese-era bathhouse and department store, and Thao cooking in Ita Thao."
+      },
+      "minDays": 8,
+      "paceFit": [
+        "light",
+        "mixed",
+        "busy"
+      ],
+      "flightUsd": 952,
+      "hubCityId": "taiwan-taipei",
+      "strengths": {
+        "city": 5,
+        "food": 5,
+        "nature": 3,
+        "culture": 5,
+        "adventure": 2,
+        "relaxation": 2,
+        "exploration": 4
+      },
+      "floorPerDayUsd": 60
+    }
+  }
+}
