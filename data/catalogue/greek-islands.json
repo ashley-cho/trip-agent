@@ -1,0 +1,1586 @@
+{
+  "id": "greek-islands",
+  "name": "Greek islands: Heraklion, Chania, Santorini, Naxos, Rhodes",
+  "provenance": "researched",
+  "places": 68,
+  "cities": 5,
+  "pack": {
+    "cities": [
+      {
+        "id": "greek-islands-heraklion",
+        "lat": 35.3391,
+        "lng": 25.1332,
+        "base": "The centre near the Venetian harbour: museums, Lions Square and the market on foot, and the KTEL bus station by the port. Amoudara, 5km west, is the cheaper beach option.",
+        "name": "Heraklion",
+        "scale": "walkable",
+        "maxNights": 3,
+        "minNights": 2,
+        "nightlyUsd": 112,
+        "destinationId": "greek-islands"
+      },
+      {
+        "id": "greek-islands-chania",
+        "lat": 35.5174,
+        "lng": 24.0178,
+        "base": "The Old Town, in Topanas or Splantzia, a walk from the harbour. Nea Chora, about 10 minutes on foot, is quieter and cheaper.",
+        "name": "Chania",
+        "scale": "walkable",
+        "maxNights": 3,
+        "minNights": 2,
+        "nightlyUsd": 86,
+        "transitMode": "bus",
+        "destinationId": "greek-islands",
+        "transitFromHubMin": 150,
+        "transitFromHubUsd": 15
+      },
+      {
+        "id": "greek-islands-santorini",
+        "lat": 36.4168,
+        "lng": 25.4327,
+        "base": "Fira or Firostefani. Fira is the bus hub, open year-round and about 10 minutes from the airport; Firostefani is quieter, a 10 to 15 minute walk away. Oia is a day out.",
+        "name": "Santorini (Fira)",
+        "scale": "walkable",
+        "maxNights": 3,
+        "minNights": 2,
+        "nightlyUsd": 278,
+        "transitMode": "ferry",
+        "destinationId": "greek-islands",
+        "transitFromHubMin": 170,
+        "transitFromHubUsd": 16
+      },
+      {
+        "id": "greek-islands-naxos",
+        "lat": 37.1066,
+        "lng": 25.3753,
+        "base": "Chora: the port, the Kastro, the old market and the restaurants, with the Portara a walk along the causeway.",
+        "name": "Naxos Chora",
+        "scale": "walkable",
+        "maxNights": 3,
+        "minNights": 2,
+        "nightlyUsd": 140,
+        "destinationId": "greek-islands"
+      },
+      {
+        "id": "greek-islands-rhodes",
+        "lat": 36.444,
+        "lng": 28.2243,
+        "base": "Inside the walls of the UNESCO medieval city, with the Palace, the museums and the tavernas on foot.",
+        "name": "Rhodes Old Town",
+        "scale": "walkable",
+        "maxNights": 3,
+        "minNights": 2,
+        "nightlyUsd": 80,
+        "destinationId": "greek-islands"
+      }
+    ],
+    "places": [
+      {
+        "id": "greek-islands-her-knossos",
+        "lat": 35.298,
+        "lng": 25.1628,
+        "kind": "sight",
+        "name": "Palace of Knossos",
+        "note": "The partly rebuilt Minoan palace at the centre of Bronze Age Crete: Central Court, Grand Staircase, storage jars, the Throne Room from its doorway. 20 euros, 2 hours; 08:00 to 20:00 April to October, to 15:00 in winter. Tour buses from 10:30, so go at 08:00; book online in July and August.",
+        "tags": [
+          "history",
+          "iconic"
+        ],
+        "opens": "08:00",
+        "cityId": "greek-islands-heraklion",
+        "closes": "15:00",
+        "costUsd": 21,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 120,
+        "neighborhood": "Knossos, south of town"
+      },
+      {
+        "id": "greek-islands-her-archaeological-museum",
+        "lat": 35.3392,
+        "lng": 25.1375,
+        "kind": "museum",
+        "name": "Heraklion Archaeological Museum",
+        "note": "The originals from Knossos and most major Minoan finds: the Phaistos Disc, the Snake Goddesses, the bee pendant, the bull-leaping fresco. 20 euros, 2.5 hours. Winter 08:30 to 15:30, Wednesdays 10:00 to 17:00; summer 08:00 to 20:00, Wednesdays from 13:00.",
+        "tags": [
+          "museum",
+          "history",
+          "iconic"
+        ],
+        "opens": "08:30",
+        "cityId": "greek-islands-heraklion",
+        "closes": "15:30",
+        "costUsd": 21,
+        "bestTime": "afternoon",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 150,
+        "neighborhood": "by Eleftherias Square"
+      },
+      {
+        "id": "greek-islands-her-historical-museum",
+        "lat": 35.3419,
+        "lng": 25.1309,
+        "kind": "museum",
+        "name": "Historical Museum of Crete",
+        "note": "Byzantine to WWII Crete, and the only place on the island with original El Greco paintings. Listed at about 9 dollars (a reviewer paid about 8 euros), 90 minutes; 09:00 to 15:30, Saturdays to 15:00, closed Sundays. Go in the morning.",
+        "tags": [
+          "museum",
+          "history",
+          "art"
+        ],
+        "opens": "09:00",
+        "cityId": "greek-islands-heraklion",
+        "closes": "15:30",
+        "costUsd": 9,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [
+          0
+        ],
+        "durationMin": 90,
+        "neighborhood": "seafront, west of the harbour"
+      },
+      {
+        "id": "greek-islands-her-natural-history",
+        "lat": 35.3419,
+        "lng": 25.1266,
+        "kind": "museum",
+        "name": "Natural History Museum of Crete",
+        "note": "The museum for children, with lifts and free lockers for the many stairs. Listed at about 13 dollars (a reviewer cited 8 euros), 90 minutes; weekdays 09:00 to 15:00, weekends 10:00 to 18:00. Some floors have been under renovation, check.",
+        "tags": [
+          "museum",
+          "nature"
+        ],
+        "opens": "09:00",
+        "cityId": "greek-islands-heraklion",
+        "closes": "15:00",
+        "costUsd": 13,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "west seafront"
+      },
+      {
+        "id": "greek-islands-her-koules",
+        "lat": 35.3446,
+        "lng": 25.1369,
+        "kind": "sight",
+        "name": "Koules Venetian Fortress",
+        "note": "The 16th-century Venetian sea fort at the harbour mouth, with exhibits inside and views back over the city. About 10 euros, an hour; listed 08:30 to 15:30, likely winter hours. Windy and bright, so go in the morning.",
+        "tags": [
+          "history",
+          "castle"
+        ],
+        "opens": "08:30",
+        "cityId": "greek-islands-heraklion",
+        "closes": "15:30",
+        "costUsd": 11,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "old harbour"
+      },
+      {
+        "id": "greek-islands-her-morosini-fountain",
+        "lat": 35.3391,
+        "lng": 25.1332,
+        "kind": "sight",
+        "name": "Morosini Fountain (Lions)",
+        "note": "The 1600s Venetian fountain on Lions Square, eight basins carved with sea-mythology reliefs. Free, 15 minutes, any time; sometimes dry. Kirkor's bougatsa faces it, so make it breakfast.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "greek-islands-heraklion",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 15,
+        "neighborhood": "Lions Square"
+      },
+      {
+        "id": "greek-islands-her-agios-titos",
+        "lat": 35.3401,
+        "lng": 25.1346,
+        "kind": "sight",
+        "name": "Church of Agios Titos",
+        "note": "First built in 961, rebuilt after disasters, a mosque in the 19th century and now the Orthodox church of St Titus. 20 minutes, 07:00 to 19:30; no ticket seen, but check the price. Dress modestly.",
+        "tags": [
+          "church",
+          "history"
+        ],
+        "opens": "07:00",
+        "cityId": "greek-islands-heraklion",
+        "closes": "19:30",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 20,
+        "neighborhood": "centre"
+      },
+      {
+        "id": "greek-islands-her-agios-minas",
+        "lat": 35.3377,
+        "lng": 25.131,
+        "kind": "sight",
+        "name": "Agios Minas Cathedral",
+        "note": "The 19th-century cathedral with frescoes, chandeliers and icons. Listed as temporarily closed in December 2026, so confirm it has reopened before you walk over; hours vary, check.",
+        "tags": [
+          "church",
+          "history"
+        ],
+        "cityId": "greek-islands-heraklion",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 20,
+        "neighborhood": "Agia Ekaterini square area"
+      },
+      {
+        "id": "greek-islands-her-kazantzakis-tomb",
+        "lat": 35.3327,
+        "lng": 25.1308,
+        "kind": "sight",
+        "name": "Kazantzakis Tomb, Martinengo Bastion",
+        "note": "Zorba's author is buried on the highest point of the Venetian walls, under 'I hope for nothing, I fear nothing, I am free'. Free, 45 minutes, 08:00 to 20:00. Signs are poor: turn right at the sports-complex gate and go up counter-clockwise.",
+        "tags": [
+          "history",
+          "viewpoint"
+        ],
+        "opens": "08:00",
+        "cityId": "greek-islands-heraklion",
+        "closes": "20:00",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "south point of the Venetian walls"
+      },
+      {
+        "id": "greek-islands-her-peskesi",
+        "lat": 35.3401,
+        "lng": 25.1324,
+        "kind": "meal",
+        "name": "Peskesi",
+        "note": "Cretan cooking under vines and stone walls; order the mushrooms with anthogalo cheese and the kreokakavos. One guide says 30 to 50 euros a head, another 20 to 30, so check. Reserve, and expect slow service.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "13:00",
+        "cityId": "greek-islands-heraklion",
+        "closes": "01:00",
+        "costUsd": 43,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 100,
+        "neighborhood": "centre, Kapetan Charalampi 6-8"
+      },
+      {
+        "id": "greek-islands-her-kirkor",
+        "lat": 35.339,
+        "lng": 25.133,
+        "kind": "meal",
+        "name": "Kirkor (bougatsa)",
+        "note": "The bougatsa shop on Lions Square: get the cream one with cinnamon and ask for less sugar. 3 to 6 euros; few seats, so expect a wait at peak times.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "06:00",
+        "cityId": "greek-islands-heraklion",
+        "closes": "22:00",
+        "costUsd": 5,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Lions Square"
+      },
+      {
+        "id": "greek-islands-her-erganos",
+        "lat": 35.3324,
+        "lng": 25.1337,
+        "kind": "meal",
+        "name": "Erganos",
+        "note": "A Cretan taverna away from the tourist streets: order several starters (fava is 5.20 euros) and book ahead for antikristo lamb; the house white is good value. 12 to 22 euros a head, closed Tuesdays.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "13:00",
+        "cityId": "greek-islands-heraklion",
+        "closes": "23:30",
+        "costUsd": 18,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [
+          2
+        ],
+        "durationMin": 100,
+        "neighborhood": "Georgiadou 5, south of the walls"
+      },
+      {
+        "id": "greek-islands-her-utopia",
+        "lat": 35.3403,
+        "lng": 25.131,
+        "kind": "drink",
+        "name": "Utopia",
+        "note": "A chocolate cafe and beer bar, not a cocktail bar: hazelnut chocolate fondue and a long beer list. Runs late, perhaps to 02:00; hours vary, check, and check the price.",
+        "tags": [
+          "nightlife",
+          "coffee"
+        ],
+        "cityId": "greek-islands-heraklion",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "centre"
+      },
+      {
+        "id": "greek-islands-cha-lighthouse-harbour",
+        "lat": 35.5196,
+        "lng": 24.0167,
+        "kind": "walk",
+        "name": "Lighthouse and Venetian Harbour",
+        "note": "The 16th-century Venetian lighthouse, rebuilt under the Egyptians in 1839, at the end of the harbour mole. Walk the sea wall past the arsenals: free, an hour, best in the evening. Some stretches are narrow and uneven.",
+        "tags": [
+          "history",
+          "iconic",
+          "walk"
+        ],
+        "cityId": "greek-islands-chania",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "old harbour breakwater"
+      },
+      {
+        "id": "greek-islands-cha-archaeological-museum",
+        "lat": 35.5168,
+        "lng": 24.0377,
+        "kind": "museum",
+        "name": "Archaeological Museum of Chania",
+        "note": "Western Crete from the Neolithic to Rome in a new building, with finds from Kydonia and Aptera and a cafe over the sea. 15 euros, 75 minutes; 08:30 to 15:30 on the official page, closed Tuesdays. Last exit 20 minutes before closing.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "08:30",
+        "cityId": "greek-islands-chania",
+        "closes": "15:30",
+        "costUsd": 16,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [
+          2
+        ],
+        "durationMin": 75,
+        "neighborhood": "Halepa, 15 Skra Street"
+      },
+      {
+        "id": "greek-islands-cha-maritime-museum",
+        "lat": 35.5182,
+        "lng": 24.016,
+        "kind": "museum",
+        "name": "Maritime Museum of Crete",
+        "note": "Ship models, Venetian ports and a Battle of Crete section on two floors at the Firka gate. Listed at about 6 dollars, an hour; 09:00 to 16:00, closed Sundays. Some rooms have no air conditioning, so go in the morning.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "09:00",
+        "cityId": "greek-islands-chania",
+        "closes": "16:00",
+        "costUsd": 6,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [
+          0
+        ],
+        "durationMin": 60,
+        "neighborhood": "entrance of Firka fortress"
+      },
+      {
+        "id": "greek-islands-cha-firka-fortress",
+        "lat": 35.5189,
+        "lng": 24.0154,
+        "kind": "sight",
+        "name": "Firka Fortress",
+        "note": "The mid-16th-century Venetian fort facing the lighthouse; enter from the town side. 20 minutes, 08:00 to 15:00, closed weekends; no ticket price seen, check the price. Pair it with the Maritime Museum at its gate.",
+        "tags": [
+          "history",
+          "castle"
+        ],
+        "opens": "08:00",
+        "cityId": "greek-islands-chania",
+        "closes": "15:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [
+          0,
+          6
+        ],
+        "durationMin": 20,
+        "neighborhood": "west tip of the harbour"
+      },
+      {
+        "id": "greek-islands-cha-etz-hayyim",
+        "lat": 35.5159,
+        "lng": 24.0167,
+        "kind": "sight",
+        "name": "Etz Hayyim Synagogue",
+        "note": "The medieval synagogue of the old Jewish quarter, restored after the Holocaust ended the community's worship here. 30 minutes; 10:00 to 16:00, Fridays to 15:00, closed weekends. Listed at about 5 dollars (Wikivoyage: 2 euros suggested). Renovation noted, check.",
+        "tags": [
+          "history"
+        ],
+        "opens": "10:00",
+        "cityId": "greek-islands-chania",
+        "closes": "16:00",
+        "costUsd": 5,
+        "bestTime": "any",
+        "touristy": 2,
+        "closedDays": [
+          0,
+          6
+        ],
+        "durationMin": 30,
+        "neighborhood": "old town, former Jewish quarter"
+      },
+      {
+        "id": "greek-islands-cha-kucuk-hasan",
+        "lat": 35.5174,
+        "lng": 24.0178,
+        "kind": "sight",
+        "name": "Kucuk Hasan Mosque",
+        "note": "The domed Ottoman mosque on the quay, from 1645. The outside is free at any hour; inside opens just for exhibitions, listed Friday and Saturday 18:00 to 22:00. 15 minutes, best in the evening.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "greek-islands-chania",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 15,
+        "neighborhood": "old harbour"
+      },
+      {
+        "id": "greek-islands-cha-agios-nikolaos",
+        "lat": 35.5164,
+        "lng": 24.0223,
+        "kind": "sight",
+        "name": "Church of Agios Nikolaos",
+        "note": "Built in the 14th century as a Catholic church, then barracks, then a mosque, and now Orthodox, in Splantzia. 20 minutes; no ticket seen. Hours vary, check.",
+        "tags": [
+          "church",
+          "history"
+        ],
+        "cityId": "greek-islands-chania",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 20,
+        "neighborhood": "Splantzia"
+      },
+      {
+        "id": "greek-islands-cha-venizelos-graves",
+        "lat": 35.5248,
+        "lng": 24.0561,
+        "kind": "sight",
+        "name": "Venizelos Graves",
+        "note": "The graves of Eleftherios Venizelos and his son Sophocles, on a site he chose, with the view over Chania. No ticket seen, 45 minutes; a steep walk up or a bus. Go in the evening.",
+        "tags": [
+          "history",
+          "viewpoint"
+        ],
+        "cityId": "greek-islands-chania",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Akrotiri hill above town"
+      },
+      {
+        "id": "greek-islands-cha-tamam",
+        "lat": 35.5165,
+        "lng": 24.0164,
+        "kind": "meal",
+        "name": "Tamam (Chania)",
+        "note": "Order the Tamam salad, baked giant beans and the mushroom filo rolls; good with gluten intolerance. 25 to 40 euros a head, mezze from 7, open year-round. Book, and ask for an outside table at about 19:00.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "12:00",
+        "cityId": "greek-islands-chania",
+        "closes": "00:00",
+        "costUsd": 35,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "old town, Zampeliou 49"
+      },
+      {
+        "id": "greek-islands-cha-kariatis",
+        "lat": 35.5179,
+        "lng": 24.0203,
+        "kind": "meal",
+        "name": "Kariatis",
+        "note": "A harbour restaurant, 12 to 30 euros a head per Wikivoyage; book. Hours vary, check: one listing says daily 18:00 to midnight, a winter snapshot shows it shut Monday to Wednesday.",
+        "tags": [
+          "food",
+          "coast"
+        ],
+        "cityId": "greek-islands-chania",
+        "costUsd": 22,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "old harbour, Katechaki 12"
+      },
+      {
+        "id": "greek-islands-cha-salis",
+        "lat": 35.5184,
+        "lng": 24.022,
+        "kind": "meal",
+        "name": "Salis",
+        "note": "Shared plates and local Chania wine on the harbourfront, 20 to 35 euros a head; book for dinner. One guide puts Salis on Splantzia Square, so confirm the address.",
+        "tags": [
+          "food",
+          "wine",
+          "coast"
+        ],
+        "opens": "09:00",
+        "cityId": "greek-islands-chania",
+        "closes": "23:00",
+        "costUsd": 29,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "old harbour east, Akti Enoseos 3"
+      },
+      {
+        "id": "greek-islands-cha-thraka",
+        "lat": 35.5042,
+        "lng": 24.0193,
+        "kind": "meal",
+        "name": "Thraka",
+        "note": "A local gyros and pizza place away from the harbour; on its delivery menu two gyros pitas, potatoes and a Pepsi are 15.10 euros. Delivery hours 11:30 to 23:30, closed Sundays; dine-in not confirmed.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "11:30",
+        "cityId": "greek-islands-chania",
+        "closes": "23:30",
+        "costUsd": 16,
+        "bestTime": "any",
+        "touristy": 1,
+        "closedDays": [
+          0
+        ],
+        "durationMin": 30,
+        "neighborhood": "Anagnostou Gogoni 77, south of the old town"
+      },
+      {
+        "id": "greek-islands-cha-bras-de-freres",
+        "lat": 35.518,
+        "lng": 24.023,
+        "kind": "drink",
+        "name": "Bras de Freres",
+        "note": "A late bar on the east side of the harbour, 18:00 to 03:00 on its listing, for a last drink on the harbour after dinner. Check the price.",
+        "tags": [
+          "nightlife"
+        ],
+        "opens": "18:00",
+        "cityId": "greek-islands-chania",
+        "closes": "03:00",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "old harbour east"
+      },
+      {
+        "id": "greek-islands-san-akrotiri",
+        "lat": 36.3518,
+        "lng": 25.4034,
+        "kind": "sight",
+        "name": "Akrotiri Archaeological Site",
+        "note": "The Bronze Age town buried by the Thera eruption, walked under a roof with QR panels. 20 euros, about an hour; winter 08:30 to 15:30 and closed Tuesdays, longer in summer. Buy the e-ticket and go at opening; its paintings are in Fira's Prehistoric museum.",
+        "tags": [
+          "history",
+          "iconic"
+        ],
+        "opens": "08:30",
+        "cityId": "greek-islands-santorini",
+        "closes": "15:30",
+        "costUsd": 21,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [
+          2
+        ],
+        "durationMin": 75,
+        "neighborhood": "Akrotiri, south"
+      },
+      {
+        "id": "greek-islands-san-prehistoric-museum",
+        "lat": 36.4168,
+        "lng": 25.4327,
+        "kind": "museum",
+        "name": "Museum of Prehistoric Thera",
+        "note": "Where Akrotiri's wall paintings and finds went, about 3,600 years old; see it with the site. 10 euros, an hour; 08:30 to 15:30, closed Tuesdays, e-ticket available. Go in the morning.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "08:30",
+        "cityId": "greek-islands-santorini",
+        "closes": "15:30",
+        "costUsd": 11,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [
+          2
+        ],
+        "durationMin": 60,
+        "neighborhood": "Fira"
+      },
+      {
+        "id": "greek-islands-san-archaeological-museum",
+        "lat": 36.4201,
+        "lng": 25.431,
+        "kind": "museum",
+        "name": "Archaeological Museum of Thera",
+        "note": "Archaic to Roman vases, sculpture and inscriptions, mostly from Ancient Thera. 10 euros, 45 minutes; 08:30 to 15:30, closed Mondays. The one to skip if you are short of time.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "08:30",
+        "cityId": "greek-islands-santorini",
+        "closes": "15:30",
+        "costUsd": 11,
+        "bestTime": "morning",
+        "touristy": 2,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 45,
+        "neighborhood": "Fira"
+      },
+      {
+        "id": "greek-islands-san-ancient-thera",
+        "lat": 36.3636,
+        "lng": 25.4778,
+        "kind": "sight",
+        "name": "Ancient Thera",
+        "note": "The hilltop ancient city: a 45 minute hike up from Perissa or a narrow switchback drive from Kamari. About 10 euros (one review), check. 08:30 to 15:00, closed Wednesdays, and closed December to February. No shade or toilets, so bring water.",
+        "tags": [
+          "history",
+          "hike"
+        ],
+        "opens": "08:30",
+        "cityId": "greek-islands-santorini",
+        "closes": "15:00",
+        "costUsd": 11,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [
+          3
+        ],
+        "durationMin": 150,
+        "neighborhood": "ridge between Kamari and Perissa"
+      },
+      {
+        "id": "greek-islands-san-skaros-rock",
+        "lat": 36.4327,
+        "lng": 25.4182,
+        "kind": "sight",
+        "name": "Skaros Rock",
+        "note": "A centuries-old castle ruin on a headland below Imerovigli, reached on steep, uneven steps that are slippery in places. No ticket seen; 90 minutes, best late in the day. Not for anyone with limited mobility.",
+        "tags": [
+          "history",
+          "castle",
+          "viewpoint"
+        ],
+        "cityId": "greek-islands-santorini",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Imerovigli"
+      },
+      {
+        "id": "greek-islands-san-oia-castle",
+        "lat": 36.46,
+        "lng": 25.3729,
+        "kind": "sight",
+        "name": "Oia Castle",
+        "note": "The remains of Oia's fort against pirates, and the island's sunset spot. No ticket seen. In peak season arrive 1 to 2 hours early, then queue for the bus; the last one to Fira leaves about 22:20.",
+        "tags": [
+          "history",
+          "castle",
+          "viewpoint",
+          "iconic"
+        ],
+        "cityId": "greek-islands-santorini",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Oia"
+      },
+      {
+        "id": "greek-islands-san-catholic-cathedral",
+        "lat": 36.4205,
+        "lng": 25.4306,
+        "kind": "sight",
+        "name": "Catholic Cathedral of St John the Baptist",
+        "note": "Built in 1923 and renovated after the 1956 earthquake, with a painted ceiling. Free, 20 minutes, 09:00 to 21:00; quiet, hats off, Sunday mass at 10:00.",
+        "tags": [
+          "church",
+          "history"
+        ],
+        "opens": "09:00",
+        "cityId": "greek-islands-santorini",
+        "closes": "21:00",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 20,
+        "neighborhood": "Fira"
+      },
+      {
+        "id": "greek-islands-san-three-bells",
+        "lat": 36.4233,
+        "lng": 25.4283,
+        "kind": "sight",
+        "name": "Three Bells of Fira",
+        "note": "The blue-domed Catholic church of the Assumption from the postcards. The photo is from the path above it, so navigate to the viewpoint, not the door. Free, 20 minutes, best in the evening.",
+        "tags": [
+          "church",
+          "viewpoint",
+          "iconic"
+        ],
+        "cityId": "greek-islands-santorini",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 20,
+        "neighborhood": "between Fira and Firostefani"
+      },
+      {
+        "id": "greek-islands-san-luckys",
+        "lat": 36.4173,
+        "lng": 25.4324,
+        "kind": "meal",
+        "name": "Lucky's Souvlakis",
+        "note": "The gyros counter on Fira's main street: get the chicken gyros, or the falafel. A September 2026 bill was 16 euros for two gyros, fries and a cola, so about 8 euros a head. Open year-round per one guide, hours shift by season.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "10:00",
+        "cityId": "greek-islands-santorini",
+        "closes": "23:00",
+        "costUsd": 9,
+        "bestTime": "any",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Fira main street"
+      },
+      {
+        "id": "greek-islands-san-kokkalo",
+        "lat": 36.4228,
+        "lng": 25.4318,
+        "kind": "meal",
+        "name": "Kokkalo",
+        "note": "Greek meze that stays open in winter: lamb shank, tomato fritters, fava. 20 to 45 euros a head. One listing has it closed Mondays, another says daily, so check. It also runs Cycladic cooking courses.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "14:00",
+        "cityId": "greek-islands-santorini",
+        "closes": "23:00",
+        "costUsd": 35,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 90,
+        "neighborhood": "Fira, 25is Martiou 25"
+      },
+      {
+        "id": "greek-islands-san-selene",
+        "lat": 36.4199,
+        "lng": 25.4322,
+        "kind": "meal",
+        "name": "Selene",
+        "note": "One Michelin star in the 2027 guide: Greek tasting menus in the courtyard of a former monastery. From about 51 euros a head; dinner 19:00 to 22:30, book ahead. Season not stated, so check.",
+        "tags": [
+          "food"
+        ],
+        "opens": "19:00",
+        "cityId": "greek-islands-santorini",
+        "closes": "22:30",
+        "costUsd": 55,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 150,
+        "neighborhood": "Fira, Old Catholic Monastery"
+      },
+      {
+        "id": "greek-islands-san-pk-cocktail-bar",
+        "lat": 36.4172,
+        "lng": 25.4315,
+        "kind": "drink",
+        "name": "PK Cocktail Bar",
+        "note": "A cocktail bar rated 4.8 on Google, open late and to 03:00 in peak season. Hours vary, check, and check the price.",
+        "tags": [
+          "nightlife"
+        ],
+        "cityId": "greek-islands-santorini",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Fira"
+      },
+      {
+        "id": "greek-islands-nax-portara",
+        "lat": 37.1101,
+        "lng": 25.3725,
+        "kind": "sight",
+        "name": "Portara (Temple of Apollo)",
+        "note": "The standing marble doorway of a temple of Apollo on the islet by the port. Free, 45 minutes; the causeway is slippery when wet. It is lit after dark and quieter then, so go in the evening.",
+        "tags": [
+          "history",
+          "iconic"
+        ],
+        "cityId": "greek-islands-naxos",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Palatia islet, by the port"
+      },
+      {
+        "id": "greek-islands-nax-kastro",
+        "lat": 37.1055,
+        "lng": 25.3772,
+        "kind": "walk",
+        "name": "Kastro (Venetian castle quarter)",
+        "note": "The walled Venetian upper town of stone arches and lanes above Chora. Free, about 75 minutes, lanes open at all hours; go in the evening. Some interiors shut off season, and the Della Rocca-Barozzi house museum is permanently shut.",
+        "tags": [
+          "history",
+          "castle",
+          "walk"
+        ],
+        "cityId": "greek-islands-naxos",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "top of Chora"
+      },
+      {
+        "id": "greek-islands-nax-archaeological-museum",
+        "lat": 37.1055,
+        "lng": 25.3774,
+        "kind": "museum",
+        "name": "Archaeological Museum of Naxos",
+        "note": "Cycladic figurines and octopus-painted vases, for now a small temporary display while the museum is renovated. Free on the official page, 30 minutes; 09:00 to 14:00, closed Tuesdays.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "09:00",
+        "cityId": "greek-islands-naxos",
+        "closes": "14:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 2,
+        "closedDays": [
+          2
+        ],
+        "durationMin": 30,
+        "neighborhood": "Kastro"
+      },
+      {
+        "id": "greek-islands-nax-temple-of-demeter",
+        "lat": 37.029,
+        "lng": 25.4313,
+        "kind": "museum",
+        "name": "Temple of Demeter, Sangri",
+        "note": "A 6th-century BC marble temple to Demeter, later a basilica, with a small collection; the restoration won a Europa Nostra award in 2003. 5 euros, cash only per one review; 08:30 to 15:30, last entry about 15:10, closed Tuesdays. Car or taxi.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "08:30",
+        "cityId": "greek-islands-naxos",
+        "closes": "15:30",
+        "costUsd": 5,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [
+          2
+        ],
+        "durationMin": 60,
+        "neighborhood": "near Ano Sagri"
+      },
+      {
+        "id": "greek-islands-nax-kouros-flerio",
+        "lat": 37.0835,
+        "lng": 25.4521,
+        "kind": "sight",
+        "name": "Kouros of Flerio",
+        "note": "Two marble statues from about 600 BC left lying by their quarry. The first is near the parking, the second 10 minutes uphill on steps, with little signage. Hours vary, check, and check the price.",
+        "tags": [
+          "history"
+        ],
+        "cityId": "greek-islands-naxos",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Melanes"
+      },
+      {
+        "id": "greek-islands-nax-kouros-apollonas",
+        "lat": 37.1792,
+        "lng": 25.5482,
+        "kind": "sight",
+        "name": "Kouros of Apollonas",
+        "note": "An unfinished marble colossus about 10m long, 7th to 6th century BC, still lying in its quarry. No ticket per one review; 30 minutes, but a day drive from Chora. Stairs and slick marble.",
+        "tags": [
+          "history"
+        ],
+        "cityId": "greek-islands-naxos",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Apollonas, far north"
+      },
+      {
+        "id": "greek-islands-nax-vallindras",
+        "lat": 37.0631,
+        "lng": 25.4822,
+        "kind": "experience",
+        "name": "Vallindras Kitron Distillery, Halki",
+        "note": "One family has distilled kitron, the citron-leaf liqueur, here since 1896, now in its fifth generation. A tasting was 3 euros in one review; listed 10:00 to 17:00 every day, season unknown, so check.",
+        "tags": [
+          "local",
+          "food"
+        ],
+        "opens": "10:00",
+        "cityId": "greek-islands-naxos",
+        "closes": "17:00",
+        "costUsd": 3,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Halki"
+      },
+      {
+        "id": "greek-islands-nax-old-market",
+        "lat": 37.1066,
+        "lng": 25.3753,
+        "kind": "market",
+        "name": "Old Market Street",
+        "note": "The narrow lanes under the Kastro with shops, marble workshops and cafes. A street, not a produce market. Free, 45 minutes; shop hours vary, check.",
+        "tags": [
+          "shopping",
+          "walk"
+        ],
+        "cityId": "greek-islands-naxos",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Chora old town"
+      },
+      {
+        "id": "greek-islands-nax-maros",
+        "lat": 37.1015,
+        "lng": 25.3766,
+        "kind": "meal",
+        "name": "Maro's Taverna",
+        "note": "Cheap home cooking: rosto pork in tomato sauce, zucchini balls, lamb chops, Naxian saganaki. A Naxos guide puts it under 15 euros a head. Wolt lists 12:30 to 23:30, Wanderlog 12:00 to midnight.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "12:30",
+        "cityId": "greek-islands-naxos",
+        "closes": "23:30",
+        "costUsd": 8,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Chora, Plateia Evripaiou"
+      },
+      {
+        "id": "greek-islands-nax-apostolis",
+        "lat": 37.1074,
+        "lng": 25.3756,
+        "kind": "meal",
+        "name": "Apostolis",
+        "note": "Dinner only, from 19:00: lamb shank on orzo, moussaka croquettes, the spinach-pie salad. About 15 to 30 euros a head by a Naxos guide's price band.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "19:00",
+        "cityId": "greek-islands-naxos",
+        "closes": "00:00",
+        "costUsd": 24,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 100,
+        "neighborhood": "Chora"
+      },
+      {
+        "id": "greek-islands-nax-scirocco",
+        "lat": 37.1021,
+        "lng": 25.3761,
+        "kind": "meal",
+        "name": "Scirocco",
+        "note": "Family-run on the central square: Naxian salad, dolmades, saganaki with thyme honey. About 15 to 30 euros a head. Marked temporarily closed in December; hours vary, check (+30 22850 25931).",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "cityId": "greek-islands-naxos",
+        "costUsd": 24,
+        "bestTime": "any",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Chora, Plateia Protodikiou"
+      },
+      {
+        "id": "greek-islands-nax-to-spitiko",
+        "lat": 37.1037,
+        "lng": 25.3753,
+        "kind": "meal",
+        "name": "To Spitiko Naxos",
+        "note": "A grill house: gyros, skewers, plates with Naxos potatoes, Naxian cheeses. On its delivery menu a gyros wrap is 4.90 euros and a gyros plate 12.90. Late closing differs between listings, check.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "12:00",
+        "cityId": "greek-islands-naxos",
+        "closes": "00:00",
+        "costUsd": 14,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Chora, Protopapadaki"
+      },
+      {
+        "id": "greek-islands-nax-souvlaki-tou-maki",
+        "lat": 37.1034,
+        "lng": 25.3776,
+        "kind": "meal",
+        "name": "To Souvlaki tou Maki",
+        "note": "A souvlaki house with Naxos graviera and potato dishes; zucchini fritters are 8.80 euros and dolmades 8 on its delivery menu. Delivery hours 13:30 to 23:30, closed Sundays; season not stated.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "13:30",
+        "cityId": "greek-islands-naxos",
+        "closes": "23:30",
+        "costUsd": 9,
+        "bestTime": "any",
+        "touristy": 2,
+        "closedDays": [
+          0
+        ],
+        "durationMin": 45,
+        "neighborhood": "Chora, Sokratous Papavasiliou 60"
+      },
+      {
+        "id": "greek-islands-nax-on-the-rocks",
+        "lat": 37.1034,
+        "lng": 25.3759,
+        "kind": "drink",
+        "name": "Naxos On the Rocks",
+        "note": "A central bar for an early aperitif, open May to October and shut in December. Hours vary, check, and check the price.",
+        "tags": [
+          "nightlife"
+        ],
+        "cityId": "greek-islands-naxos",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Chora"
+      },
+      {
+        "id": "greek-islands-rho-palace",
+        "lat": 36.4457,
+        "lng": 28.2237,
+        "kind": "museum",
+        "name": "Palace of the Grand Master",
+        "note": "Seat of the Knights' Grand Master in the UNESCO medieval city. 20 euros, 90 minutes; summer 08:00 to 20:00, winter 08:30 to 15:30 and closed Tuesdays. No air-con, and cruise crowds, so go at opening or after 16:00.",
+        "tags": [
+          "museum",
+          "history",
+          "castle",
+          "iconic"
+        ],
+        "opens": "08:30",
+        "cityId": "greek-islands-rhodes",
+        "closes": "15:30",
+        "costUsd": 21,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [
+          2
+        ],
+        "durationMin": 90,
+        "neighborhood": "Old Town, top of Street of the Knights"
+      },
+      {
+        "id": "greek-islands-rho-archaeological-museum",
+        "lat": 36.4446,
+        "lng": 28.2263,
+        "kind": "museum",
+        "name": "Archaeological Museum of Rhodes",
+        "note": "The island's archaeological museum, whose prehistoric, epigraphic and Villaragut Mansion wings open in summer on rotating days. 10 euros, 90 minutes; summer 08:00 to 20:00, winter 08:30 to 15:30 and closed Tuesdays.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "08:30",
+        "cityId": "greek-islands-rhodes",
+        "closes": "15:30",
+        "costUsd": 11,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [
+          2
+        ],
+        "durationMin": 90,
+        "neighborhood": "Old Town, Museum Square"
+      },
+      {
+        "id": "greek-islands-rho-street-of-the-knights",
+        "lat": 36.4451,
+        "lng": 28.2268,
+        "kind": "walk",
+        "name": "Street of the Knights",
+        "note": "The medieval street that climbs to the Palace, lined with the knights' coats of arms; read them on the way up. Free, 30 minutes; go early or late.",
+        "tags": [
+          "history",
+          "architecture",
+          "walk"
+        ],
+        "cityId": "greek-islands-rhodes",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Old Town"
+      },
+      {
+        "id": "greek-islands-rho-suleymaniye",
+        "lat": 36.444,
+        "lng": 28.2243,
+        "kind": "sight",
+        "name": "Suleymaniye Mosque",
+        "note": "A mosque dating to 1522 under Suleiman, rebuilt in 1808 on a church site. You see it from outside: the interior is shut to visitors. Ten minutes on the way up Sokratous.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "greek-islands-rhodes",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 15,
+        "neighborhood": "Old Town, top of Sokratous"
+      },
+      {
+        "id": "greek-islands-rho-kahal-shalom",
+        "lat": 36.4423,
+        "lng": 28.2303,
+        "kind": "sight",
+        "name": "Kahal Shalom Synagogue",
+        "note": "From 1577, described as Greece's oldest synagogue still in use, with a pebble mosaic floor and a Holocaust memorial in the courtyard. About 6 euros with the Jewish Museum; 10:00 to 15:00, closed weekends. Season likely April to October, check.",
+        "tags": [
+          "history"
+        ],
+        "opens": "10:00",
+        "cityId": "greek-islands-rhodes",
+        "closes": "15:00",
+        "costUsd": 6,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [
+          0,
+          6
+        ],
+        "durationMin": 30,
+        "neighborhood": "Old Town, Jewish quarter"
+      },
+      {
+        "id": "greek-islands-rho-jewish-museum",
+        "lat": 36.4422,
+        "lng": 28.2304,
+        "kind": "museum",
+        "name": "Jewish Museum of Rhodes",
+        "note": "Community history and the deportations, in the synagogue's former women's prayer rooms. About 6 euros, joint ticket; 10:00 to 15:00, closed Saturdays (one listing says Sundays too). Regular hours April to October, winter by phone request.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "10:00",
+        "cityId": "greek-islands-rhodes",
+        "closes": "15:00",
+        "costUsd": 6,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [
+          6
+        ],
+        "durationMin": 60,
+        "neighborhood": "Old Town, beside Kahal Shalom"
+      },
+      {
+        "id": "greek-islands-rho-acropolis",
+        "lat": 36.44,
+        "lng": 28.2107,
+        "kind": "sight",
+        "name": "Acropolis of Rhodes (Monte Smith)",
+        "note": "The stadium, odeon and Temple of Apollo remains on the hill west of the Old Town. Little shade and rough paths, so go late in the day. Hours vary, check, and check the price.",
+        "tags": [
+          "history",
+          "viewpoint"
+        ],
+        "cityId": "greek-islands-rhodes",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "hill west of the Old Town"
+      },
+      {
+        "id": "greek-islands-rho-roloi",
+        "lat": 36.4444,
+        "lng": 28.2241,
+        "kind": "drink",
+        "name": "Roloi Clock Tower",
+        "note": "Climb the clock tower for the view over the Old Town roofs, then spend the drink voucher in its cafe-bar. About 5 euros with the drink (one review); 09:00 to 23:00, season unknown.",
+        "tags": [
+          "history",
+          "viewpoint"
+        ],
+        "opens": "09:00",
+        "cityId": "greek-islands-rhodes",
+        "closes": "23:00",
+        "costUsd": 5,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Old Town, top of Sokratous"
+      },
+      {
+        "id": "greek-islands-rho-nireas",
+        "lat": 36.4423,
+        "lng": 28.2276,
+        "kind": "meal",
+        "name": "Nireas",
+        "note": "Family-run seafood on a quiet Old Town street: grilled octopus, shrimp saganaki, sea bream carpaccio. 18 to 30 euros a head. Winter opening unknown, check.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "12:00",
+        "cityId": "greek-islands-rhodes",
+        "closes": "00:00",
+        "costUsd": 26,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 100,
+        "neighborhood": "Old Town, Sofokleous 22"
+      },
+      {
+        "id": "greek-islands-rho-marco-polo",
+        "lat": 36.4427,
+        "lng": 28.2258,
+        "kind": "meal",
+        "name": "Marco Polo",
+        "note": "Dinner in a guesthouse garden: orzo with meatballs, octopus, deconstructed baklava. 35 to 55 euros a head. Shut November to February, and book well ahead in high season.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "19:00",
+        "cityId": "greek-islands-rhodes",
+        "closes": "23:00",
+        "costUsd": 48,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 100,
+        "neighborhood": "Old Town, Agiou Fanouriou 40-42"
+      },
+      {
+        "id": "greek-islands-rho-hatzikeli",
+        "lat": 36.4425,
+        "lng": 28.2308,
+        "kind": "meal",
+        "name": "Hatzikeli",
+        "note": "Fish in the old Jewish quarter: prawn saganaki, mussels with tomato and feta, shrimp in ouzo. 25 to 50 euros a head on one menu site, 25 to 40 in another guide.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "12:00",
+        "cityId": "greek-islands-rhodes",
+        "closes": "00:00",
+        "costUsd": 40,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Old Town, Solomou Alchadef 9"
+      },
+      {
+        "id": "greek-islands-rho-tamam",
+        "lat": 36.4504,
+        "lng": 28.2176,
+        "kind": "meal",
+        "name": "Tamam (Rhodes New Town)",
+        "note": "Just north of the walls: pork shank, octopus with honey and orange, stifado. About 40 euros a head; book. Season unknown, check.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "16:00",
+        "cityId": "greek-islands-rhodes",
+        "closes": "23:00",
+        "costUsd": 43,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 100,
+        "neighborhood": "New Town, Leontos 1, north of the walls"
+      },
+      {
+        "id": "greek-islands-rho-lindos-acropolis",
+        "lat": 36.0912,
+        "lng": 28.0885,
+        "kind": "sight",
+        "name": "Acropolis of Lindos",
+        "note": "The sanctuary of Athena Lindia above Lindos, first built in the 6th century BC and rebuilt in Doric style after a fire in 342 BC. 20 euros; winter 08:30 to 15:30, closed Tuesdays, summer to 20:00. Walk or ride a mule up from the village and go at opening.",
+        "tags": [
+          "history",
+          "iconic",
+          "viewpoint"
+        ],
+        "opens": "08:30",
+        "cityId": "greek-islands-rhodes",
+        "closes": "15:30",
+        "costUsd": 21,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [
+          2
+        ],
+        "durationMin": 120,
+        "neighborhood": "Lindos, 41 km south of the Old Town"
+      },
+      {
+        "id": "greek-islands-rho-kamiros",
+        "lat": 36.3358,
+        "lng": 27.9214,
+        "kind": "sight",
+        "name": "Ancient Kamiros",
+        "note": "One of Rhodes' three Dorian cities, flattened by an earthquake about 227 BC and rebuilt, so you walk a Hellenistic town. See the Athena sanctuary and stoa on the top terrace and the fountain house below. 10 euros; winter 08:30 to 15:30, closed Tuesdays.",
+        "tags": [
+          "history"
+        ],
+        "opens": "08:30",
+        "cityId": "greek-islands-rhodes",
+        "closes": "15:30",
+        "costUsd": 11,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [
+          2
+        ],
+        "durationMin": 75,
+        "neighborhood": "west coast, 30 km from the Old Town"
+      },
+      {
+        "id": "greek-islands-nax-apeiranthos-museum",
+        "lat": 37.0715,
+        "lng": 25.5202,
+        "kind": "museum",
+        "name": "Archaeological Collection of Apeiranthos",
+        "note": "A village collection started in 1962, best for the 12 slabs from Korfi t'Aroniou pecked with scenes of daily life in the 3rd millennium BC, and Early Cycladic figurines. 5 euros; 08:30 to 15:30 all year, closed Tuesdays. Pair it with Halki.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "08:30",
+        "cityId": "greek-islands-naxos",
+        "closes": "15:30",
+        "costUsd": 5,
+        "bestTime": "midday",
+        "touristy": 2,
+        "closedDays": [
+          2
+        ],
+        "durationMin": 30,
+        "neighborhood": "Apeiranthos, mountain village"
+      },
+      {
+        "id": "greek-islands-nax-panagia-drosiani",
+        "lat": 37.0812,
+        "lng": 25.4933,
+        "kind": "sight",
+        "name": "Panagia Drosiani",
+        "note": "One of the island's oldest churches, from an old monastery, with frescoes dated to the 6th century and a Christ Pantokrator in the dome. Free, with a donation box; 11:00 to 17:00 per the island site, and winter opening is unconfirmed, so check.",
+        "tags": [
+          "church",
+          "history"
+        ],
+        "opens": "11:00",
+        "cityId": "greek-islands-naxos",
+        "closes": "17:00",
+        "costUsd": 0,
+        "bestTime": "midday",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "near Moni, central Naxos"
+      }
+    ],
+    "outings": [],
+    "sources": [
+      "https://cyclades.culture.gov.gr/en/hours-prices/",
+      "https://archaeologicalmuseums.culture.gov.gr/en/museum/5df34af3deca5e2d79e8c140",
+      "https://archaeologicalmuseums.culture.gov.gr/en/museum/5df34af3deca5e2d79e8c136",
+      "https://heraklionmuseum.gr/en/visit-us/",
+      "https://amch.gr/en/plan-your-visit/",
+      "https://santorinidave.com/best-restaurants-santorini",
+      "https://www.opentable.com/r/selene-fira-town",
+      "https://guide.michelin.com/ca/en/south-aegean/santorini_1772287/restaurant/selene",
+      "https://www.santorini-view.com/restaurants/luckys-souvlakis",
+      "https://www.e-restaurants.gr/en/estiatorio/kokkalo-restaurant-fira-santorini",
+      "https://greektriplanner.me/blog/best-restaurants-in-heraklion",
+      "https://greektriplanner.me/blog/best-restaurants-in-chania",
+      "https://greektriplanner.me/blog/best-restaurants-in-naxos",
+      "https://greektriplanner.me/blog/best-restaurants-in-rhodes",
+      "https://en.wikivoyage.org/wiki/Chania",
+      "https://en.wikivoyage.org/wiki/Naxos",
+      "https://www.ferryhopper.com/en/ferry-routes/direct/heraklion-to-santorini",
+      "https://crete.direct/articles/heraklion-to-chania-4-ways-compared-2026",
+      "https://crete.direct/articles/best-areas-to-stay-crete",
+      "https://greekcitytimes.com/2026/06/09/santorini-cruise-passenger-cap-2026/",
+      "https://www.hh.gr/en/?p=7267",
+      "https://www.hh.gr/en/?p=7434",
+      "https://cyclades.culture.gov.gr/en/location/the-archaeological-collection-of-apeiranthos/",
+      "https://naxos.gr/the-church-of-panagia-drossiani/?lang=en",
+      "sights-v2 2026-12-23 (Google Maps categories, Hellenic Heritage, Cyclades Ephorate, odysseus.culture.gr, Wanderlog)"
+    ],
+    "destination": {
+      "id": "greek-islands",
+      "name": "Greek islands: Heraklion, Chania, Santorini, Naxos, Rhodes",
+      "pitch": "Minoan Crete from Heraklion and Chania, then the ferry to Santorini for Akrotiri and the caldera, Naxos for its kouroi and cheap tavernas, and Rhodes inside the knights' walls. Two or three nights each, island to island.",
+      "caveat": "Island tavernas and some sites close for part of November to April, Ancient Thera shuts December to February, and Rhodes is about 15 hours from Santorini by ferry. Fira and Oia fill with cruise passengers and sunset crowds, so see the big sights early. Put together for you just now from a live search, so check anything you're pinning the trip on.",
+      "warmth": 4,
+      "aliases": [
+        "Greece",
+        "Greek islands",
+        "Crete",
+        "Kriti",
+        "Heraklion",
+        "Iraklio",
+        "Chania",
+        "Hania",
+        "Santorini",
+        "Thira",
+        "Naxos",
+        "Rhodes"
+      ],
+      "arrival": "fly",
+      "because": {
+        "food": "Bougatsa at Kirkor, antikristo lamb at Erganos, meze at Tamam in Chania, an 8 euro gyros at Lucky's in Fira, rosto at Maro's on Naxos, and octopus at Nireas in Rhodes.",
+        "culture": "Knossos and the Phaistos Disc in Heraklion, the Bronze Age town at Akrotiri, the Portara on Naxos, and the Palace of the Grand Master inside the Rhodes walls.",
+        "exploration": "Venetian forts at Heraklion and Chania, the castle ruins at Oia and Skaros, unfinished kouroi lying in their Naxos quarries, kitron in Halki, and the old synagogues of Chania and Rhodes."
+      },
+      "minDays": 10,
+      "paceFit": [
+        "light",
+        "mixed"
+      ],
+      "flightUsd": 1100,
+      "hubCityId": "greek-islands-heraklion",
+      "strengths": {
+        "city": 3,
+        "food": 4,
+        "nature": 3,
+        "culture": 5,
+        "adventure": 2,
+        "relaxation": 3,
+        "exploration": 4
+      },
+      "floorPerDayUsd": 85
+    }
+  }
+}
