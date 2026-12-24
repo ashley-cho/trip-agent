@@ -1,0 +1,1465 @@
+{
+  "id": "shanghai-jiangnan",
+  "name": "Jiangnan: Shanghai, Suzhou, Hangzhou and Wuzhen",
+  "provenance": "researched",
+  "places": 66,
+  "cities": 4,
+  "pack": {
+    "cities": [
+      {
+        "id": "shanghai-jiangnan-shanghai",
+        "lat": 31.2283,
+        "lng": 121.4755,
+        "base": "The former French Concession: plane-tree streets on the metro, with Lan Xin and the Sun Yat-sen and Soong Ching-ling houses on foot.",
+        "name": "Shanghai",
+        "scale": "walkable",
+        "maxNights": 4,
+        "minNights": 2,
+        "nightlyUsd": 85,
+        "destinationId": "shanghai-jiangnan"
+      },
+      {
+        "id": "shanghai-jiangnan-suzhou",
+        "lat": 31.3224,
+        "lng": 120.632,
+        "base": "Pingjiang Road, the old town's canal lanes: a walk to Suzhou Museum and the Humble Administrator's Garden, and the canal street for the evening.",
+        "name": "Suzhou",
+        "scale": "walkable",
+        "maxNights": 2,
+        "minNights": 1,
+        "nightlyUsd": 62,
+        "transitMode": "train",
+        "destinationId": "shanghai-jiangnan",
+        "transitFromHubMin": 30,
+        "transitFromHubUsd": 6
+      },
+      {
+        "id": "shanghai-jiangnan-hangzhou",
+        "lat": 30.2396,
+        "lng": 120.1755,
+        "base": "The Hubin and Shangcheng side of West Lake: a walk to the lake shore and to Hefang Street, with the noodle houses on Jiefang and Renhe roads.",
+        "name": "Hangzhou",
+        "scale": "walkable",
+        "maxNights": 3,
+        "minNights": 2,
+        "nightlyUsd": 80,
+        "transitMode": "train",
+        "destinationId": "shanghai-jiangnan",
+        "transitFromHubMin": 60,
+        "transitFromHubUsd": 11
+      },
+      {
+        "id": "shanghai-jiangnan-wuzhen",
+        "lat": 30.7503,
+        "lng": 120.4905,
+        "base": "Inside Xizha: the point of a night is the lit canals after the day-trippers leave. The station is 29 km away and local buses stop in the late afternoon.",
+        "name": "Wuzhen",
+        "scale": "walkable",
+        "maxNights": 2,
+        "minNights": 1,
+        "nightlyUsd": 85,
+        "transitMode": "bus",
+        "destinationId": "shanghai-jiangnan",
+        "transitFromHubMin": 105,
+        "transitFromHubUsd": 9
+      }
+    ],
+    "places": [
+      {
+        "id": "shanghai-jiangnan-sha-jia-jia-tang-bao",
+        "lat": 31.2346,
+        "lng": 121.4708,
+        "kind": "meal",
+        "name": "Jia Jia Tang Bao (Huanghe Road)",
+        "note": "Soup dumplings, about CNY 41 a head (city page, March 2026); the crab-and-roe basket is the order. It moved about 50 m along Huanghe Road, so follow the pin. Closing day not confirmed.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "07:30",
+        "cityId": "shanghai-jiangnan-shanghai",
+        "closes": "20:30",
+        "costUsd": 6,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Huanghe Road, People's Square"
+      },
+      {
+        "id": "shanghai-jiangnan-sha-lan-xin",
+        "lat": 31.2217,
+        "lng": 121.4599,
+        "kind": "meal",
+        "name": "Lan Xin (Lyceum), Jinxian Road",
+        "note": "Bib Gourmand Shanghainese: order the red-braised pork (CNY 54). CNY 120 to 180 a head, cash only, no bookings, and it shuts 14:00 to 17:00, so arrive at 11:00 or 17:00.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "11:00",
+        "cityId": "shanghai-jiangnan-shanghai",
+        "closes": "21:00",
+        "costUsd": 22,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "130 Jinxian Road, former French Concession"
+      },
+      {
+        "id": "shanghai-jiangnan-sha-nanxiang",
+        "lat": 31.2267,
+        "lng": 121.4915,
+        "kind": "meal",
+        "name": "Nanxiang Steamed Bun Restaurant (Yu Garden)",
+        "note": "Bib Gourmand xiaolongbao in the Yu Garden bazaar, about CNY 93 a head (city page, March 2026). Crab or pork dumplings; the queue and tourist prices build, so come at 07:30.",
+        "tags": [
+          "food"
+        ],
+        "opens": "07:30",
+        "cityId": "shanghai-jiangnan-shanghai",
+        "closes": "20:30",
+        "costUsd": 14,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "City God Temple bazaar, Yu Garden"
+      },
+      {
+        "id": "shanghai-jiangnan-sha-lu-bo-lang",
+        "lat": 31.2265,
+        "lng": 121.4919,
+        "kind": "meal",
+        "name": "Lu Bo Lang",
+        "note": "Bib Gourmand Shanghainese and dim sum at Yu Garden, dishes CNY 60 to 70; three people paid about CNY 800 in February 2024. Open 07:00 to 22:00 daily, so it is the late meal after the Old City.",
+        "tags": [
+          "food"
+        ],
+        "opens": "07:00",
+        "cityId": "shanghai-jiangnan-shanghai",
+        "closes": "22:00",
+        "costUsd": 40,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Yu Garden, 115 Yuyuan Road"
+      },
+      {
+        "id": "shanghai-jiangnan-sha-peace-jazz",
+        "lat": 31.239,
+        "lng": 121.4896,
+        "kind": "drink",
+        "name": "Peace Hotel Old Jazz Bar",
+        "note": "Jazz in the Fairmont Peace Hotel on the Bund. One reviewer met a CNY 350 minimum plus 10% service, whisky CNY 118, beer 88; another paid no cover near closing. Hours vary, check.",
+        "tags": [
+          "nightlife",
+          "music",
+          "history"
+        ],
+        "cityId": "shanghai-jiangnan-shanghai",
+        "costUsd": 57,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "20 East Nanjing Road, the Bund"
+      },
+      {
+        "id": "shanghai-jiangnan-sha-bund",
+        "lat": 31.2402,
+        "lng": 121.4909,
+        "kind": "walk",
+        "name": "The Bund architecture",
+        "note": "The waterfront run of bank and trading-house buildings dated 1906 to 1937, a national-level heritage site. Free; walk it at dusk when the facades are lit (lighting hours not confirmed).",
+        "tags": [
+          "architecture",
+          "history",
+          "walk",
+          "iconic"
+        ],
+        "cityId": "shanghai-jiangnan-shanghai",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Zhongshan East 1st Road"
+      },
+      {
+        "id": "shanghai-jiangnan-sha-yu-garden",
+        "lat": 31.2272,
+        "lng": 121.4921,
+        "kind": "sight",
+        "name": "Yu Garden (Yuyuan)",
+        "note": "Ming and Qing garden, a national-level site. CNY 30 December to March and July to August, 40 otherwise; 09:00 to 16:30, last entry 16:00, closed Mondays except national holidays. Go at opening, before the bazaar fills.",
+        "tags": [
+          "garden",
+          "history",
+          "iconic"
+        ],
+        "opens": "09:00",
+        "cityId": "shanghai-jiangnan-shanghai",
+        "closes": "16:30",
+        "costUsd": 4,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 90,
+        "neighborhood": "Old City, Huangpu"
+      },
+      {
+        "id": "shanghai-jiangnan-sha-shanghai-museum",
+        "lat": 31.2283,
+        "lng": 121.4755,
+        "kind": "museum",
+        "name": "Shanghai Museum (People's Square)",
+        "note": "The city's main museum, free and open daily 09:00 to 17:00, but only with a real-name booking made ahead in the WeChat mini-program or on Trip.com, with your passport. Book before you fly and go at opening.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "09:00",
+        "cityId": "shanghai-jiangnan-shanghai",
+        "closes": "17:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 150,
+        "neighborhood": "201 Renmin Avenue, People's Square"
+      },
+      {
+        "id": "shanghai-jiangnan-sha-museum-east",
+        "lat": 31.2195,
+        "lng": 121.5401,
+        "kind": "museum",
+        "name": "Shanghai Museum East",
+        "note": "The Pudong branch of the Shanghai Museum: free walk-in for individuals with a passport, no booking. 10:00 to 18:00, last entry 17:00, closed Tuesdays except holidays. The one to pick if People's Square is booked out.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "10:00",
+        "cityId": "shanghai-jiangnan-shanghai",
+        "closes": "18:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [
+          2
+        ],
+        "durationMin": 150,
+        "neighborhood": "Yanggao South Road at Century Avenue, Pudong"
+      },
+      {
+        "id": "shanghai-jiangnan-sha-cpc-first-congress",
+        "lat": 31.2202,
+        "lng": 121.4755,
+        "kind": "museum",
+        "name": "Site of the First National Congress of the CPC",
+        "note": "Where the Communist Party held its founding congress in 1921. Free, no reservation; 09:00 to 17:00, last entry 16:30, closed Mondays except holidays.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "09:00",
+        "cityId": "shanghai-jiangnan-shanghai",
+        "closes": "17:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 75,
+        "neighborhood": "Xintiandi, Huangpu"
+      },
+      {
+        "id": "shanghai-jiangnan-sha-sun-yat-sen",
+        "lat": 31.2161,
+        "lng": 121.4676,
+        "kind": "museum",
+        "name": "Former Residence of Sun Yat-sen",
+        "note": "The house, dated 1919, where Sun Yat-sen lived, on the national heritage list. Ticket, hours and closing day not confirmed: check the price and hours before you go.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "cityId": "shanghai-jiangnan-shanghai",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Former French Concession, Huangpu"
+      },
+      {
+        "id": "shanghai-jiangnan-sha-soong-ching-ling",
+        "lat": 31.2039,
+        "lng": 121.439,
+        "kind": "sight",
+        "name": "Soong Ching-ling Residence",
+        "note": "Soong Ching-ling's Shanghai home from 1948 to 1981, a national-level heritage site. Ticket and hours not confirmed: check the price and hours before you go.",
+        "tags": [
+          "history"
+        ],
+        "cityId": "shanghai-jiangnan-shanghai",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Former French Concession, Xuhui"
+      },
+      {
+        "id": "shanghai-jiangnan-sha-longhua-pagoda",
+        "lat": 31.1725,
+        "lng": 121.4514,
+        "kind": "sight",
+        "name": "Longhua Pagoda",
+        "note": "Song-dynasty pagoda on the national list, outside Longhua Temple; the temple is CNY 10, 07:00 to 16:30 daily. Whether you can climb the pagoda is not confirmed.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "shanghai-jiangnan-shanghai",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Longhua, Xuhui"
+      },
+      {
+        "id": "shanghai-jiangnan-sha-st-ignatius",
+        "lat": 31.1911,
+        "lng": 121.4361,
+        "kind": "sight",
+        "name": "St Ignatius Cathedral",
+        "note": "Xujiahui's Catholic cathedral, dated 1910, on the national heritage list. Visiting hours not confirmed, check.",
+        "tags": [
+          "church",
+          "history",
+          "architecture"
+        ],
+        "cityId": "shanghai-jiangnan-shanghai",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Xujiahui"
+      },
+      {
+        "id": "shanghai-jiangnan-sha-zhenru",
+        "lat": 31.2491,
+        "lng": 121.4015,
+        "kind": "sight",
+        "name": "Zhenru Temple Main Hall",
+        "note": "Yuan-dynasty timber main hall, one of the oldest buildings in Shanghai and on the national heritage list. Ticket and hours not confirmed: check the price before you go.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "shanghai-jiangnan-shanghai",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 1,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Zhenru, Putuo"
+      },
+      {
+        "id": "shanghai-jiangnan-sha-zhujiajiao",
+        "lat": 31.1092,
+        "lng": 121.0564,
+        "kind": "walk",
+        "name": "Zhujiajiao Water Town",
+        "note": "Canal town 45 km west of the centre, a half day. A reseller sells entry from US$11.90, 08:30 to 16:30 (December 2026); whether the streets alone are free is not confirmed. Go early.",
+        "tags": [
+          "walk",
+          "history"
+        ],
+        "opens": "08:30",
+        "cityId": "shanghai-jiangnan-shanghai",
+        "closes": "16:30",
+        "costUsd": 12,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 240,
+        "neighborhood": "Qingpu District, about 45 km west"
+      },
+      {
+        "id": "shanghai-jiangnan-sha-city-god-temple",
+        "lat": 31.2254,
+        "lng": 121.4927,
+        "kind": "sight",
+        "name": "City God Temple (Chenghuang Miao)",
+        "note": "Temple to the city's gods beside Yu Garden, Ming-era per a review. A small fee, about CNY 10 in old reviews, so check the price; hours not confirmed.",
+        "tags": [
+          "history"
+        ],
+        "cityId": "shanghai-jiangnan-shanghai",
+        "costUsd": 2,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Old City, beside Yu Garden"
+      },
+      {
+        "id": "shanghai-jiangnan-sha-tianzifang",
+        "lat": 31.2088,
+        "lng": 121.4689,
+        "kind": "walk",
+        "name": "Tianzifang",
+        "note": "1930s lane houses filled with craft shops, galleries and cafes. Free; busier and livelier at night, so go after dark.",
+        "tags": [
+          "walk",
+          "shopping",
+          "architecture"
+        ],
+        "cityId": "shanghai-jiangnan-shanghai",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Lane 210 Taikang Road"
+      },
+      {
+        "id": "shanghai-jiangnan-suz-songhelou",
+        "lat": 31.3107,
+        "lng": 120.6257,
+        "kind": "meal",
+        "name": "Songhelou (Taijian Lane, Guanqian)",
+        "note": "Old Suzhou-cuisine house, CNY 150 a head (travelchinaguide, August 2025; another guide says 105). It shuts 13:30 to 17:00, so it is lunch at 11:00 or dinner from 17:00.",
+        "tags": [
+          "food"
+        ],
+        "opens": "11:00",
+        "cityId": "shanghai-jiangnan-suzhou",
+        "closes": "20:30",
+        "costUsd": 22,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "72 Taijian Lane, Guanqian"
+      },
+      {
+        "id": "shanghai-jiangnan-suz-deyuelou",
+        "lat": 31.3104,
+        "lng": 120.6255,
+        "kind": "meal",
+        "name": "Deyuelou (Taijian Lane)",
+        "note": "Suzhou cuisine across the lane from Songhelou, CNY 135 to 150 a head (2025 guides). It breaks mid-afternoon, from about 14:00 or 15:00 to 16:30 or 17:00; Google 3.9, the fallback if Songhelou is full.",
+        "tags": [
+          "food"
+        ],
+        "opens": "10:30",
+        "cityId": "shanghai-jiangnan-suzhou",
+        "closes": "21:00",
+        "costUsd": 22,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "43 Taijian Lane, Guanqian"
+      },
+      {
+        "id": "shanghai-jiangnan-suz-tongdexing",
+        "lat": 31.308,
+        "lng": 120.6212,
+        "kind": "meal",
+        "name": "Tongdexing noodles (Jiayufang)",
+        "note": "Noodle shop rated 4.8 on Google, about CNY 40 a head (2025). Hours vary, check: one guide says 07:00 to 13:00, another 10:30 to 14:00 and 17:00 to 21:00. Treat it as lunch.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "cityId": "shanghai-jiangnan-suzhou",
+        "costUsd": 6,
+        "bestTime": "midday",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "6 Jiayufang, off Renmin Road"
+      },
+      {
+        "id": "shanghai-jiangnan-suz-wumen-renjia",
+        "lat": 31.3219,
+        "lng": 120.6294,
+        "kind": "meal",
+        "name": "Wumen Renjia",
+        "note": "Suzhou home-style banquet house near Lion Grove, CNY 100 a head (2025). Shut 15:00 to 17:00; one guide also lists breakfast 06:30 to 09:30. Sources say East and West Panru Lane, so follow the pin.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "11:00",
+        "cityId": "shanghai-jiangnan-suzhou",
+        "closes": "20:30",
+        "costUsd": 15,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "38 Panru Lane, near Lion Grove"
+      },
+      {
+        "id": "shanghai-jiangnan-suz-yaba-shengjian",
+        "lat": 31.2725,
+        "lng": 120.6138,
+        "kind": "meal",
+        "name": "Yaba Shengjian (Panli Road)",
+        "note": "Locals' pan-fried bun shop about 5 km south of the old city, about CNY 20 a head (2025). Order the shengjian, and go on to Pan Gate, 2 km north.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "07:00",
+        "cityId": "shanghai-jiangnan-suzhou",
+        "closes": "19:00",
+        "costUsd": 3,
+        "bestTime": "morning",
+        "touristy": 1,
+        "closedDays": [],
+        "durationMin": 40,
+        "neighborhood": "Panli Road, south of the old city"
+      },
+      {
+        "id": "shanghai-jiangnan-suz-haner-pingtan",
+        "lat": 31.3147,
+        "lng": 120.6297,
+        "kind": "drink",
+        "name": "Han'er Garden Pingtan Teahouse",
+        "note": "Tea with pingtan, Suzhou's storytelling song, in sessions of about 40 minutes several times a day; about CNY 78 with tea. Show times are not fixed, so check before you walk over. One source only.",
+        "tags": [
+          "music",
+          "local"
+        ],
+        "cityId": "shanghai-jiangnan-suzhou",
+        "costUsd": 12,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Pingjiang Road"
+      },
+      {
+        "id": "shanghai-jiangnan-suz-humble-administrator",
+        "lat": 31.326,
+        "lng": 120.6247,
+        "kind": "sight",
+        "name": "Humble Administrator's Garden",
+        "note": "The largest of Suzhou's UNESCO gardens. CNY 70 off-season (Nov to Mar, Jun), 80 peak; real-name online booking only, by passport, and holiday weeks sell out 3 days ahead. 07:30 to 17:30 in peak, shorter in winter. Go at opening.",
+        "tags": [
+          "garden",
+          "history",
+          "iconic"
+        ],
+        "opens": "07:30",
+        "cityId": "shanghai-jiangnan-suzhou",
+        "closes": "17:30",
+        "costUsd": 10,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 120,
+        "neighborhood": "Dongbei Street"
+      },
+      {
+        "id": "shanghai-jiangnan-suz-lingering-garden",
+        "lat": 31.3175,
+        "lng": 120.5881,
+        "kind": "sight",
+        "name": "Lingering Garden",
+        "note": "UNESCO garden, on the national heritage list since 1961. CNY 45 off-season, 55 peak, with real-name booking by passport. Hours not confirmed, check; it is west of the old city, so pair it with Tiger Hill.",
+        "tags": [
+          "garden",
+          "history"
+        ],
+        "cityId": "shanghai-jiangnan-suzhou",
+        "costUsd": 7,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Liuyuan Road, west of the old city"
+      },
+      {
+        "id": "shanghai-jiangnan-suz-master-of-nets",
+        "lat": 31.3003,
+        "lng": 120.6299,
+        "kind": "sight",
+        "name": "Master of the Nets Garden",
+        "note": "UNESCO garden. CNY 30 off-season, 40 peak, real-name booking by passport. The CNY 120 night opening runs roughly March to mid-November, so not in winter. Day hours not confirmed, check.",
+        "tags": [
+          "garden",
+          "history"
+        ],
+        "cityId": "shanghai-jiangnan-suzhou",
+        "costUsd": 4,
+        "bestTime": "any",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Off Shiquan Street"
+      },
+      {
+        "id": "shanghai-jiangnan-suz-lion-grove",
+        "lat": 31.3232,
+        "lng": 120.6251,
+        "kind": "sight",
+        "name": "Lion Grove Garden",
+        "note": "UNESCO garden known for its rockery maze. CNY 30 off-season, 40 peak, real-name booking by passport. Hours not confirmed, check; it is a few minutes from Humble Administrator's and Suzhou Museum.",
+        "tags": [
+          "garden",
+          "history"
+        ],
+        "cityId": "shanghai-jiangnan-suzhou",
+        "costUsd": 4,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Yuanlin Road"
+      },
+      {
+        "id": "shanghai-jiangnan-suz-couples-retreat",
+        "lat": 31.3183,
+        "lng": 120.6345,
+        "kind": "sight",
+        "name": "Couple's Retreat Garden",
+        "note": "UNESCO garden off Pingjiang Road, quieter than the big ones. CNY 20 per Wikivoyage, possibly out of date, so check the price and the hours.",
+        "tags": [
+          "garden",
+          "history"
+        ],
+        "cityId": "shanghai-jiangnan-suzhou",
+        "costUsd": 3,
+        "bestTime": "any",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Lane off Pingjiang Road"
+      },
+      {
+        "id": "shanghai-jiangnan-suz-xuanmiao",
+        "lat": 31.3144,
+        "lng": 120.6219,
+        "kind": "sight",
+        "name": "Xuanmiao Temple, Sanqing Hall",
+        "note": "The Sanqing Hall of the Taoist Xuanmiao Temple, on the national heritage list since 1982. CNY 10, 07:30 to 17:00 per Wikivoyage, possibly out of date: check.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "opens": "07:30",
+        "cityId": "shanghai-jiangnan-suzhou",
+        "closes": "17:00",
+        "costUsd": 1,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 40,
+        "neighborhood": "Guanqian Street"
+      },
+      {
+        "id": "shanghai-jiangnan-suz-pan-gate",
+        "lat": 31.2892,
+        "lng": 120.6119,
+        "kind": "sight",
+        "name": "Pan Gate and Ruiguang Pagoda",
+        "note": "The old city's land-and-water gate with Ruiguang Pagoda beside it, both on the national heritage list. CNY 25 per Wikivoyage, the pagoda extra. Hours not confirmed, check.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "shanghai-jiangnan-suzhou",
+        "costUsd": 4,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Panmen scenic area"
+      },
+      {
+        "id": "shanghai-jiangnan-suz-baodai-bridge",
+        "lat": 31.2589,
+        "lng": 120.6495,
+        "kind": "sight",
+        "name": "Precious Belt Bridge (Baodai)",
+        "note": "Long multi-arch stone bridge on the Grand Canal, on the national heritage list since 2001. Whether access is free is not confirmed: check the price.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "shanghai-jiangnan-suzhou",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 1,
+        "closedDays": [],
+        "durationMin": 40,
+        "neighborhood": "By the Grand Canal, south of the city"
+      },
+      {
+        "id": "shanghai-jiangnan-suz-suzhou-museum",
+        "lat": 31.3229,
+        "lng": 120.6278,
+        "kind": "museum",
+        "name": "Suzhou Museum",
+        "note": "Free, but book online ahead with your passport: walk-ups are often turned away. Tuesday to Sunday 09:00 to 17:00, closed Mondays. Next to Humble Administrator's Garden, so do both in one morning.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "09:00",
+        "cityId": "shanghai-jiangnan-suzhou",
+        "closes": "17:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 120,
+        "neighborhood": "204 Dongbei Street"
+      },
+      {
+        "id": "shanghai-jiangnan-suz-silk-museum",
+        "lat": 31.3229,
+        "lng": 120.6184,
+        "kind": "museum",
+        "name": "Suzhou Silk Museum",
+        "note": "Suzhou's silk industry and its technology. Wikivoyage gives 09:00 to 17:00 and CNY 15, possibly out of date: check the price, the hours and the weekly day off.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "cityId": "shanghai-jiangnan-suzhou",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "2001 Renmin Road, by North Temple Pagoda"
+      },
+      {
+        "id": "shanghai-jiangnan-suz-tiger-hill",
+        "lat": 31.3358,
+        "lng": 120.5804,
+        "kind": "sight",
+        "name": "Tiger Hill (Yunyan Pagoda)",
+        "note": "The leaning seven-storey Yunyan Pagoda, from a 10th-century temple; legend puts King Helu's tomb underneath. CNY 60 or 70 depending on the source. Hours not confirmed, check.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "shanghai-jiangnan-suzhou",
+        "costUsd": 10,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 120,
+        "neighborhood": "Northwest of the old city"
+      },
+      {
+        "id": "shanghai-jiangnan-suz-pingjiang-road",
+        "lat": 31.3224,
+        "lng": 120.632,
+        "kind": "walk",
+        "name": "Pingjiang Road",
+        "note": "Canal-side old street of teahouses and snack stalls, the evening walk. Free; crowded at weekends, so a weeknight is better.",
+        "tags": [
+          "walk",
+          "history"
+        ],
+        "cityId": "shanghai-jiangnan-suzhou",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Gusu old town canal street"
+      },
+      {
+        "id": "shanghai-jiangnan-hgz-lou-wai-lou",
+        "lat": 30.2502,
+        "lng": 120.1407,
+        "kind": "meal",
+        "name": "Lou Wai Lou (Gushan flagship)",
+        "note": "Lakeside Hangzhou-cuisine house on Gushan, CNY 100 to 200 a head (December 2026). Google 3.8: you pay for the setting, so come at lunch while the lake is in daylight.",
+        "tags": [
+          "food"
+        ],
+        "opens": "10:30",
+        "cityId": "shanghai-jiangnan-hangzhou",
+        "closes": "20:30",
+        "costUsd": 22,
+        "bestTime": "midday",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "30 Gushan Road, West Lake"
+      },
+      {
+        "id": "shanghai-jiangnan-hgz-zhiweiguan",
+        "lat": 30.2527,
+        "lng": 120.1635,
+        "kind": "meal",
+        "name": "Zhiweiguan (Renhe Road)",
+        "note": "Old Hangzhou snack and dumpling house, CNY 60 to 120 a head (December 2026); one reviewer paid CNY 205 for two. Hours vary, check: one guide says 07:00 to 21:00, another 09:00 to 22:00.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "cityId": "shanghai-jiangnan-hangzhou",
+        "costUsd": 13,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "83 Renhe Road, Shangcheng"
+      },
+      {
+        "id": "shanghai-jiangnan-hgz-kui-yuan-guan",
+        "lat": 30.2508,
+        "lng": 120.17,
+        "kind": "meal",
+        "name": "Kui Yuan Guan (Jiefang Road)",
+        "note": "Noodle house, CNY 30 to 50 a head (December 2026). Hours vary, check: listed as 09:30 to 20:30 and as 10:00 to 22:00.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "cityId": "shanghai-jiangnan-hangzhou",
+        "costUsd": 6,
+        "bestTime": "midday",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "154 Jiefang Road, Shangcheng"
+      },
+      {
+        "id": "shanghai-jiangnan-hgz-longjing-restaurant",
+        "lat": 30.2213,
+        "lng": 120.1113,
+        "kind": "meal",
+        "name": "Longjing Restaurant (Longjing village)",
+        "note": "Tea-village restaurant, CNY 150 to 200 a head (December 2026). Shut 15:00 to 17:00 and thinly reviewed; pair it with the Tea Museum and the terraces.",
+        "tags": [
+          "food"
+        ],
+        "opens": "10:00",
+        "cityId": "shanghai-jiangnan-hangzhou",
+        "closes": "20:00",
+        "costUsd": 26,
+        "bestTime": "midday",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "1 Longjing Village"
+      },
+      {
+        "id": "shanghai-jiangnan-hgz-jz-club",
+        "lat": 30.2496,
+        "lng": 120.1619,
+        "kind": "drink",
+        "name": "JZ Club (Huanglou)",
+        "note": "Jazz club in an old house: three sets a night from 21:15 to 00:30, no cover, reserve for Friday and Saturday (Lonely Planet, undated). Confirm it is trading in 2026; address also given as 6 Liuying Road.",
+        "tags": [
+          "music",
+          "nightlife"
+        ],
+        "opens": "21:15",
+        "cityId": "shanghai-jiangnan-hangzhou",
+        "closes": "00:30",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 120,
+        "neighborhood": "Nanshan Road area, by West Lake"
+      },
+      {
+        "id": "shanghai-jiangnan-hgz-lingyin",
+        "lat": 30.243,
+        "lng": 120.097,
+        "kind": "sight",
+        "name": "Lingyin Temple",
+        "note": "Founded in 328 by the monk Huili; most halls are late Qing. Free since December 2025, 07:30 to 17:30, last entry 17:00. Book a slot in the WeChat or Alipay mini-program up to 7 days ahead, by passport, no same-day. Taxis barred 08:00 to 17:00.",
+        "tags": [
+          "history",
+          "iconic"
+        ],
+        "opens": "07:30",
+        "cityId": "shanghai-jiangnan-hangzhou",
+        "closes": "17:30",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Lingyin, west of West Lake"
+      },
+      {
+        "id": "shanghai-jiangnan-hgz-feilai-feng",
+        "lat": 30.2369,
+        "lng": 120.1005,
+        "kind": "sight",
+        "name": "Feilai Feng Grottoes",
+        "note": "Over 390 Buddhist figures cut into the cliffs between the 10th and 14th centuries, by Lingyin Temple. Free, on the same reserved slot booked up to 7 days ahead by passport, 07:30 to 17:30.",
+        "tags": [
+          "history",
+          "art"
+        ],
+        "opens": "07:30",
+        "cityId": "shanghai-jiangnan-hangzhou",
+        "closes": "17:30",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Lingyin scenic area"
+      },
+      {
+        "id": "shanghai-jiangnan-hgz-leifeng-pagoda",
+        "lat": 30.2339,
+        "lng": 120.145,
+        "kind": "sight",
+        "name": "Leifeng Pagoda",
+        "note": "First built in 975 under the Wuyue kingdom, collapsed in 1924, rebuilt in steel and reopened in 2002. CNY 40. Hours not confirmed, check.",
+        "tags": [
+          "history",
+          "architecture",
+          "iconic"
+        ],
+        "cityId": "shanghai-jiangnan-hangzhou",
+        "costUsd": 6,
+        "bestTime": "any",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "South shore of West Lake"
+      },
+      {
+        "id": "shanghai-jiangnan-hgz-liuhe-pagoda",
+        "lat": 30.1983,
+        "lng": 120.1266,
+        "kind": "sight",
+        "name": "Liuhe (Six Harmonies) Pagoda",
+        "note": "Pagoda above the Qiantang River, on the national heritage list. Ticket and hours not confirmed: check the price before you go.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "shanghai-jiangnan-hangzhou",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Above the Qiantang River"
+      },
+      {
+        "id": "shanghai-jiangnan-hgz-yue-fei",
+        "lat": 30.2519,
+        "lng": 120.1348,
+        "kind": "sight",
+        "name": "Tomb and Temple of Yue Fei",
+        "note": "The Song general executed after fighting the Jin; kneeling statues of his accusers face the tomb, rebuilt in 1715. Ticket and hours not confirmed: check the price before you go.",
+        "tags": [
+          "history"
+        ],
+        "cityId": "shanghai-jiangnan-hangzhou",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Foot of Qixia Ridge, West Lake"
+      },
+      {
+        "id": "shanghai-jiangnan-hgz-zhejiang-museum",
+        "lat": 30.2533,
+        "lng": 120.1386,
+        "kind": "museum",
+        "name": "Zhejiang Provincial Museum (Gushan)",
+        "note": "Founded in December 1929, in its original building on Gushan; the Wulin branch closed in May 2023. Hours, ticket and weekly day off not confirmed: check the price and hours. A short walk from Lou Wai Lou.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "cityId": "shanghai-jiangnan-hangzhou",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Gushan Island, West Lake"
+      },
+      {
+        "id": "shanghai-jiangnan-hgz-tea-museum",
+        "lat": 30.2323,
+        "lng": 120.1211,
+        "kind": "museum",
+        "name": "China National Tea Museum (Longjing Road)",
+        "note": "Free, 09:00 to 16:30 (Trip.com listing). Visitors disagree whether its weekly day off is Monday or Tuesday, so check before you go; pair it with lunch at Longjing Restaurant.",
+        "tags": [
+          "museum",
+          "local"
+        ],
+        "opens": "09:00",
+        "cityId": "shanghai-jiangnan-hangzhou",
+        "closes": "16:30",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "88 Longjing Road"
+      },
+      {
+        "id": "shanghai-jiangnan-hgz-hu-xueyan",
+        "lat": 30.2371,
+        "lng": 120.1728,
+        "kind": "sight",
+        "name": "Former Residence of Hu Xueyan",
+        "note": "A merchant's mansion built 1872 to 1875, Chinese and Western styles round a large pond. About CNY 20, 08:00 to 17:30 daily. A few minutes on foot from Hefang Street, so do both in an afternoon.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "opens": "08:00",
+        "cityId": "shanghai-jiangnan-hangzhou",
+        "closes": "17:30",
+        "costUsd": 3,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "18 Yuanbao Street"
+      },
+      {
+        "id": "shanghai-jiangnan-hgz-three-pools",
+        "lat": 30.2388,
+        "lng": 120.1453,
+        "kind": "experience",
+        "name": "Three Pools Mirroring the Moon (boat)",
+        "note": "Qing stone pagodas about 2 m tall standing in the lake off the island. The boat was about CNY 70 for one reviewer in March 2026; the official fare is not confirmed. Hours vary, check.",
+        "tags": [
+          "boat",
+          "history",
+          "iconic"
+        ],
+        "cityId": "shanghai-jiangnan-hangzhou",
+        "costUsd": 10,
+        "bestTime": "any",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 120,
+        "neighborhood": "Island in West Lake"
+      },
+      {
+        "id": "shanghai-jiangnan-hgz-hefang-street",
+        "lat": 30.2396,
+        "lng": 120.1755,
+        "kind": "walk",
+        "name": "Qinghefang / Hefang Street",
+        "note": "Old commercial street by the Southern Song palace area, late Qing shopfronts, teahouses and snacks. Free; it is the evening walk, and crowded then.",
+        "tags": [
+          "walk",
+          "history",
+          "shopping"
+        ],
+        "cityId": "shanghai-jiangnan-hangzhou",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Hefang Street, Wushan"
+      },
+      {
+        "id": "shanghai-jiangnan-hgz-meijiawu",
+        "lat": 30.2441,
+        "lng": 120.1151,
+        "kind": "outdoor",
+        "name": "Meijiawu tea village",
+        "note": "Longjing tea terraces and farm teahouses in the hills west of the lake. Free to walk; agree the price of the tea before you sit down.",
+        "tags": [
+          "nature",
+          "walk"
+        ],
+        "cityId": "shanghai-jiangnan-hangzhou",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 150,
+        "neighborhood": "Hills west of West Lake"
+      },
+      {
+        "id": "shanghai-jiangnan-wuz-yusheng",
+        "lat": 30.7505,
+        "lng": 120.4823,
+        "kind": "meal",
+        "name": "Yusheng Restaurant",
+        "note": "CNY 73 to 76 a head on Ctrip (newest review July 2026), 4.6 from 264 reviews, and a reviewer was served after 21:00. Hours vary, check; you need the Xizha ticket to reach it.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "cityId": "shanghai-jiangnan-wuzhen",
+        "costUsd": 11,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "140 Xizha Street"
+      },
+      {
+        "id": "shanghai-jiangnan-wuz-shusheng",
+        "lat": 30.7509,
+        "lng": 120.4813,
+        "kind": "meal",
+        "name": "Shusheng Mutton Noodles",
+        "note": "Lamb noodles, the autumn and winter dish, CNY 43 to 50 a head (Qunar, Ctrip, Trip.com). Inside Xizha by the parking lot 2 exit. Hours vary, check.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "cityId": "shanghai-jiangnan-wuzhen",
+        "costUsd": 7,
+        "bestTime": "midday",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "216-222 Xizha Street, parking lot 2 exit"
+      },
+      {
+        "id": "shanghai-jiangnan-wuz-tongan-inn",
+        "lat": 30.7498,
+        "lng": 120.4839,
+        "kind": "meal",
+        "name": "Tong'an Inn restaurant (He's Kitchen)",
+        "note": "Chinese restaurant in Tong'an Inn, CNY 87 a head on Ctrip or 112 on city8, rated 4.0 from 37. The newest review is January 2023, so confirm it is still trading; hours vary, check.",
+        "tags": [
+          "food"
+        ],
+        "cityId": "shanghai-jiangnan-wuzhen",
+        "costUsd": 13,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "129 Xizha Street, inside Tong'an Inn"
+      },
+      {
+        "id": "shanghai-jiangnan-wuz-xizha",
+        "lat": 30.7503,
+        "lng": 120.4905,
+        "kind": "walk",
+        "name": "Wuzhen Xizha (West Scenic Zone)",
+        "note": "The west zone, and the reason to sleep here. CNY 150, or 190 with Dongzha; 09:00 to 22:00, canals lit from about 17:00. Passports scan badly at the turnstiles, so use the staffed lane.",
+        "tags": [
+          "walk",
+          "history",
+          "iconic"
+        ],
+        "opens": "09:00",
+        "cityId": "shanghai-jiangnan-wuzhen",
+        "closes": "22:00",
+        "costUsd": 22,
+        "bestTime": "evening",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 240,
+        "neighborhood": "Xizha, Hongqiao Road gate"
+      },
+      {
+        "id": "shanghai-jiangnan-wuz-dongzha",
+        "lat": 30.7405,
+        "lng": 120.4966,
+        "kind": "walk",
+        "name": "Wuzhen Dongzha (East Scenic Zone)",
+        "note": "The east zone of workshops and old houses. CNY 110; 07:00 to 17:30, to 18:00 June to September. Do it in the morning, then cross to Xizha for the evening.",
+        "tags": [
+          "walk",
+          "history"
+        ],
+        "opens": "07:00",
+        "cityId": "shanghai-jiangnan-wuzhen",
+        "closes": "17:30",
+        "costUsd": 16,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 150,
+        "neighborhood": "Dongzha"
+      },
+      {
+        "id": "shanghai-jiangnan-wuz-mao-dun",
+        "lat": 30.7496,
+        "lng": 120.4817,
+        "kind": "museum",
+        "name": "Mao Dun Memorial",
+        "note": "Museum to the novelist Mao Dun, born in Wuzhen; his former residence is on the national heritage list. Hours and ticket not confirmed, probably inside a zone ticket: check the price at the gate.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "cityId": "shanghai-jiangnan-wuzhen",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 40,
+        "neighborhood": "Wuzhen old town"
+      },
+      {
+        "id": "shanghai-jiangnan-wuz-wedding-museum",
+        "lat": 30.7506,
+        "lng": 120.4819,
+        "kind": "museum",
+        "name": "Wedding Museum",
+        "note": "Small museum of wedding customs in the old town. Hours and ticket not confirmed: check the price, and which zone ticket covers it.",
+        "tags": [
+          "museum",
+          "local"
+        ],
+        "cityId": "shanghai-jiangnan-wuzhen",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 40,
+        "neighborhood": "Wuzhen old town"
+      },
+      {
+        "id": "shanghai-jiangnan-wuz-footbinding-museum",
+        "lat": 30.7516,
+        "lng": 120.4785,
+        "kind": "museum",
+        "name": "Chinese Footbinding Culture Museum",
+        "note": "Small museum on footbinding. Hours, ticket and whether it is still open are not confirmed: check the price and hours.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "cityId": "shanghai-jiangnan-wuzhen",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 40,
+        "neighborhood": "Wuzhen old town"
+      },
+      {
+        "id": "shanghai-jiangnan-wuz-zhaoming-academy",
+        "lat": 30.7485,
+        "lng": 120.4852,
+        "kind": "sight",
+        "name": "Zhaoming Academy",
+        "note": "Named for the Liang crown prince Xiao Tong, said to have studied here about 1,500 years ago, with a Ming stone arch in front. Inside the Xizha ticket; check the price at the gate.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "shanghai-jiangnan-wuzhen",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Xizha"
+      },
+      {
+        "id": "shanghai-jiangnan-wuz-hongyuantai",
+        "lat": 30.7403,
+        "lng": 120.4974,
+        "kind": "experience",
+        "name": "Hongyuantai Dyehouse",
+        "note": "Working indigo dye workshop where artisans show the blue-print cloth process. Inside Dongzha, and the Dongzha ticket is assumed to cover it: check the price. Thinly reviewed.",
+        "tags": [
+          "local",
+          "art"
+        ],
+        "cityId": "shanghai-jiangnan-wuzhen",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Dongzha"
+      },
+      {
+        "id": "shanghai-jiangnan-wuz-south-lake-jiaxing",
+        "lat": 30.757,
+        "lng": 120.756,
+        "kind": "sight",
+        "name": "South Lake (Nanhu), Jiaxing",
+        "note": "The Communist Party's first congress fled Shanghai in 1921 and finished on a boat here; a replica Red Boat is moored. Misty Rain Tower sits on an islet built from dredged mud in 1548. CNY 60 combined ticket (islet, boat, memorial hall); 08:00-17:00, 16:30 in winter.",
+        "tags": [
+          "history",
+          "nature",
+          "boat"
+        ],
+        "opens": "08:00",
+        "cityId": "shanghai-jiangnan-wuzhen",
+        "closes": "16:30",
+        "costUsd": 8.95,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 150,
+        "neighborhood": "South Jiaxing"
+      },
+      {
+        "id": "shanghai-jiangnan-wuz-tuisi-garden-tongli",
+        "lat": 31.1599,
+        "lng": 120.7154,
+        "kind": "sight",
+        "name": "Retreat and Reflection Garden (Tuisi Yuan), Tongli",
+        "note": "Built 1885 by impeached official Ren Lansheng to a design by painter Yuan Long; part of the UNESCO Classical Gardens of Suzhou listing. About 50 km from Wuzhen, so a long day trip. Hours vary, check; check the price (Tongli town ticket).",
+        "tags": [
+          "garden",
+          "history",
+          "architecture"
+        ],
+        "cityId": "shanghai-jiangnan-wuzhen",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Tongli old town, Suzhou"
+      },
+      {
+        "id": "shanghai-jiangnan-hgz-liangzhu-museum",
+        "lat": 30.3794,
+        "lng": 120.0233,
+        "kind": "museum",
+        "name": "Liangzhu Museum",
+        "note": "Jades and finds of the Neolithic Liangzhu culture (about 3000 BC, first identified 1931), in a David Chipperfield building. Free; closed Mondays except national holidays; 09:00-17:00, last entry 16:30.",
+        "tags": [
+          "museum",
+          "history",
+          "architecture"
+        ],
+        "opens": "09:00",
+        "cityId": "shanghai-jiangnan-hangzhou",
+        "closes": "17:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 120,
+        "neighborhood": "Liangzhu, northwest Hangzhou"
+      },
+      {
+        "id": "shanghai-jiangnan-hgz-gongchen-bridge",
+        "lat": 30.3205,
+        "lng": 120.1347,
+        "kind": "sight",
+        "name": "Gongchen Bridge on the Grand Canal",
+        "note": "Stone bridge over the Grand Canal, first built in 1631 under the Ming Chongzhen emperor and rebuilt in 1885. A national protected monument, free to cross.",
+        "tags": [
+          "history",
+          "architecture",
+          "walk"
+        ],
+        "cityId": "shanghai-jiangnan-hangzhou",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Grand Canal, north Hangzhou"
+      }
+    ],
+    "outings": [],
+    "sources": [
+      "FX: CNY converted at USD 1 = CNY 6.704, PBOC central rate 24 Dec 2026: https://fxstreet.com/news/pboc-sets-usd-cny-reference-rate-at-67040-vs-67081-previous-202612240115",
+      "https://travel.state.gov/en/international-travel/travel-advisories/china.html",
+      "https://mandarinfortravel.com/guides/china-visa-free-transit/",
+      "https://guide.michelin.com/en/cn/shanghai-municipality/shanghai/restaurants/bib-gourmand",
+      "https://english.shanghai.gov.cn/en-GlobalTasteinShanghai2026-LocalFlavors/20260316/00b0c6d1698d406c8d532a6e169e1a1e.html",
+      "https://wanderlog.com/place/details/6363668/lanxin-restaurant",
+      "https://chopmarkchina.com/shanghai/things-to-do/",
+      "https://chopmarkchina.com/china/attractions-passport-booking/",
+      "https://en.wikipedia.org/wiki/List_of_Major_National_Historical_and_Cultural_Sites_in_Shanghai",
+      "https://www.travelchinaguide.com/cityguides/jiangsu/suzhou-restaurants.htm",
+      "https://chinafortravelers.com/guides/suzhou-classical-gardens/",
+      "https://en.wikivoyage.org/wiki/Suzhou",
+      "https://en.wikipedia.org/wiki/List_of_Major_National_Historical_and_Cultural_Sites_in_Jiangsu",
+      "https://travelchinaguide.com/cityguides/zhejiang/hangzhou/restaurants.htm",
+      "https://chinafortravelers.com/guides/lingyin-temple-hangzhou/",
+      "https://en.wikipedia.org/wiki/List_of_Major_National_Historical_and_Cultural_Sites_in_Zhejiang",
+      "https://chinafortravelers.com/guides/wuzhen-ancient-town/",
+      "https://you.ctrip.com/food/220/455639.html",
+      "https://www.trainspread.com/china-trains/shanghai-hangzhou-trains",
+      "https://en.wikipedia.org/wiki/South_Lake,_Jiaxing",
+      "https://en.wikipedia.org/wiki/Retreat_%26_Reflection_Garden",
+      "https://en.wikipedia.org/wiki/Liangzhu_Museum",
+      "https://www.chinaservicesinfo.com/s/202502/07/WS67a5dd10498eec7e1f72ea93/liangzhu-museum.html",
+      "https://en.wikipedia.org/wiki/Gongchen_Bridge"
+    ],
+    "destination": {
+      "id": "shanghai-jiangnan",
+      "name": "Jiangnan: Shanghai, Suzhou, Hangzhou and Wuzhen",
+      "pitch": "Four bases a train or coach ride apart: the Bund and the Concession houses, Suzhou's UNESCO gardens, Hangzhou's West Lake temples and a night inside Wuzhen. Book gardens and museums by passport before you fly.",
+      "caveat": "The State Department rates mainland China Level 2 (October 2026) and warns of exit bans and a serious risk of wrongful detention, and US passports need a visa unless you fly on to a third country or Hong Kong within 240 hours, so check anything you're pinning the trip on.",
+      "warmth": 3,
+      "aliases": [
+        "Shanghai",
+        "Suzhou",
+        "Hangzhou",
+        "Wuzhen",
+        "Jiangnan",
+        "China water towns",
+        "Yangtze Delta",
+        "West Lake",
+        "Zhujiajiao",
+        "Xizha",
+        "Shanghai and the water towns",
+        "Jiangnan water towns"
+      ],
+      "arrival": "fly",
+      "because": {
+        "city": "The Bund's 1906 to 1937 waterfront, the plane-tree streets of the former French Concession, Tianzifang's lane houses after dark, and jazz at the Peace Hotel.",
+        "food": "Xiaolongbao at Jia Jia Tang Bao and Nanxiang, red-braised pork at Lan Xin, Suzhou cuisine on Taijian Lane, lunch at Lou Wai Lou on the lake, and lamb noodles in Wuzhen in winter.",
+        "culture": "Suzhou's UNESCO gardens and museum, Lingyin Temple and the Feilai Feng carvings, both Shanghai Museum sites, and the house where the party held its 1921 congress.",
+        "exploration": "Zhenru's Yuan-dynasty hall, Longhua's Song pagoda, the Precious Belt Bridge on the Grand Canal, Meijiawu's tea terraces and Wuzhen's indigo dyehouse."
+      },
+      "minDays": 6,
+      "paceFit": [
+        "light",
+        "mixed"
+      ],
+      "flightUsd": 1270,
+      "hubCityId": "shanghai-jiangnan-shanghai",
+      "strengths": {
+        "city": 5,
+        "food": 4,
+        "nature": 2,
+        "culture": 5,
+        "adventure": 1,
+        "relaxation": 2,
+        "exploration": 3
+      },
+      "floorPerDayUsd": 60
+    }
+  }
+}

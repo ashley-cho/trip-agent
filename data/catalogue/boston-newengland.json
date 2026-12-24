@@ -1,0 +1,1675 @@
+{
+  "id": "boston-newengland",
+  "name": "New England: Boston, Salem, Cape Cod and Newport",
+  "provenance": "researched",
+  "places": 74,
+  "cities": 4,
+  "pack": {
+    "cities": [
+      {
+        "id": "boston-newengland-boston",
+        "lat": 42.3603,
+        "lng": -71.0578,
+        "base": "Back Bay or Beacon Hill: a walk to the Common and the Freedom Trail start, and the Green Line to Fenway for the MFA and Gardner.",
+        "name": "Boston",
+        "scale": "walkable",
+        "maxNights": 4,
+        "minNights": 2,
+        "nightlyUsd": 330,
+        "destinationId": "boston-newengland"
+      },
+      {
+        "id": "boston-newengland-salem",
+        "lat": 42.5194,
+        "lng": -70.8972,
+        "base": "Downtown near Essex St: a walk to the station, PEM, the Witch House and the waterfront.",
+        "name": "Salem",
+        "scale": "walkable",
+        "maxNights": 2,
+        "minNights": 1,
+        "nightlyUsd": 300,
+        "transitMode": "train",
+        "destinationId": "boston-newengland",
+        "transitFromHubMin": 42,
+        "transitFromHubUsd": 9
+      },
+      {
+        "id": "boston-newengland-capecod",
+        "lat": 41.6819,
+        "lng": -69.9603,
+        "base": "Chatham: Main St is walkable with three meals on it and sits mid-Outer Cape, so Provincetown and Sandwich are each about 45 to 48 km.",
+        "name": "Cape Cod (Chatham)",
+        "scale": "driving",
+        "maxNights": 3,
+        "minNights": 2,
+        "nightlyUsd": 300,
+        "transitMode": "car",
+        "destinationId": "boston-newengland",
+        "transitFromHubMin": 108
+      },
+      {
+        "id": "boston-newengland-newport",
+        "lat": 41.4917,
+        "lng": -71.3119,
+        "base": "Downtown, lower Thames St or Historic Hill: a walk to the harbor and dinner, with the Bellevue Ave mansions 2 to 3 km south.",
+        "name": "Newport",
+        "scale": "walkable",
+        "maxNights": 3,
+        "minNights": 2,
+        "nightlyUsd": 300,
+        "transitMode": "car",
+        "destinationId": "boston-newengland",
+        "transitFromHubMin": 90
+      }
+    ],
+    "places": [
+      {
+        "id": "boston-newengland-bos-neptune",
+        "lat": 42.3633,
+        "lng": -71.056,
+        "kind": "meal",
+        "name": "Neptune Oyster",
+        "note": "Michelin Recommended 2026 and walk-ins only, so be there at the 11:00 opening. Order the Acadian redfish and chips, $33; the lobster roll is market price. Kitchen to 21:30 weekdays, 22:30 weekends.",
+        "tags": [
+          "food",
+          "coast"
+        ],
+        "opens": "11:00",
+        "cityId": "boston-newengland-boston",
+        "closes": "21:30",
+        "costUsd": 33,
+        "bestTime": "midday",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "North End, 63 Salem St"
+      },
+      {
+        "id": "boston-newengland-bos-sumiao",
+        "lat": 42.3662,
+        "lng": -71.0819,
+        "kind": "meal",
+        "name": "Sumiao Hunan Kitchen",
+        "note": "Michelin Bib Gourmand 2026 Hunan cooking in Kendall Square. Lunch entrees such as General Tso's are $17.50, dinner entrees $22 to $42. Shut Mondays; Michelin and the order page disagree on closing time, so hours vary, check.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "cityId": "boston-newengland-boston",
+        "costUsd": 17.5,
+        "bestTime": "midday",
+        "touristy": 1,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 80,
+        "neighborhood": "Kendall Sq, Cambridge, 270 Third St"
+      },
+      {
+        "id": "boston-newengland-bos-union-oyster",
+        "lat": 42.3612,
+        "lng": -71.0569,
+        "kind": "meal",
+        "name": "Union Oyster House",
+        "note": "On Boston's National Historic Landmarks list. Order the broiled Boston scrod, $28.95 at dinner, from an undated third-party menu, so recheck. Sun-Thu 11:00-21:00, Fri-Sat to 22:00.",
+        "tags": [
+          "food",
+          "history"
+        ],
+        "opens": "11:00",
+        "cityId": "boston-newengland-boston",
+        "closes": "21:00",
+        "costUsd": 28.95,
+        "bestTime": "evening",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Blackstone Block, by Faneuil Hall"
+      },
+      {
+        "id": "boston-newengland-bos-regina",
+        "lat": 42.3654,
+        "lng": -71.0569,
+        "kind": "meal",
+        "name": "Regina Pizzeria, Thacher St",
+        "note": "The original North End shop, 4.6 on Google from 7,566 reviews. A 10in cheese pizza is $12.50 on its April 2024 menu. Mon-Sat 11:00-22:00, Sun to 21:00. Skip the Boylston St branch, listed permanently shut.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "11:00",
+        "cityId": "boston-newengland-boston",
+        "closes": "21:00",
+        "costUsd": 12.5,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "North End, 11 1/2 Thacher St"
+      },
+      {
+        "id": "boston-newengland-bos-warren-tavern",
+        "lat": 42.3741,
+        "lng": -71.0631,
+        "kind": "drink",
+        "name": "Warren Tavern",
+        "note": "The Charlestown pub for the end of a Bunker Hill and Navy Yard day, open to 01:00, from 10:00 at weekends. Drink prices were not checked.",
+        "tags": [
+          "nightlife",
+          "local"
+        ],
+        "opens": "11:00",
+        "cityId": "boston-newengland-boston",
+        "closes": "01:00",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Charlestown"
+      },
+      {
+        "id": "boston-newengland-bos-old-north-church",
+        "lat": 42.3665,
+        "lng": -71.0546,
+        "kind": "sight",
+        "name": "Old North Church",
+        "note": "Two lanterns hung in its steeple on 18 Apr 1775; it is Boston's oldest church building. $10. Tue-Sat 10:00-17:00, Sun from 12:30, shut Mon. Not open to visitors Jan-Feb except 13-20 Feb.",
+        "tags": [
+          "church",
+          "history",
+          "iconic"
+        ],
+        "opens": "10:00",
+        "cityId": "boston-newengland-boston",
+        "closes": "17:00",
+        "costUsd": 10,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 45,
+        "neighborhood": "North End"
+      },
+      {
+        "id": "boston-newengland-bos-paul-revere-house",
+        "lat": 42.3638,
+        "lng": -71.0536,
+        "kind": "museum",
+        "name": "Paul Revere House",
+        "note": "$6. Nov to mid-Apr 10:00-16:15, with no Monday visits Jan-Mar; mid-Apr to Oct 10:00-17:15 daily. Pair it with Old North Church on the same North End morning.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "10:00",
+        "cityId": "boston-newengland-boston",
+        "closes": "16:15",
+        "costUsd": 6,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "North End"
+      },
+      {
+        "id": "boston-newengland-bos-uss-constitution",
+        "lat": 42.3721,
+        "lng": -71.0556,
+        "kind": "sight",
+        "name": "USS Constitution",
+        "note": "The US Navy ship kept in its 1812-era configuration. Boarding is free, Wed-Sun 10:00-16:00, photo ID for adults. The museum beside it is daily 10:00-17:00, suggested $15.",
+        "tags": [
+          "history",
+          "iconic",
+          "boat"
+        ],
+        "opens": "10:00",
+        "cityId": "boston-newengland-boston",
+        "closes": "16:00",
+        "costUsd": 0,
+        "bestTime": "midday",
+        "touristy": 5,
+        "closedDays": [
+          1,
+          2
+        ],
+        "durationMin": 75,
+        "neighborhood": "Charlestown Navy Yard"
+      },
+      {
+        "id": "boston-newengland-bos-old-state-house",
+        "lat": 42.3587,
+        "lng": -71.0574,
+        "kind": "museum",
+        "name": "Old State House",
+        "note": "Daily 10:00-17:00. The $18 joint ticket (65+ $16, 6-17 $10) also covers Old South Meeting House. Shut 5-6 Jan and 1-4 Feb 2027, though the page wording is unclear, so check.",
+        "tags": [
+          "museum",
+          "history",
+          "iconic"
+        ],
+        "opens": "10:00",
+        "cityId": "boston-newengland-boston",
+        "closes": "17:00",
+        "costUsd": 18,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Downtown"
+      },
+      {
+        "id": "boston-newengland-bos-old-south-meeting-house",
+        "lat": 42.357,
+        "lng": -71.0587,
+        "kind": "museum",
+        "name": "Old South Meeting House",
+        "note": "Entry is on the $18 joint ticket with the Old State House, 3 minutes' walk apart; check the price if you come here alone. Daily 10:00-17:00, shut 1-4 Feb 2027.",
+        "tags": [
+          "museum",
+          "history",
+          "church"
+        ],
+        "opens": "10:00",
+        "cityId": "boston-newengland-boston",
+        "closes": "17:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Downtown Crossing"
+      },
+      {
+        "id": "boston-newengland-bos-mfa",
+        "lat": 42.3394,
+        "lng": -71.0942,
+        "kind": "museum",
+        "name": "Museum of Fine Arts, Boston",
+        "note": "Adult $30, 7-17 $14. Shut Tuesdays. Sun, Mon, Wed and Sat 10:00-17:00; Thu and Fri to 22:00, the evening slot. Give it half a day.",
+        "tags": [
+          "museum",
+          "art"
+        ],
+        "opens": "10:00",
+        "cityId": "boston-newengland-boston",
+        "closes": "17:00",
+        "costUsd": 30,
+        "bestTime": "afternoon",
+        "touristy": 4,
+        "closedDays": [
+          2
+        ],
+        "durationMin": 150,
+        "neighborhood": "Fenway, Huntington Ave"
+      },
+      {
+        "id": "boston-newengland-bos-gardner",
+        "lat": 42.3381,
+        "lng": -71.0997,
+        "kind": "museum",
+        "name": "Isabella Stewart Gardner Museum",
+        "note": "Isabella Gardner arranged every object herself, and it was the scene of the 18 Mar 1990 theft. Adult $25, 65+ $22, under 18 free, and free Thu 17:00-21:00. Hours vary, check, including the weekly closing day.",
+        "tags": [
+          "museum",
+          "art",
+          "history"
+        ],
+        "cityId": "boston-newengland-boston",
+        "costUsd": 25,
+        "bestTime": "afternoon",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 120,
+        "neighborhood": "Fenway"
+      },
+      {
+        "id": "boston-newengland-bos-boston-common",
+        "lat": 42.355,
+        "lng": -71.0656,
+        "kind": "outdoor",
+        "name": "Boston Common",
+        "note": "On Boston's National Historic Landmarks list and the start of a first walk from a Beacon Hill or Back Bay bed. Free open ground; its history was not checked for this pack.",
+        "tags": [
+          "garden",
+          "history",
+          "walk"
+        ],
+        "cityId": "boston-newengland-boston",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Downtown / Beacon Hill"
+      },
+      {
+        "id": "boston-newengland-bos-faneuil-hall",
+        "lat": 42.3601,
+        "lng": -71.0563,
+        "kind": "sight",
+        "name": "Faneuil Hall",
+        "note": "On Boston's National Historic Landmarks list, beside Quincy Market and the Union Oyster House block. Hours vary, check, and check the price for anything inside.",
+        "tags": [
+          "history",
+          "iconic"
+        ],
+        "cityId": "boston-newengland-boston",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Government Center"
+      },
+      {
+        "id": "boston-newengland-bos-state-house",
+        "lat": 42.3584,
+        "lng": -71.064,
+        "kind": "sight",
+        "name": "Massachusetts State House",
+        "note": "On Boston's National Historic Landmarks list, at the top of the Common. Tours and hours were not checked, so hours vary, check.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "boston-newengland-boston",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Beacon Hill"
+      },
+      {
+        "id": "boston-newengland-bos-kings-chapel",
+        "lat": 42.358,
+        "lng": -71.0604,
+        "kind": "sight",
+        "name": "King's Chapel",
+        "note": "On Boston's National Historic Landmarks list, between the State House and the Old State House. Hours vary, check, and check the price.",
+        "tags": [
+          "church",
+          "history"
+        ],
+        "cityId": "boston-newengland-boston",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 40,
+        "neighborhood": "Tremont St"
+      },
+      {
+        "id": "boston-newengland-bos-copps-hill",
+        "lat": 42.3672,
+        "lng": -71.0564,
+        "kind": "sight",
+        "name": "Copp's Hill Burying Ground",
+        "note": "National Register burying ground at the top of the North End, a short walk past Old North Church. Hours vary, check.",
+        "tags": [
+          "history",
+          "walk"
+        ],
+        "cityId": "boston-newengland-boston",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "North End"
+      },
+      {
+        "id": "boston-newengland-bos-bunker-hill",
+        "lat": 42.3763,
+        "lng": -71.0608,
+        "kind": "sight",
+        "name": "Bunker Hill Monument",
+        "note": "On Boston's National Historic Landmarks list; do it with USS Constitution and the Warren Tavern on one Charlestown afternoon. Hours vary, check, and check the price.",
+        "tags": [
+          "history"
+        ],
+        "cityId": "boston-newengland-boston",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Charlestown"
+      },
+      {
+        "id": "boston-newengland-bos-african-meeting-house",
+        "lat": 42.3599,
+        "lng": -71.0655,
+        "kind": "museum",
+        "name": "African Meeting House",
+        "note": "On Boston's National Historic Landmarks list, on the north slope of Beacon Hill. History, hours and ticket were not checked: hours vary, check the price.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "cityId": "boston-newengland-boston",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Beacon Hill north slope"
+      },
+      {
+        "id": "boston-newengland-bos-trinity-church",
+        "lat": 42.3501,
+        "lng": -71.0746,
+        "kind": "sight",
+        "name": "Trinity Church, Boston",
+        "note": "On Boston's National Historic Landmarks list, on Copley Square across from the public library. Hours vary, check, and check the price.",
+        "tags": [
+          "church",
+          "architecture",
+          "history"
+        ],
+        "cityId": "boston-newengland-boston",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Copley Square"
+      },
+      {
+        "id": "boston-newengland-bos-minute-man",
+        "lat": 42.4692,
+        "lng": -71.3504,
+        "kind": "sight",
+        "name": "Minute Man National Historical Park",
+        "note": "The Concord end of the national park, about 27 km out, best with a car and a morning. Orchard House is a few minutes away. Hours vary, check.",
+        "tags": [
+          "history",
+          "nature",
+          "walk"
+        ],
+        "cityId": "boston-newengland-boston",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 150,
+        "neighborhood": "Concord end, Route 2A"
+      },
+      {
+        "id": "boston-newengland-bos-orchard-house",
+        "lat": 42.4589,
+        "lng": -71.3356,
+        "kind": "museum",
+        "name": "Orchard House, Concord",
+        "note": "The Alcott family home in Concord; pair it with Minute Man park the same day. Hours and ticket were not checked: hours vary, check the price.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "cityId": "boston-newengland-boston",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Concord, Lexington Rd"
+      },
+      {
+        "id": "boston-newengland-sal-sea-level",
+        "lat": 42.5203,
+        "lng": -70.8877,
+        "kind": "meal",
+        "name": "Sea Level Oyster Bar",
+        "note": "4.4 on Google from 3,319 reviews, on the harbor. Order the roasted haddock, $30. Sun-Thu 11:30-21:00, Fri-Sat to 22:00. The bar is Salem's evening drink too.",
+        "tags": [
+          "food",
+          "coast"
+        ],
+        "opens": "11:30",
+        "cityId": "boston-newengland-salem",
+        "closes": "21:00",
+        "costUsd": 30,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Waterfront, 94 Wharf St"
+      },
+      {
+        "id": "boston-newengland-sal-turners",
+        "lat": 42.5224,
+        "lng": -70.8953,
+        "kind": "meal",
+        "name": "Turner's Seafood at Lyceum Hall",
+        "note": "4.7 on Google from 5,225 reviews. Fish and chips $25 on an undated order page. Mon-Thu and Sun 12:00-21:00, Fri-Sat to 22:00; shut on Christmas Day.",
+        "tags": [
+          "food",
+          "history"
+        ],
+        "opens": "12:00",
+        "cityId": "boston-newengland-salem",
+        "closes": "21:00",
+        "costUsd": 25,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Downtown, 43 Church St"
+      },
+      {
+        "id": "boston-newengland-sal-ugly-mug",
+        "lat": 42.521,
+        "lng": -70.8957,
+        "kind": "meal",
+        "name": "Ugly Mug Diner",
+        "note": "The breakfast stop, 4.5 on Google from 2,362 reviews, daily 08:00-14:00. Two eggs $12, benedicts $17 to $20; the Mug Burger is $17.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "08:00",
+        "cityId": "boston-newengland-salem",
+        "closes": "14:00",
+        "costUsd": 17,
+        "bestTime": "morning",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Downtown, 122 Washington St"
+      },
+      {
+        "id": "boston-newengland-sal-howling-wolf",
+        "lat": 42.5193,
+        "lng": -70.8938,
+        "kind": "meal",
+        "name": "Howling Wolf Taqueria",
+        "note": "4.4 on Google from 3,112 reviews. Carne asada $14.95 on an undated third-party menu, so recheck. 11:30-22:00, Fri-Sat to 23:00.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "11:30",
+        "cityId": "boston-newengland-salem",
+        "closes": "22:00",
+        "costUsd": 14.95,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "76 Lafayette St"
+      },
+      {
+        "id": "boston-newengland-sal-gulu-gulu",
+        "lat": 42.5213,
+        "lng": -70.8963,
+        "kind": "drink",
+        "name": "Gulu-Gulu Cafe",
+        "note": "Cafe by day and bar at night from 08:00: Sun to 20:00, Mon-Wed to 22:00, Thu-Sat to 01:00. Drink prices were not checked.",
+        "tags": [
+          "nightlife",
+          "coffee",
+          "local"
+        ],
+        "opens": "08:00",
+        "cityId": "boston-newengland-salem",
+        "closes": "20:00",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "247 Essex St"
+      },
+      {
+        "id": "boston-newengland-sal-witch-trials-memorial",
+        "lat": 42.5204,
+        "lng": -70.8916,
+        "kind": "sight",
+        "name": "Salem Witch Trials Memorial",
+        "note": "The 1992 memorial to the 20 people executed in the 1692 trials, one stone per victim, designed by James Cutler and Maggie Smith. Open dawn to dusk, no ticket listed. The Burying Point is next door.",
+        "tags": [
+          "history"
+        ],
+        "cityId": "boston-newengland-salem",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "24 Liberty St"
+      },
+      {
+        "id": "boston-newengland-sal-witch-house",
+        "lat": 42.5215,
+        "lng": -70.8989,
+        "kind": "museum",
+        "name": "The Witch House (Jonathan Corwin House)",
+        "note": "Home of Judge Corwin, who sat on the court that sent 19 to hang; the only building left in Salem with direct ties to 1692. $12. Mid-Nov to mid-Apr it opens Thu-Sun 12:00-16:00; listings conflict, so hours vary, check.",
+        "tags": [
+          "museum",
+          "history",
+          "architecture"
+        ],
+        "cityId": "boston-newengland-salem",
+        "costUsd": 12,
+        "bestTime": "afternoon",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "310 Essex St"
+      },
+      {
+        "id": "boston-newengland-sal-burying-point",
+        "lat": 42.5206,
+        "lng": -70.8922,
+        "kind": "sight",
+        "name": "The Burying Point (Charter Street Cemetery)",
+        "note": "Established 1637, and trial judge John Hathorne is buried here. Daily 10:00-17:00; no entry price stated, so check the price. Beside the Witch Trials Memorial.",
+        "tags": [
+          "history",
+          "walk"
+        ],
+        "opens": "10:00",
+        "cityId": "boston-newengland-salem",
+        "closes": "17:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "51 Charter St"
+      },
+      {
+        "id": "boston-newengland-sal-pem",
+        "lat": 42.5217,
+        "lng": -70.8922,
+        "kind": "museum",
+        "name": "Peabody Essex Museum",
+        "note": "Founded 1799 out of the East India Marine Society, one of the oldest continuously running US museums. Adult $25, 65+ $23, under 16 free. Thu-Mon 10:00-17:00; shut Tue, Wed, Thanksgiving, 25 Dec and 1 Jan.",
+        "tags": [
+          "museum",
+          "art",
+          "history"
+        ],
+        "opens": "10:00",
+        "cityId": "boston-newengland-salem",
+        "closes": "17:00",
+        "costUsd": 25,
+        "bestTime": "midday",
+        "touristy": 4,
+        "closedDays": [
+          2,
+          3
+        ],
+        "durationMin": 150,
+        "neighborhood": "161 Essex St"
+      },
+      {
+        "id": "boston-newengland-sal-seven-gables",
+        "lat": 42.5217,
+        "lng": -70.8894,
+        "kind": "museum",
+        "name": "House of the Seven Gables",
+        "note": "A tour of 1600s and 1700s houses with Hawthorne's birthplace on the same campus. Adult $26, 65+ $21, 5-12 $18. December 10:00-16:00 with 23-25 Dec off; other months not posted, so hours vary, check.",
+        "tags": [
+          "museum",
+          "history",
+          "architecture"
+        ],
+        "cityId": "boston-newengland-salem",
+        "costUsd": 26,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "54 Turner St"
+      },
+      {
+        "id": "boston-newengland-sal-salem-maritime",
+        "lat": 42.5144,
+        "lng": -70.8844,
+        "kind": "sight",
+        "name": "Salem Maritime NHP and Derby Wharf",
+        "note": "Free. Derby Wharf and the park grounds are open 24/7, so walk out to the light at the end. The Custom House is shut mid-Nov to April; the visitor center keeps 9:30-16:30 on days the page leaves unclear, check.",
+        "tags": [
+          "history",
+          "coast",
+          "walk"
+        ],
+        "cityId": "boston-newengland-salem",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Derby Wharf, waterfront"
+      },
+      {
+        "id": "boston-newengland-sal-chestnut-street",
+        "lat": 42.5203,
+        "lng": -70.9022,
+        "kind": "walk",
+        "name": "Chestnut Street District walk",
+        "note": "A National Register historic district west of downtown; walk it on the way to or from the Witch House on Essex St. A free street walk; its history was not checked here.",
+        "tags": [
+          "architecture",
+          "history",
+          "walk"
+        ],
+        "cityId": "boston-newengland-salem",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "McIntire district west of downtown"
+      },
+      {
+        "id": "boston-newengland-sal-winter-island",
+        "lat": 42.5283,
+        "lng": -70.8692,
+        "kind": "outdoor",
+        "name": "Winter Island",
+        "note": "A National Register historic and archeological district out on Salem Neck, for an hour by the water. Hours and any parking fee were not checked, so check.",
+        "tags": [
+          "history",
+          "coast",
+          "nature"
+        ],
+        "cityId": "boston-newengland-salem",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Winter Island, Salem Neck"
+      },
+      {
+        "id": "boston-newengland-cap-chatham-squire",
+        "lat": 41.6797,
+        "lng": -69.9571,
+        "kind": "meal",
+        "name": "Chatham Squire",
+        "note": "4.2 on Google from 1,917 reviews. Fish and chips $27. Kitchen 11:30-21:00 daily and open in winter; the bar runs to 01:00, so it is the Chatham evening drink too.",
+        "tags": [
+          "food",
+          "nightlife",
+          "local"
+        ],
+        "opens": "11:30",
+        "cityId": "boston-newengland-capecod",
+        "closes": "21:00",
+        "costUsd": 27,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Chatham, 487 Main St"
+      },
+      {
+        "id": "boston-newengland-cap-impudent-oyster",
+        "lat": 41.6801,
+        "lng": -69.9564,
+        "kind": "meal",
+        "name": "The Impudent Oyster",
+        "note": "4.5 on Google from 820 reviews. Fish and chips $28 at lunch. Lunch 11:30-14:45 without reservations; dinner 17:00-21:00, book by phone on 508-945-3545.",
+        "tags": [
+          "food",
+          "coast"
+        ],
+        "opens": "11:30",
+        "cityId": "boston-newengland-capecod",
+        "closes": "21:00",
+        "costUsd": 28,
+        "bestTime": "midday",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Chatham, 15 Chatham Bars Ave"
+      },
+      {
+        "id": "boston-newengland-cap-del-mar",
+        "lat": 41.686,
+        "lng": -69.9694,
+        "kind": "meal",
+        "name": "Del Mar Bar & Bistro",
+        "note": "Order the Statler chicken breast, $38, or the $22 margherita pizza. Its winter notice says Tue-Sat from 17:00, shut 24-25 and 28 Dec and 3-18 Jan 2027; other listings disagree, so hours vary, check.",
+        "tags": [
+          "food"
+        ],
+        "cityId": "boston-newengland-capecod",
+        "costUsd": 38,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [
+          0,
+          1
+        ],
+        "durationMin": 105,
+        "neighborhood": "Chatham, 907 Main St"
+      },
+      {
+        "id": "boston-newengland-cap-pates",
+        "lat": 41.6852,
+        "lng": -69.9809,
+        "kind": "meal",
+        "name": "Pate's Restaurant",
+        "note": "Order the roasted pork tenderloin, $35. The order page says 16:30 to 20:15 (Fri-Sat 21:15), off Tue and Wed, but another listing shows Fri-Sun opening, so hours vary, check by phone.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "cityId": "boston-newengland-capecod",
+        "costUsd": 35,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [
+          2,
+          3
+        ],
+        "durationMin": 105,
+        "neighborhood": "Chatham, 1260 Main St"
+      },
+      {
+        "id": "boston-newengland-cap-chatham-light",
+        "lat": 41.6714,
+        "lng": -69.9503,
+        "kind": "sight",
+        "name": "Chatham Light Station",
+        "note": "A light station since 1808; its twin tower was moved in 1923 and became Nauset Light. Free Coast Guard Auxiliary tours on summer Wednesdays about 13:00-15:00; free to view from the sidewalk and beach all year.",
+        "tags": [
+          "history",
+          "coast",
+          "viewpoint"
+        ],
+        "cityId": "boston-newengland-capecod",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Chatham, Main St"
+      },
+      {
+        "id": "boston-newengland-cap-chatham-windmill",
+        "lat": 41.6761,
+        "lng": -69.9592,
+        "kind": "sight",
+        "name": "Chatham Windmill",
+        "note": "National Register windmill in Chase Park, a short walk from Main St. History, hours and ticket were not checked: hours vary, check.",
+        "tags": [
+          "history"
+        ],
+        "cityId": "boston-newengland-capecod",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 20,
+        "neighborhood": "Chatham, Chase Park"
+      },
+      {
+        "id": "boston-newengland-cap-nauset-light",
+        "lat": 41.8542,
+        "lng": -69.9517,
+        "kind": "sight",
+        "name": "Nauset Beach Light",
+        "note": "The tower that stood at Chatham until it was moved here in 1923. About 20 km up the coast; pair it with the Three Sisters nearby. Hours vary, check.",
+        "tags": [
+          "history",
+          "coast"
+        ],
+        "cityId": "boston-newengland-capecod",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Eastham"
+      },
+      {
+        "id": "boston-newengland-cap-three-sisters",
+        "lat": 41.845,
+        "lng": -69.96,
+        "kind": "sight",
+        "name": "Three Sisters of Nauset",
+        "note": "National Register lighthouse group off Cable Rd, about 1 km from Nauset Light. History and hours were not checked, so hours vary, check.",
+        "tags": [
+          "history",
+          "coast"
+        ],
+        "cityId": "boston-newengland-capecod",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Eastham, off Cable Rd"
+      },
+      {
+        "id": "boston-newengland-cap-penniman-house",
+        "lat": 41.8185,
+        "lng": -69.9657,
+        "kind": "sight",
+        "name": "Edward Penniman House",
+        "note": "National Register house at Fort Hill in Eastham. History, hours and ticket were not checked: hours vary, check the price.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "boston-newengland-capecod",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Eastham, Fort Hill"
+      },
+      {
+        "id": "boston-newengland-cap-highland-light",
+        "lat": 42.0467,
+        "lng": -70.0694,
+        "kind": "sight",
+        "name": "Highland Light Station",
+        "note": "National Register light station in Truro, about 45 km north, with Highland House beside it. Hours and ticket were not checked: hours vary, check the price.",
+        "tags": [
+          "history",
+          "coast",
+          "viewpoint"
+        ],
+        "cityId": "boston-newengland-capecod",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Truro"
+      },
+      {
+        "id": "boston-newengland-cap-highland-house",
+        "lat": 42.0403,
+        "lng": -70.0656,
+        "kind": "museum",
+        "name": "Highland House",
+        "note": "National Register building inside the National Seashore next to Highland Light. Hours and ticket were not checked: hours vary, check the price.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "cityId": "boston-newengland-capecod",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Truro, National Seashore"
+      },
+      {
+        "id": "boston-newengland-cap-race-point",
+        "lat": 42.0611,
+        "lng": -70.2425,
+        "kind": "outdoor",
+        "name": "Race Point Light and beach",
+        "note": "The far end of the Cape, about 48 km from Chatham. Reaching the light means a long sand walk or a vehicle permit, neither checked here.",
+        "tags": [
+          "beach",
+          "coast",
+          "nature"
+        ],
+        "cityId": "boston-newengland-capecod",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 120,
+        "neighborhood": "Provincetown"
+      },
+      {
+        "id": "boston-newengland-cap-first-universalist",
+        "lat": 42.0505,
+        "lng": -70.1884,
+        "kind": "sight",
+        "name": "First Universalist Church, Provincetown",
+        "note": "National Register church on Commercial St; a stop on a Provincetown afternoon with Race Point. Hours vary, check.",
+        "tags": [
+          "church",
+          "history"
+        ],
+        "cityId": "boston-newengland-capecod",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 20,
+        "neighborhood": "236 Commercial St, Provincetown"
+      },
+      {
+        "id": "boston-newengland-cap-orleans-meetinghouse",
+        "lat": 41.7831,
+        "lng": -69.9778,
+        "kind": "sight",
+        "name": "Universalist Society Meetinghouse, Orleans",
+        "note": "National Register meetinghouse in Orleans, on the way north from Chatham. History and hours were not checked, so hours vary, check.",
+        "tags": [
+          "church",
+          "history"
+        ],
+        "cityId": "boston-newengland-capecod",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 1,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Orleans, 3 River Rd"
+      },
+      {
+        "id": "boston-newengland-cap-nye-homestead",
+        "lat": 41.7286,
+        "lng": -70.4319,
+        "kind": "museum",
+        "name": "Benjamin Nye Homestead",
+        "note": "House museum in East Sandwich, about 45 km west near the bridge, so do it on the drive in or out. Hours and ticket were not checked: hours vary, check the price.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "cityId": "boston-newengland-capecod",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 1,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "East Sandwich, 85 Old County Rd"
+      },
+      {
+        "id": "boston-newengland-cap-nobska-light",
+        "lat": 41.5164,
+        "lng": -70.6575,
+        "kind": "sight",
+        "name": "Nobska Point Light Station",
+        "note": "National Register light station at Woods Hole, about 61 km from Chatham; only worth it on the way to or from the bridge. Hours vary, check.",
+        "tags": [
+          "history",
+          "coast",
+          "viewpoint"
+        ],
+        "cityId": "boston-newengland-capecod",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Woods Hole, Falmouth"
+      },
+      {
+        "id": "boston-newengland-new-franklin-spa",
+        "lat": 41.4849,
+        "lng": -71.3132,
+        "kind": "meal",
+        "name": "Franklin Spa",
+        "note": "The breakfast counter, 4.5 on Google from 514 reviews. Order Da Classic, $16 on the 2026 menu. Daily 06:00-13:00, shut Christmas Day.",
+        "tags": [
+          "food",
+          "local",
+          "earlystart"
+        ],
+        "opens": "06:00",
+        "cityId": "boston-newengland-newport",
+        "closes": "13:00",
+        "costUsd": 16,
+        "bestTime": "morning",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Historic Hill, 229 Spring St"
+      },
+      {
+        "id": "boston-newengland-new-white-horse",
+        "lat": 41.4914,
+        "lng": -71.3137,
+        "kind": "meal",
+        "name": "White Horse Tavern",
+        "note": "4.5 on Google from 1,893 reviews. Order the grilled swordfish, $39 on the spring 2026 menu. Dinner 17:00-21:00, Fri-Sun from 16:00. Winter break 3 Jan to early Feb 2027, and shut 24-25 Dec.",
+        "tags": [
+          "food",
+          "history",
+          "nightlife"
+        ],
+        "opens": "17:00",
+        "cityId": "boston-newengland-newport",
+        "closes": "21:00",
+        "costUsd": 39,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 105,
+        "neighborhood": "Washington Sq, 26 Marlborough St"
+      },
+      {
+        "id": "boston-newengland-new-brick-alley",
+        "lat": 41.4894,
+        "lng": -71.3151,
+        "kind": "meal",
+        "name": "Brick Alley Pub",
+        "note": "4.6 on Google from 4,782 reviews. Fish and chips $23.95. Mon-Thu 11:30-21:00, Fri to 21:30, Sat 11:00-21:30, Sun 11:00-21:00.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "11:30",
+        "cityId": "boston-newengland-newport",
+        "closes": "21:00",
+        "costUsd": 23.95,
+        "bestTime": "midday",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Downtown, 140 Thames St"
+      },
+      {
+        "id": "boston-newengland-new-corner-cafe",
+        "lat": 41.4926,
+        "lng": -71.3111,
+        "kind": "meal",
+        "name": "Corner Cafe",
+        "note": "No reservations by day. The lunch Basic Burger is $15.75. From 07:30, to 14:30 most days, Sun to 15:00, Thu-Sat to 21:30.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "07:30",
+        "cityId": "boston-newengland-newport",
+        "closes": "14:30",
+        "costUsd": 15.75,
+        "bestTime": "midday",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "110 Broadway"
+      },
+      {
+        "id": "boston-newengland-new-breakers",
+        "lat": 41.4697,
+        "lng": -71.2989,
+        "kind": "museum",
+        "name": "The Breakers",
+        "note": "Adult $32, youth $14. Preservation Society ticket; each extra property is $5 off and the Access Pass is $75 a year. To 3 Jan 2027 Mon-Wed 9:00-17:00, Thu-Sun to 15:00; daily 9:00-17:00 from 4 Jan.",
+        "tags": [
+          "museum",
+          "history",
+          "architecture",
+          "iconic"
+        ],
+        "opens": "09:00",
+        "cityId": "boston-newengland-newport",
+        "closes": "17:00",
+        "costUsd": 32,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 120,
+        "neighborhood": "Ochre Point Ave"
+      },
+      {
+        "id": "boston-newengland-new-marble-house",
+        "lat": 41.4622,
+        "lng": -71.3067,
+        "kind": "museum",
+        "name": "Marble House",
+        "note": "Adult $25. Preservation Society ticket; each extra property is $5 off and the Access Pass is $75 a year. Daily 9:00-17:00 to 3 Jan 2027, then shut with no reopening date on the page.",
+        "tags": [
+          "museum",
+          "history",
+          "architecture"
+        ],
+        "opens": "09:00",
+        "cityId": "boston-newengland-newport",
+        "closes": "17:00",
+        "costUsd": 25,
+        "bestTime": "afternoon",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "596 Bellevue Ave"
+      },
+      {
+        "id": "boston-newengland-new-rosecliff",
+        "lat": 41.4653,
+        "lng": -71.3056,
+        "kind": "museum",
+        "name": "Rosecliff",
+        "note": "Adult $25. Preservation Society ticket; each extra property is $5 off and the Access Pass is $75 a year. Shut in early January; daily 9:00-16:00 from 29 Jan 2027.",
+        "tags": [
+          "museum",
+          "history",
+          "architecture"
+        ],
+        "opens": "09:00",
+        "cityId": "boston-newengland-newport",
+        "closes": "16:00",
+        "costUsd": 25,
+        "bestTime": "afternoon",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Bellevue Ave"
+      },
+      {
+        "id": "boston-newengland-new-elms",
+        "lat": 41.4772,
+        "lng": -71.3106,
+        "kind": "museum",
+        "name": "The Elms",
+        "note": "The Elms Experience is adult $35 with a timed ticket required. Preservation Society ticket; each extra property is $5 off and the Access Pass is $75 a year. Daily 9:00-17:00 to 3 Jan 2027, then Fri-Sun and holidays, daily 12-21 Feb.",
+        "tags": [
+          "museum",
+          "history",
+          "architecture",
+          "garden"
+        ],
+        "opens": "09:00",
+        "cityId": "boston-newengland-newport",
+        "closes": "17:00",
+        "costUsd": 35,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 105,
+        "neighborhood": "Bellevue Ave"
+      },
+      {
+        "id": "boston-newengland-new-chateau-sur-mer",
+        "lat": 41.4694,
+        "lng": -71.3056,
+        "kind": "museum",
+        "name": "Chateau-sur-Mer",
+        "note": "Adult $25. Preservation Society ticket; each extra property is $5 off and the Access Pass is $75 a year. Sat-Sun 9:00-17:00 to 3 Jan 2027, then shut, so check before planning it.",
+        "tags": [
+          "museum",
+          "history",
+          "architecture"
+        ],
+        "opens": "09:00",
+        "cityId": "boston-newengland-newport",
+        "closes": "17:00",
+        "costUsd": 25,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "durationMin": 75,
+        "neighborhood": "424 Bellevue Ave"
+      },
+      {
+        "id": "boston-newengland-new-isaac-bell",
+        "lat": 41.4792,
+        "lng": -71.3117,
+        "kind": "museum",
+        "name": "Isaac Bell House",
+        "note": "Adult $25. Preservation Society ticket; each extra property is $5 off and the Access Pass is $75 a year. No winter hours listed, so hours vary, check.",
+        "tags": [
+          "museum",
+          "history",
+          "architecture"
+        ],
+        "cityId": "boston-newengland-newport",
+        "costUsd": 25,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Bellevue Ave"
+      },
+      {
+        "id": "boston-newengland-new-kingscote",
+        "lat": 41.475,
+        "lng": -71.3075,
+        "kind": "museum",
+        "name": "Kingscote",
+        "note": "Adult $25. Preservation Society ticket; each extra property is $5 off and the Access Pass is $75 a year. No winter hours listed, so hours vary, check.",
+        "tags": [
+          "museum",
+          "history",
+          "architecture"
+        ],
+        "cityId": "boston-newengland-newport",
+        "costUsd": 25,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Bellevue Ave"
+      },
+      {
+        "id": "boston-newengland-new-touro",
+        "lat": 41.4897,
+        "lng": -71.3125,
+        "kind": "sight",
+        "name": "Touro Synagogue National Historic Site",
+        "note": "Guided 45-minute tours with registration required, $18 (65+ and under 13 $10). Winter dates are few, such as 27 Dec and 3, 10, 17 Jan, late morning; never Fri evening or Sat. Book ahead.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "boston-newengland-newport",
+        "costUsd": 18,
+        "bestTime": "midday",
+        "touristy": 4,
+        "closedDays": [
+          6
+        ],
+        "durationMin": 60,
+        "neighborhood": "85 Touro St"
+      },
+      {
+        "id": "boston-newengland-new-fort-adams",
+        "lat": 41.475,
+        "lng": -71.3411,
+        "kind": "sight",
+        "name": "Fort Adams",
+        "note": "Built 1824-1857 to defend Narragansett Bay and never attacked. From $10. April to November daily 9:00-16:00; shut December to March.",
+        "tags": [
+          "history",
+          "coast"
+        ],
+        "opens": "09:00",
+        "cityId": "boston-newengland-newport",
+        "closes": "16:00",
+        "costUsd": 10,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 120,
+        "neighborhood": "Fort Adams Rd"
+      },
+      {
+        "id": "boston-newengland-new-trinity-church",
+        "lat": 41.4875,
+        "lng": -71.3139,
+        "kind": "sight",
+        "name": "Trinity Church, Newport",
+        "note": "National Register church on Spring St, a few minutes from Franklin Spa breakfast. History and hours were not checked: hours vary, check.",
+        "tags": [
+          "church",
+          "history"
+        ],
+        "cityId": "boston-newengland-newport",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Spring and Church Sts"
+      },
+      {
+        "id": "boston-newengland-new-redwood-library",
+        "lat": 41.4867,
+        "lng": -71.3094,
+        "kind": "sight",
+        "name": "Redwood Library",
+        "note": "National Register library at the town end of Bellevue Ave, on the way to the mansions. Hours and entry were not checked: hours vary, check the price.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "boston-newengland-newport",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "50 Bellevue Ave"
+      },
+      {
+        "id": "boston-newengland-new-colony-house",
+        "lat": 41.4908,
+        "lng": -71.3133,
+        "kind": "sight",
+        "name": "Old Colony House",
+        "note": "National Register former state house on Washington Square, steps from White Horse Tavern. Hours vary, check, and check the price to go inside.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "boston-newengland-newport",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Washington Square"
+      },
+      {
+        "id": "boston-newengland-new-brick-market",
+        "lat": 41.4897,
+        "lng": -71.3161,
+        "kind": "sight",
+        "name": "Brick Market",
+        "note": "National Register market building where Thames St meets Washington Square. History and hours were not checked, so hours vary, check.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "boston-newengland-newport",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 20,
+        "neighborhood": "Thames St and Washington Sq"
+      },
+      {
+        "id": "boston-newengland-new-hunter-house",
+        "lat": 41.4933,
+        "lng": -71.3208,
+        "kind": "sight",
+        "name": "Hunter House",
+        "note": "National Historic Landmark house on the Point, north of the harbor. No winter hours listed: hours vary, check the price.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "boston-newengland-newport",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "The Point"
+      },
+      {
+        "id": "boston-newengland-new-cliff-walk",
+        "lat": 41.4851,
+        "lng": -71.2975,
+        "kind": "walk",
+        "name": "Cliff Walk",
+        "note": "4.8 on Google from 2,380 reviews. The coastal path behind the Bellevue mansions and past the Forty Steps, New England's first National Recreation Trail. Free.",
+        "tags": [
+          "walk",
+          "coast",
+          "viewpoint"
+        ],
+        "cityId": "boston-newengland-newport",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 120,
+        "neighborhood": "Easton's Beach to the Bellevue mansions"
+      },
+      {
+        "id": "boston-newengland-sal-witch-museum",
+        "lat": 42.5237,
+        "lng": -70.8909,
+        "kind": "museum",
+        "name": "Salem Witch Museum",
+        "note": "The 1692 trials and what followed, told in staged sets inside the old East Church (1844-46). Shows every half hour 10:00-16:30, later in July and August. Adult $19. Buy same-day timed tickets early in October. No photos.",
+        "tags": [
+          "museum",
+          "history",
+          "iconic"
+        ],
+        "opens": "10:00",
+        "cityId": "boston-newengland-salem",
+        "closes": "17:00",
+        "costUsd": 19,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Washington Square North"
+      },
+      {
+        "id": "boston-newengland-sal-ropes-mansion",
+        "lat": 42.5212,
+        "lng": -70.8998,
+        "kind": "sight",
+        "name": "Ropes Mansion and garden",
+        "note": "Built in the late 1720s for merchant Samuel Barnard, bought in 1768 by loyalist judge Nathaniel Ropes; the Hocus Pocus house. Run by PEM. House shut until tours resume in May 2027; the garden behind is free, open daily dawn to dusk.",
+        "tags": [
+          "history",
+          "architecture",
+          "garden",
+          "film"
+        ],
+        "cityId": "boston-newengland-salem",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "318 Essex Street"
+      },
+      {
+        "id": "boston-newengland-sal-lee-mansion",
+        "lat": 42.5033,
+        "lng": -70.8517,
+        "kind": "museum",
+        "name": "Jeremiah Lee Mansion, Marblehead",
+        "note": "Built 1768 for Col. Jeremiah Lee, the province's richest merchant; a National Historic Landmark. Hand-painted English wallpaper, mahogany stair, Copley portrait copies. 45-minute tours June to October only, closed Sun and Mon, last 15:00; $10, book online.",
+        "tags": [
+          "museum",
+          "history",
+          "architecture"
+        ],
+        "opens": "10:00",
+        "cityId": "boston-newengland-salem",
+        "closes": "15:45",
+        "costUsd": 10,
+        "bestTime": "morning",
+        "touristy": 2,
+        "closedDays": [
+          0,
+          1
+        ],
+        "durationMin": 60,
+        "neighborhood": "161 Washington St, Marblehead"
+      },
+      {
+        "id": "boston-newengland-sal-hammond-castle",
+        "lat": 42.585,
+        "lng": -70.6931,
+        "kind": "museum",
+        "name": "Hammond Castle Museum, Gloucester",
+        "note": "Clifftop castle built 1926-29 by radio-control inventor John Hays Hammond Jr. as home, lab and museum of Roman, medieval and Renaissance pieces; the Great Hall organ. Last entry 14:45. Drivers reserve ahead; check the price. Shut 24-25 Dec, 1 Jan.",
+        "tags": [
+          "museum",
+          "castle",
+          "history",
+          "coast"
+        ],
+        "opens": "09:00",
+        "cityId": "boston-newengland-salem",
+        "closes": "15:30",
+        "costUsd": 0,
+        "bestTime": "midday",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Magnolia, Gloucester"
+      }
+    ],
+    "outings": [],
+    "sources": [
+      "https://www.boston.com/food/food-news/2026/12/15/2026-michelin-guide-boston-restaurants/",
+      "https://neptuneoyster.com/menu",
+      "https://sealeveloysterbar.com/menu/",
+      "https://www.turners-seafood.com/",
+      "http://theimpudentoyster.com/lunch",
+      "https://www.delmarbistro.com/",
+      "https://whitehorsenewport.com/",
+      "https://brickalley.com/food-menu",
+      "https://newportmansions.org/tickets",
+      "https://newportmansions.org/plan-a-visit/",
+      "https://www.thetourosynagogue.org/tours/",
+      "https://fortadams.org/?p=45255",
+      "https://oldnorth.com/visit/",
+      "https://www.paulreverehouse.org/hours-prices/",
+      "https://ussconstitutionmuseum.org/hours-admission/",
+      "https://revolutionaryspaces.org/visit/museum-admission",
+      "https://www.mfa.org/visit",
+      "https://pem.org/visit",
+      "https://www.nps.gov/sama/planyourvisit/hours.htm",
+      "https://en.wikipedia.org/wiki/List_of_National_Historic_Landmarks_in_Boston",
+      "https://salemwitchmuseum.com/hours",
+      "https://www.pem.org/historic-houses/ropes-mansion",
+      "https://marbleheadmuseum.org/hours/",
+      "https://hammondcastle.org/admissions-page/",
+      "sights-v2 2026-12-24 (Google Maps categories, official sites; every bed 10+ sights, 2+ museums, 10+ historic)"
+    ],
+    "destination": {
+      "id": "boston-newengland",
+      "name": "New England: Boston, Salem, Cape Cod and Newport",
+      "pitch": "A history trip on foot: Boston's Revolution sites and Concord, 1692 in Salem, Chatham's lights on the Cape and the Bellevue Ave mansions in Newport. Shoulder season, with a car for the Cape and Newport.",
+      "caveat": "Boston rooms average $434 to $458 a night in September and October, the Cape is a 3.5 hour bus without a car, and from January the Old North Church, Marble House, Fort Adams and White Horse Tavern shut for weeks, so check anything you're pinning the trip on.",
+      "warmth": 3,
+      "aliases": [
+        "Boston",
+        "New England",
+        "Massachusetts",
+        "Salem",
+        "Cape Cod",
+        "Chatham",
+        "Newport",
+        "Rhode Island",
+        "Concord",
+        "Provincetown",
+        "Freedom Trail",
+        "Newport mansions"
+      ],
+      "arrival": "fly",
+      "because": {
+        "city": "Beacon Hill, the North End and Downtown are all a walk from the Common, the MFA and Gardner are a Green Line ride to Fenway, and Salem is 33 to 42 minutes by train.",
+        "food": "Redfish and chips at Neptune Oyster, scrod at Union Oyster House, Regina's North End pizza, Bib Gourmand Hunan at Sumiao, haddock at Sea Level in Salem and swordfish at the White Horse Tavern.",
+        "nature": "The Cape's lights from Chatham to Highland and Race Point, and the Cliff Walk along Newport's shore, 4.8 on Google from 2,380 reviews.",
+        "culture": "Old North Church's lanterns of 18 Apr 1775, the 1812-era USS Constitution, Judge Corwin's Witch House from 1692, PEM founded 1799, the MFA and Gardner, and seven Preservation Society mansions in Newport.",
+        "exploration": "Copp's Hill, the 1637 Burying Point, Derby Wharf out to its light, Eastham's Three Sisters and Penniman House, and Hunter House on Newport's Point."
+      },
+      "minDays": 5,
+      "paceFit": [
+        "light",
+        "mixed"
+      ],
+      "flightUsd": 467,
+      "hubCityId": "boston-newengland-boston",
+      "strengths": {
+        "city": 4,
+        "food": 4,
+        "nature": 2,
+        "culture": 5,
+        "adventure": 1,
+        "relaxation": 2,
+        "exploration": 3
+      },
+      "floorPerDayUsd": 185
+    }
+  }
+}
