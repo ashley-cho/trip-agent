@@ -1,0 +1,1151 @@
+{
+  "id": "chicago",
+  "name": "Illinois and Wisconsin: Chicago, Oak Park and Milwaukee",
+  "provenance": "researched",
+  "places": 45,
+  "cities": 3,
+  "pack": {
+    "cities": [
+      {
+        "id": "chicago-chicago",
+        "lat": 41.8781,
+        "lng": -87.6298,
+        "base": "The Loop or River North: walk to the Art Institute, the Cultural Center, the Architecture Center, Frontera and Mr. Beef. Citywide rates run about $127 in January and $319 in June.",
+        "name": "Chicago",
+        "scale": "walkable",
+        "maxNights": 4,
+        "minNights": 2,
+        "nightlyUsd": 233,
+        "destinationId": "chicago"
+      },
+      {
+        "id": "chicago-oakpark",
+        "lat": 41.8855,
+        "lng": -87.803,
+        "base": "Around Oak Park Ave and Marion St, with Wright, Hemingway and dinner on foot; the Carleton of Oak Park Hotel on Pleasant St is right there.",
+        "name": "Oak Park",
+        "scale": "walkable",
+        "maxNights": 2,
+        "minNights": 1,
+        "nightlyUsd": 140,
+        "transitMode": "train",
+        "destinationId": "chicago",
+        "transitFromHubUsd": 2.5
+      },
+      {
+        "id": "chicago-milwaukee",
+        "lat": 43.0389,
+        "lng": -87.9065,
+        "base": "The Historic Third Ward or East Town: the Public Market, Amilinda and the lakefront art museum on foot.",
+        "name": "Milwaukee",
+        "scale": "walkable",
+        "maxNights": 3,
+        "minNights": 2,
+        "nightlyUsd": 140,
+        "transitMode": "train",
+        "destinationId": "chicago",
+        "transitFromHubMin": 82,
+        "transitFromHubUsd": 30
+      }
+    ],
+    "places": [
+      {
+        "id": "chicago-chi-art-institute",
+        "lat": 41.8796,
+        "lng": -87.6224,
+        "kind": "museum",
+        "name": "Art Institute of Chicago",
+        "note": "Monet, Van Gogh, Picasso, the arms and armour and the Japanese galleries under one roof; give it 3 hours on a weekday morning. Closed Tuesdays, Thursdays open to 20:00, and Illinois residents get in free third Thursdays 17:00 to 20:00.",
+        "tags": [
+          "museum",
+          "art",
+          "history",
+          "iconic"
+        ],
+        "opens": "11:00",
+        "cityId": "chicago-chicago",
+        "closes": "17:00",
+        "costUsd": 32,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [
+          2
+        ],
+        "durationMin": 180,
+        "neighborhood": "Loop"
+      },
+      {
+        "id": "chicago-chi-field-museum",
+        "lat": 41.8663,
+        "lng": -87.617,
+        "kind": "museum",
+        "name": "Field Museum",
+        "note": "SUE the T. rex, the Maximo titanosaur, the Egyptian mummies and the Grainger Hall of Gems. Allow 3 to 4 hours, last entry 16:00. Tickets from $30; Illinois residents free on Wednesdays if reserved online. Shut Thanksgiving and Christmas.",
+        "tags": [
+          "museum",
+          "iconic"
+        ],
+        "opens": "09:00",
+        "cityId": "chicago-chicago",
+        "closes": "17:00",
+        "costUsd": 30,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 210,
+        "neighborhood": "Museum Campus"
+      },
+      {
+        "id": "chicago-chi-history-museum",
+        "lat": 41.9117,
+        "lng": -87.6317,
+        "kind": "museum",
+        "name": "Chicago History Museum",
+        "note": "The Great Fire, Haymarket, the World's Fairs, Lincoln deathbed items, the first L car, a Pullman car and an Emmett Till exhibit. Closed Mondays, Sundays 12:00 to 17:00. Illinois residents free 18-22 and 26-29 Jan 2027.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "09:30",
+        "cityId": "chicago-chicago",
+        "closes": "16:30",
+        "costUsd": 24,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 120,
+        "neighborhood": "Lincoln Park / Old Town"
+      },
+      {
+        "id": "chicago-chi-robie-house",
+        "lat": 41.7898,
+        "lng": -87.5959,
+        "kind": "sight",
+        "name": "Frederick C. Robie House",
+        "note": "Wright's 1910 Prairie house: art glass, long bricks that stress the horizontal, built-ins and central hearths. Tours Thursday to Monday, last about 14:30, and they sell out, so book ahead. Stairs, no step-free access. Lunch at Valois after.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "opens": "10:00",
+        "cityId": "chicago-chicago",
+        "closes": "16:00",
+        "costUsd": 26.16,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [
+          2,
+          3
+        ],
+        "durationMin": 75,
+        "neighborhood": "Hyde Park"
+      },
+      {
+        "id": "chicago-chi-rookery",
+        "lat": 41.8792,
+        "lng": -87.6318,
+        "kind": "sight",
+        "name": "The Rookery (light court)",
+        "note": "Burnham and Root, 1888, built soon after the Great Fire, lobby later remodelled by Wright. The glass court and Oriel Staircase are free; the weekday Wright Trust tour, 10:00 to 13:00, costs extra, check the price. Saturday 08:00 to 14:00, closed Sundays.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "opens": "06:00",
+        "cityId": "chicago-chicago",
+        "closes": "18:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [
+          0
+        ],
+        "durationMin": 30,
+        "neighborhood": "Loop"
+      },
+      {
+        "id": "chicago-chi-cultural-center",
+        "lat": 41.8838,
+        "lng": -87.625,
+        "kind": "sight",
+        "name": "Chicago Cultural Center",
+        "note": "The 1897 Beaux-Arts building that was the first central public library, and free: a Tiffany dome about 38 ft across in Preston Bradley Hall and a second dome in the G.A.R. Rotunda, both rooms restored in 2022. Open daily 10:00 to 17:00.",
+        "tags": [
+          "history",
+          "architecture",
+          "art"
+        ],
+        "opens": "10:00",
+        "cityId": "chicago-chicago",
+        "closes": "17:00",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Loop"
+      },
+      {
+        "id": "chicago-chi-millennium-park",
+        "lat": 41.8826,
+        "lng": -87.6226,
+        "kind": "outdoor",
+        "name": "Millennium Park",
+        "note": "The main free landmark, across from the Art Institute, open 06:00 to 23:00. Go early in the morning before the crowds, and in winter dress for wind off the lake.",
+        "tags": [
+          "iconic",
+          "garden"
+        ],
+        "opens": "06:00",
+        "cityId": "chicago-chicago",
+        "closes": "23:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Loop"
+      },
+      {
+        "id": "chicago-chi-architecture-center",
+        "lat": 41.888,
+        "lng": -87.6235,
+        "kind": "experience",
+        "name": "Chicago Architecture Center (and river cruise)",
+        "note": "Exhibits $15, but the point is the 90-minute river cruise on First Lady, from $57, from 112 E Wacker at the Michigan Ave bridge; be there 30 min early. Seasonal: the 2026 season ran to 20 December, none in deep winter. The pin is the Center, not the dock.",
+        "tags": [
+          "architecture",
+          "boat"
+        ],
+        "opens": "10:00",
+        "cityId": "chicago-chicago",
+        "closes": "17:00",
+        "costUsd": 15,
+        "bestTime": "afternoon",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Loop riverfront"
+      },
+      {
+        "id": "chicago-chi-glessner-house",
+        "lat": 41.8576,
+        "lng": -87.6211,
+        "kind": "sight",
+        "name": "Glessner House",
+        "note": "H. H. Richardson's 1886-87 house for farm machinery maker John J. Glessner, seen on 75-min docent tours Wed, Fri, Sat at 11:30, 13:00, 14:30. Book online by 08:00 on the day. No public tours 31 Dec 2026 to 2 Feb 2027. No under-5s, not step-free.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "opens": "11:30",
+        "cityId": "chicago-chicago",
+        "closes": "15:45",
+        "costUsd": 20,
+        "bestTime": "midday",
+        "touristy": 2,
+        "closedDays": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "durationMin": 90,
+        "neighborhood": "Prairie Avenue, Near South Side"
+      },
+      {
+        "id": "chicago-chi-hull-house",
+        "lat": 41.8716,
+        "lng": -87.6474,
+        "kind": "museum",
+        "name": "Jane Addams Hull-House Museum",
+        "note": "The settlement house Jane Addams founded in 1889 to serve new immigrants: two floors, 90 to 120 minutes. Free, but reserve online. Closed Sundays and Mondays, Saturday to 15:00.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "10:00",
+        "cityId": "chicago-chicago",
+        "closes": "16:50",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [
+          0,
+          1
+        ],
+        "durationMin": 100,
+        "neighborhood": "UIC / Near West Side"
+      },
+      {
+        "id": "chicago-chi-skydeck",
+        "lat": 41.8789,
+        "lng": -87.6359,
+        "kind": "sight",
+        "name": "Skydeck Chicago (Willis Tower)",
+        "note": "The 103rd floor of the former Sears Tower, with the glass Ledge boxes. Adults from $32 by date, ages 3-11 $24; buy online and go on a clear weekday. Winter hours 1 Oct to 28 Feb, Saturday to 21:00; last entry 30 min before close.",
+        "tags": [
+          "viewpoint",
+          "iconic"
+        ],
+        "opens": "09:00",
+        "cityId": "chicago-chicago",
+        "closes": "20:00",
+        "costUsd": 32,
+        "bestTime": "afternoon",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "West Loop edge"
+      },
+      {
+        "id": "chicago-chi-lou-mitchells",
+        "lat": 41.8779,
+        "lng": -87.6421,
+        "kind": "meal",
+        "name": "Lou Mitchell's",
+        "note": "The old diner by Union Station, handy before the Milwaukee train. Order the meltaway pancakes, $14.50, or two eggs with meat, $16.25. Closed Monday and Tuesday, weekends from 07:00, shut 25 Dec and short hours 31 Dec.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "06:00",
+        "cityId": "chicago-chicago",
+        "closes": "14:00",
+        "costUsd": 20,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [
+          1,
+          2
+        ],
+        "durationMin": 60,
+        "neighborhood": "West Loop, by Union Station"
+      },
+      {
+        "id": "chicago-chi-mr-beef",
+        "lat": 41.8944,
+        "lng": -87.6374,
+        "kind": "meal",
+        "name": "Mr. Beef on Orleans",
+        "note": "The Italian beef counter: order the beef-and-sausage combo, $16, and fries, $7. Lunch hours only, 10:00 to 16:00, closed Sundays. The menu prices are of unknown date and one listing showed it closed, so check before you go.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "10:00",
+        "cityId": "chicago-chicago",
+        "closes": "16:00",
+        "costUsd": 20,
+        "bestTime": "midday",
+        "touristy": 3,
+        "closedDays": [
+          0
+        ],
+        "durationMin": 40,
+        "neighborhood": "River North"
+      },
+      {
+        "id": "chicago-chi-valois",
+        "lat": 41.7997,
+        "lng": -87.5883,
+        "kind": "meal",
+        "name": "Valois",
+        "note": "Hyde Park cafeteria line, 06:00 to 15:00 daily. Daily specials run $11.45 to 11.95 with a side, omelettes $10.45 to 13.95, a burger $6.45. About 1 km from Robie House, so it is breakfast or lunch on the Wright day.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "06:00",
+        "cityId": "chicago-chicago",
+        "closes": "15:00",
+        "costUsd": 16,
+        "bestTime": "morning",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Hyde Park, 53rd St"
+      },
+      {
+        "id": "chicago-chi-berghoff",
+        "lat": 41.8793,
+        "lng": -87.6284,
+        "kind": "meal",
+        "name": "The Berghoff",
+        "note": "German-American and family-run since Herman Joseph Berghoff founded it in 1898; the history lunch near the Art Institute. OpenTable puts it at $30 and under a head. Open daily 11:30 to 20:00.",
+        "tags": [
+          "food",
+          "history"
+        ],
+        "opens": "11:30",
+        "cityId": "chicago-chicago",
+        "closes": "20:00",
+        "costUsd": 28,
+        "bestTime": "midday",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Loop, Adams St"
+      },
+      {
+        "id": "chicago-chi-frontera-grill",
+        "lat": 41.8905,
+        "lng": -87.6308,
+        "kind": "meal",
+        "name": "Frontera Grill",
+        "note": "Rick Bayless's Mexican room, back on the Michelin Bib Gourmand list in Nov 2025. Order the ceviche, tortilla soup and mole enchiladas; $31 to 50 a head. Closed Mondays, a weekday break between lunch and dinner, weekends from 10:30.",
+        "tags": [
+          "food"
+        ],
+        "opens": "11:30",
+        "cityId": "chicago-chicago",
+        "closes": "21:00",
+        "costUsd": 45,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 90,
+        "neighborhood": "River North"
+      },
+      {
+        "id": "chicago-chi-virtue",
+        "lat": 41.7997,
+        "lng": -87.5893,
+        "kind": "meal",
+        "name": "Virtue",
+        "note": "Bib Gourmand Southern cooking: order the green tomatoes with shrimp remoulade, the blackened catfish or the lemon chicken. $31 to 50 a head, dinner from 16:00, to 22:00 Friday and Saturday, closed Mondays. Pair it with Robie House.",
+        "tags": [
+          "food"
+        ],
+        "opens": "16:00",
+        "cityId": "chicago-chicago",
+        "closes": "21:00",
+        "costUsd": 50,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 90,
+        "neighborhood": "Hyde Park, 53rd St"
+      },
+      {
+        "id": "chicago-chi-green-mill",
+        "lat": 41.9692,
+        "lng": -87.6599,
+        "kind": "drink",
+        "name": "Green Mill",
+        "note": "Jazz bar since 1907, first Pop Morse's Gardens, then a Prohibition speakeasy tied to Capone's circle. Cover $4 to 15 by band from 17:00, drinks extra. Cash only, ATM inside. Open to 04:00 Friday and 05:00 Saturday.",
+        "tags": [
+          "music",
+          "nightlife",
+          "history"
+        ],
+        "opens": "16:00",
+        "cityId": "chicago-chicago",
+        "closes": "01:00",
+        "costUsd": 10,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 120,
+        "neighborhood": "Uptown"
+      },
+      {
+        "id": "chicago-oak-wright-home-studio",
+        "lat": 41.8941,
+        "lng": -87.7996,
+        "kind": "museum",
+        "name": "Frank Lloyd Wright Home and Studio",
+        "note": "The house and studio Wright designed for himself from 1889, seen on a guided tour of 1 to 1.5 hours; tours run 10:00 to 16:00 daily. Save attention for the studio and keep hands off the furniture. Book ahead, and start the Forest Ave house walk here.",
+        "tags": [
+          "museum",
+          "history",
+          "architecture",
+          "iconic"
+        ],
+        "opens": "09:30",
+        "cityId": "chicago-oakpark",
+        "closes": "17:00",
+        "costUsd": 24,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Forest Ave / Chicago Ave"
+      },
+      {
+        "id": "chicago-oak-unity-temple",
+        "lat": 41.8883,
+        "lng": -87.7969,
+        "kind": "sight",
+        "name": "Unity Temple",
+        "note": "Wright, 1905-08, his only surviving Prairie-period public building. Guided 45 min $20, audio $18, in-depth Saturday $40; book online, check in 15 min early. No Sunday tours; shut 24-25 Dec, 31 Dec, 1 Jan. Its two pages give different hours, so check.",
+        "tags": [
+          "church",
+          "history",
+          "architecture"
+        ],
+        "opens": "09:00",
+        "cityId": "chicago-oakpark",
+        "closes": "16:00",
+        "costUsd": 20,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [
+          0
+        ],
+        "durationMin": 60,
+        "neighborhood": "Lake St"
+      },
+      {
+        "id": "chicago-oak-pleasant-home",
+        "lat": 41.8849,
+        "lng": -87.8005,
+        "kind": "sight",
+        "name": "Pleasant Home",
+        "note": "George W. Maher's 30-room 1897 house for banker John Farson, an early Prairie house. Thursdays only, no booking: the first floor is free and self-guided, the full house with a docent (check the price). Listed 11:00 to 16:00; go 12:00 to 15:00 to be safe.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "opens": "12:00",
+        "cityId": "chicago-oakpark",
+        "closes": "15:00",
+        "costUsd": 0,
+        "bestTime": "midday",
+        "touristy": 2,
+        "closedDays": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "durationMin": 60,
+        "neighborhood": "Home Ave, Mills Park"
+      },
+      {
+        "id": "chicago-oak-hemingway-birthplace",
+        "lat": 41.8928,
+        "lng": -87.795,
+        "kind": "museum",
+        "name": "Ernest Hemingway Birthplace Museum",
+        "note": "The Queen Anne house where Hemingway was born: photos, manuscripts and belongings on a guided tour. Restored, so not every piece is original. Thursday, Friday and Sunday 13:00 to 17:00, Saturday from 10:00; closed Monday to Wednesday.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "13:00",
+        "cityId": "chicago-oakpark",
+        "closes": "17:00",
+        "costUsd": 20,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [
+          1,
+          2,
+          3
+        ],
+        "durationMin": 60,
+        "neighborhood": "N Oak Park Ave"
+      },
+      {
+        "id": "chicago-oak-oprf-museum",
+        "lat": 41.8877,
+        "lng": -87.7795,
+        "kind": "museum",
+        "name": "Oak Park River Forest Museum",
+        "note": "Local history in an 1898 landmark building. $7 for visitors, $3 students. Open Wednesday to Saturday 13:00 to 17:00; Monday and Tuesday by appointment only.",
+        "tags": [
+          "museum",
+          "history",
+          "local"
+        ],
+        "opens": "13:00",
+        "cityId": "chicago-oakpark",
+        "closes": "17:00",
+        "costUsd": 7,
+        "bestTime": "afternoon",
+        "touristy": 1,
+        "closedDays": [
+          0,
+          1,
+          2
+        ],
+        "durationMin": 60,
+        "neighborhood": "Lake St at Lombard"
+      },
+      {
+        "id": "chicago-oak-heurtley-house",
+        "lat": 41.8927,
+        "lng": -87.7998,
+        "kind": "sight",
+        "name": "Arthur Heurtley House (exterior)",
+        "note": "Wright's 1902 house, a National Historic Landmark since 2000, and still a private home: free to look at from the pavement only, no going in. Walk it with the Moore House at 333 Forest and the Home and Studio.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "chicago-oakpark",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 20,
+        "neighborhood": "318 Forest Ave, Wright historic district"
+      },
+      {
+        "id": "chicago-oak-moore-house",
+        "lat": 41.8929,
+        "lng": -87.8007,
+        "kind": "sight",
+        "name": "Nathan G. Moore House (exterior)",
+        "note": "Wright's 1895 house, burned in December 1922 and redesigned by him in 1923; on the National Register since 1973. Private, no tours since 2001, so it is free from the street only, a 15-minute stop on the Forest Ave walk.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "chicago-oakpark",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 15,
+        "neighborhood": "333 Forest Ave"
+      },
+      {
+        "id": "chicago-oak-conservatory",
+        "lat": 41.8716,
+        "lng": -87.7899,
+        "kind": "sight",
+        "name": "Oak Park Conservatory",
+        "note": "A small glasshouse garden, free with a suggested donation; the guided adult tour is $5. The warm stop on a cold Oak Park day. Open 10:00 to 16:00, closed Mondays.",
+        "tags": [
+          "garden",
+          "local"
+        ],
+        "opens": "10:00",
+        "cityId": "chicago-oakpark",
+        "closes": "16:00",
+        "costUsd": 0,
+        "bestTime": "midday",
+        "touristy": 1,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 45,
+        "neighborhood": "615 Garfield St"
+      },
+      {
+        "id": "chicago-oak-austin-gardens",
+        "lat": 41.89,
+        "lng": -87.801,
+        "kind": "outdoor",
+        "name": "Austin Gardens",
+        "note": "A free city park at the south end of Forest Ave, the pause on the Wright house walk. Open 05:00 to 22:00; in winter it is a walk-through, not a sit-down.",
+        "tags": [
+          "garden",
+          "local"
+        ],
+        "opens": "05:00",
+        "cityId": "chicago-oakpark",
+        "closes": "22:00",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 1,
+        "closedDays": [],
+        "durationMin": 25,
+        "neighborhood": "167 Forest Ave"
+      },
+      {
+        "id": "chicago-oak-citrine-cafe",
+        "lat": 41.8867,
+        "lng": -87.7942,
+        "kind": "meal",
+        "name": "Citrine Cafe",
+        "note": "Dinner from 16:30, Saturday from 11:00, Sunday brunch from 10:30; closed Mondays. $31 to 50 a head, rated 4.8 by 1,468 OpenTable diners. No dish list was seen, so ask what is on.",
+        "tags": [
+          "food"
+        ],
+        "opens": "16:30",
+        "cityId": "chicago-oakpark",
+        "closes": "21:00",
+        "costUsd": 45,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 90,
+        "neighborhood": "S Oak Park Ave"
+      },
+      {
+        "id": "chicago-oak-little-gem-cafe",
+        "lat": 41.8902,
+        "lng": -87.8029,
+        "kind": "meal",
+        "name": "The Little Gem Cafe",
+        "note": "Marion St bistro: mussels $24, the Gem burger $24, roast half chicken $32, short ribs $44. Happy hour 15:30 to 18:30 Tuesday to Thursday and Sunday. Closed Mondays; open later Friday and Saturday.",
+        "tags": [
+          "food"
+        ],
+        "opens": "11:00",
+        "cityId": "chicago-oakpark",
+        "closes": "21:00",
+        "costUsd": 45,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 90,
+        "neighborhood": "N Marion St"
+      },
+      {
+        "id": "chicago-oak-maya-del-sol",
+        "lat": 41.886,
+        "lng": -87.794,
+        "kind": "meal",
+        "name": "Maya del Sol",
+        "note": "Latin American, $30 and under a head on OpenTable, rated 4.8 by 4,071 diners. Dinner from 16:00, Sunday brunch from 10:00. Closed Monday and Tuesday; Sunday closing is 20:00 or 21:00 depending on the listing.",
+        "tags": [
+          "food"
+        ],
+        "opens": "16:00",
+        "cityId": "chicago-oakpark",
+        "closes": "21:00",
+        "costUsd": 30,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [
+          1,
+          2
+        ],
+        "durationMin": 90,
+        "neighborhood": "S Oak Park Ave"
+      },
+      {
+        "id": "chicago-oak-poor-phils",
+        "lat": 41.8857,
+        "lng": -87.8027,
+        "kind": "meal",
+        "name": "Poor Phil's Bar and Grill",
+        "note": "Shell bar: po' boys and fish sandwiches $14.95, seafood $13.95 to 39.99, and the menu may be out of date. Open daily to 23:00, midnight Friday and Saturday, so it is also the evening drink in Oak Park.",
+        "tags": [
+          "food",
+          "nightlife"
+        ],
+        "opens": "11:00",
+        "cityId": "chicago-oakpark",
+        "closes": "23:00",
+        "costUsd": 22,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "S Marion St"
+      },
+      {
+        "id": "chicago-mil-art-museum",
+        "lat": 43.0401,
+        "lng": -87.8971,
+        "kind": "museum",
+        "name": "Milwaukee Art Museum",
+        "note": "Santiago Calatrava's building on the lake, with classic and modern collections. $27, 12 and under free, pay what you wish Thursday 16:00 to 20:00. Closed Monday and Tuesday (open 28-29 Dec 2026) and on 25 Dec and 1 Jan.",
+        "tags": [
+          "museum",
+          "art",
+          "architecture",
+          "iconic"
+        ],
+        "opens": "10:00",
+        "cityId": "chicago-milwaukee",
+        "closes": "17:00",
+        "costUsd": 27,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [
+          1,
+          2
+        ],
+        "durationMin": 180,
+        "neighborhood": "Lakefront"
+      },
+      {
+        "id": "chicago-mil-harley-davidson",
+        "lat": 43.0317,
+        "lng": -87.9165,
+        "kind": "museum",
+        "name": "Harley-Davidson Museum",
+        "note": "Over 450 motorcycles on a 20-acre site, including Serial Number One, the tank wall and bikes you can sit on. Allow 2 to 3 hours; $24, open daily 10:00 to 17:00.",
+        "tags": [
+          "museum",
+          "history",
+          "iconic"
+        ],
+        "opens": "10:00",
+        "cityId": "chicago-milwaukee",
+        "closes": "17:00",
+        "costUsd": 24,
+        "bestTime": "afternoon",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 150,
+        "neighborhood": "Menomonee Valley"
+      },
+      {
+        "id": "chicago-mil-basilica-st-josaphat",
+        "lat": 43.0026,
+        "lng": -87.9191,
+        "kind": "sight",
+        "name": "Basilica of St. Josaphat",
+        "note": "Since 1901, with a dome modelled on St Peter's in Rome, murals, stained glass, a lower chapel and relic room. Audio tour $5 donation; start 45 min before close, enter by the Pavilion off the 7th St lot. Closed Tuesdays; shuts for funerals and Masses.",
+        "tags": [
+          "church",
+          "history",
+          "architecture"
+        ],
+        "opens": "10:00",
+        "cityId": "chicago-milwaukee",
+        "closes": "15:00",
+        "costUsd": 5,
+        "bestTime": "midday",
+        "touristy": 3,
+        "closedDays": [
+          2
+        ],
+        "durationMin": 60,
+        "neighborhood": "Lincoln Village, South Side"
+      },
+      {
+        "id": "chicago-mil-north-point-lighthouse",
+        "lat": 43.0656,
+        "lng": -87.8714,
+        "kind": "museum",
+        "name": "North Point Lighthouse Museum",
+        "note": "An 1888 lighthouse with a Queen Anne keeper's house in Lake Park. Weekends only, 13:00 to 16:00, $8; 45 minutes covers it.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "13:00",
+        "cityId": "chicago-milwaukee",
+        "closes": "16:00",
+        "costUsd": 8,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "durationMin": 45,
+        "neighborhood": "Lake Park"
+      },
+      {
+        "id": "chicago-mil-villa-terrace",
+        "lat": 43.0574,
+        "lng": -87.8805,
+        "kind": "museum",
+        "name": "Villa Terrace Decorative Arts Museum and Gardens",
+        "note": "Italian-style villa above Lake Michigan with decorative arts and ironwork. $15, seniors $5; Thursday to Sunday 11:00 to 16:00, shut Christmas and New Year weekends. The garden is not wheelchair accessible and is best May to October.",
+        "tags": [
+          "museum",
+          "art",
+          "architecture",
+          "garden"
+        ],
+        "opens": "11:00",
+        "cityId": "chicago-milwaukee",
+        "closes": "16:00",
+        "costUsd": 15,
+        "bestTime": "midday",
+        "touristy": 2,
+        "closedDays": [
+          1,
+          2,
+          3
+        ],
+        "durationMin": 75,
+        "neighborhood": "East Side bluff"
+      },
+      {
+        "id": "chicago-mil-city-hall",
+        "lat": 43.0418,
+        "lng": -87.9098,
+        "kind": "sight",
+        "name": "Milwaukee City Hall",
+        "note": "Henry C. Koch's Flemish Renaissance Revival tower, 1895, the city's tallest until 1973, with about eight million pressed bricks in the top six floors; restored 2006-08. Free, no admission fee listed. Weekdays 08:00 to 16:45.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "opens": "08:00",
+        "cityId": "chicago-milwaukee",
+        "closes": "16:45",
+        "costUsd": 0,
+        "bestTime": "midday",
+        "touristy": 2,
+        "closedDays": [
+          0,
+          6
+        ],
+        "durationMin": 25,
+        "neighborhood": "East Town"
+      },
+      {
+        "id": "chicago-mil-mitchell-park-domes",
+        "lat": 43.0264,
+        "lng": -87.9459,
+        "kind": "sight",
+        "name": "Mitchell Park Domes",
+        "note": "Three domes, show, desert and tropical: the warm winter stop. $10 at the door only; last entry 1 h before close, weekends to 16:00. The Show Dome shuts about 10 days at changeovers; redevelopment starts 2027, so check. Come via National Ave and 27th St.",
+        "tags": [
+          "garden"
+        ],
+        "opens": "09:00",
+        "cityId": "chicago-milwaukee",
+        "closes": "17:00",
+        "costUsd": 10,
+        "bestTime": "midday",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Layton Boulevard"
+      },
+      {
+        "id": "chicago-mil-grohmann-museum",
+        "lat": 43.0438,
+        "lng": -87.908,
+        "kind": "museum",
+        "name": "Grohmann Museum",
+        "note": "Eckhart Grohmann's Man at Work collection: over 1,300 paintings and sculptures on the history of work. $5, students $3. Open daily, Saturday 12:00 to 18:00, Sunday 13:00 to 16:00.",
+        "tags": [
+          "museum",
+          "art"
+        ],
+        "opens": "09:00",
+        "cityId": "chicago-milwaukee",
+        "closes": "17:00",
+        "costUsd": 5,
+        "bestTime": "afternoon",
+        "touristy": 1,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "MSOE campus, East Town"
+      },
+      {
+        "id": "chicago-mil-public-market",
+        "lat": 43.0353,
+        "lng": -87.9083,
+        "kind": "market",
+        "name": "Milwaukee Public Market",
+        "note": "Indoor food hall, 10:00 to 20:00, Sunday to 18:00; St. Paul Fish Co. is the fish counter. Start a Third Ward warehouse-district walk here.",
+        "tags": [
+          "market",
+          "food"
+        ],
+        "opens": "10:00",
+        "cityId": "chicago-milwaukee",
+        "closes": "20:00",
+        "costUsd": 0,
+        "bestTime": "midday",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Historic Third Ward"
+      },
+      {
+        "id": "chicago-mil-lakefront-brewery",
+        "lat": 43.0548,
+        "lng": -87.9053,
+        "kind": "drink",
+        "name": "Lakefront Brewery tour",
+        "note": "50-minute tour, $15 Monday to Thursday, $18 Friday to Sunday. Weekday tours 17:00 and 18:30, Saturday every half hour 12:00 to 18:00, Sunday 12:00 and 14:00; times vary by season. Weekends sell out, so book online.",
+        "tags": [
+          "nightlife",
+          "local"
+        ],
+        "opens": "11:00",
+        "cityId": "chicago-milwaukee",
+        "closes": "21:00",
+        "costUsd": 18,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Riverwest / Milwaukee River"
+      },
+      {
+        "id": "chicago-mil-three-brothers",
+        "lat": 43.0003,
+        "lng": -87.8932,
+        "kind": "meal",
+        "name": "Three Brothers",
+        "note": "Serbian in Bay View: order the burek, $26.50, the chicken paprikash, $25, and the strudel, $8.50. Cash or cheque only, ATM next door at DeMarinis. Dinner from 17:00, weekends from 16:00; closed Monday and Tuesday.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "17:00",
+        "cityId": "chicago-milwaukee",
+        "closes": "21:00",
+        "costUsd": 35,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [
+          1,
+          2
+        ],
+        "durationMin": 105,
+        "neighborhood": "Bay View, St Clair St"
+      },
+      {
+        "id": "chicago-mil-la-merenda",
+        "lat": 43.0231,
+        "lng": -87.9104,
+        "kind": "meal",
+        "name": "La Merenda",
+        "note": "Global small plates at $8 to 20: goat cheese curds $14, Moroccan goat $16. Reddit locals call it always worth the spend. Weekday lunch to 14:00, dinner from 17:00, to 22:00 Friday and Saturday; Saturday dinner only, closed Sundays.",
+        "tags": [
+          "food"
+        ],
+        "opens": "11:00",
+        "cityId": "chicago-milwaukee",
+        "closes": "21:00",
+        "costUsd": 30,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [
+          0
+        ],
+        "durationMin": 90,
+        "neighborhood": "Walker's Point, National Ave"
+      },
+      {
+        "id": "chicago-mil-amilinda",
+        "lat": 43.0386,
+        "lng": -87.9073,
+        "kind": "meal",
+        "name": "Amilinda",
+        "note": "Spanish cooking in East Town, $31 to 50 a head. Dinner only, 17:00 to 21:00, Wednesday to Saturday; book. No dish list was seen, so ask what is on.",
+        "tags": [
+          "food"
+        ],
+        "opens": "17:00",
+        "cityId": "chicago-milwaukee",
+        "closes": "21:00",
+        "costUsd": 50,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [
+          0,
+          1,
+          2
+        ],
+        "durationMin": 100,
+        "neighborhood": "East Town, Wisconsin Ave"
+      },
+      {
+        "id": "chicago-mil-odd-duck",
+        "lat": 43.0212,
+        "lng": -87.9129,
+        "kind": "meal",
+        "name": "Odd Duck",
+        "note": "Walker's Point dinner at $50 and over a head, 17:00 to 22:00; the bar opens at 15:00, with happy hour to 18:00, and runs to midnight. Closed Sunday and Monday. No dish list was seen, so ask what is on.",
+        "tags": [
+          "food",
+          "nightlife"
+        ],
+        "opens": "17:00",
+        "cityId": "chicago-milwaukee",
+        "closes": "22:00",
+        "costUsd": 55,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [
+          0,
+          1
+        ],
+        "durationMin": 105,
+        "neighborhood": "Walker's Point, S 2nd St"
+      }
+    ],
+    "outings": [],
+    "sources": [
+      "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/the-most-affordable-restaurants-in-chicago",
+      "https://wanderlog.com/list/geoCategory/105418/top-things-to-do-and-attractions-in-chicago",
+      "https://wanderlog.com/list/geoCategory/838038/most-historic-buildings-and-sites-in-chicago",
+      "https://wanderlog.com/list/geoCategory/1592654/top-things-to-do-and-attractions-in-oak-park",
+      "https://wanderlog.com/list/geoCategory/105462/top-things-to-do-and-attractions-in-milwaukee",
+      "https://flwright.org/faq/faq",
+      "https://www.choosechicago.com/articles/free-museum-days/",
+      "https://www.fieldmuseum.org/landing/tickets-and-pricing",
+      "https://www.architecture.org/city-tours/river-cruise",
+      "https://www.glessnerhouse.org/tours",
+      "https://theskydeck.com/tickets-shop/general-pricing/",
+      "https://flwright.org/node/987",
+      "https://oprfmuseum.org/plan-your-visit",
+      "http://mam.org/visit/",
+      "https://thebasilica.org/visit",
+      "https://milwaukeedomes.org/about-the-domes/plan-your-visit/",
+      "https://lakefrontbrewery.com/brewery-tours/our-famous-tour",
+      "https://www.kayak.com/flight-routes/San-Francisco-SFO/Chicago-O-Hare-Intl-ORD",
+      "https://www.wanderu.com/en-us/train/us-il/chicago/us-wi/milwaukee/",
+      "sights-v2 2026-12-25 (Google Maps categories, official sites; per-bed sights/museums counts)"
+    ],
+    "destination": {
+      "id": "chicago",
+      "name": "Illinois and Wisconsin: Chicago, Oak Park and Milwaukee",
+      "pitch": "Five to seven days of architecture and museums: the Loop and Hyde Park from Chicago, a night in Oak Park for Wright and Hemingway, then the 82-minute Hiawatha train to Milwaukee for Calatrava, the Harley museum and Serbian burek.",
+      "caveat": "Winter is cold and the lakefront windy, the river cruise stops for winter, and Glessner House has no public tours 31 Dec 2026 to 2 Feb 2027. The Art Institute shuts Tuesdays, the Milwaukee Art Museum Mondays and Tuesdays. Put together from a live search, so check anything you're pinning the trip on.",
+      "warmth": 3,
+      "aliases": [
+        "Chicago",
+        "Chi-town",
+        "Chicagoland",
+        "Oak Park",
+        "Oak Park Illinois",
+        "Milwaukee",
+        "MKE",
+        "Illinois",
+        "Wisconsin",
+        "Lake Michigan",
+        "Midwest",
+        "Frank Lloyd Wright"
+      ],
+      "arrival": "fly",
+      "because": {
+        "city": "The Rookery's light court, the Cultural Center's Tiffany dome, the 103rd-floor Skydeck, jazz at the Green Mill until 04:00, and Milwaukee's Third Ward round the Public Market.",
+        "food": "Italian beef at Mr. Beef, meltaway pancakes at Lou Mitchell's, Bib Gourmand mole at Frontera and catfish at Virtue, then burek at Three Brothers and small plates at La Merenda in Milwaukee.",
+        "culture": "The Art Institute's Monet and Van Gogh, SUE at the Field, the Great Fire at the History Museum, Wright's Robie House and his own Home and Studio, Unity Temple, and Calatrava's art museum in Milwaukee.",
+        "exploration": "Forest Ave's Wright houses on foot, the Basilica of St. Josaphat's relic room, the North Point Lighthouse on weekends, and a Lakefront Brewery tour."
+      },
+      "minDays": 5,
+      "paceFit": [
+        "light",
+        "mixed"
+      ],
+      "flightUsd": 420,
+      "hubCityId": "chicago-chicago",
+      "strengths": {
+        "city": 5,
+        "food": 4,
+        "nature": 1,
+        "culture": 5,
+        "adventure": 1,
+        "relaxation": 2,
+        "exploration": 3
+      },
+      "floorPerDayUsd": 140
+    }
+  }
+}

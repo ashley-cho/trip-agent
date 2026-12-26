@@ -1,0 +1,1789 @@
+{
+  "id": "england-north",
+  "name": "Northern England: York, Durham, Keswick, Liverpool, Chester",
+  "provenance": "researched",
+  "places": 78,
+  "cities": 5,
+  "pack": {
+    "cities": [
+      {
+        "id": "england-north-york",
+        "lat": 53.96,
+        "lng": -1.0838,
+        "base": "Bootham, just inside Bootham Bar: a walk to the Minster, Museum Gardens and the station. Rooms are dearest on weekends.",
+        "name": "York",
+        "scale": "walkable",
+        "maxNights": 3,
+        "minNights": 2,
+        "nightlyUsd": 180,
+        "destinationId": "england-north"
+      },
+      {
+        "id": "england-north-durham",
+        "lat": 54.7741,
+        "lng": -1.5771,
+        "base": "Old Elvet, on the peninsula side: a level walk to the river and Saddler Street, since the peninsula itself is steep.",
+        "name": "Durham",
+        "scale": "walkable",
+        "maxNights": 2,
+        "minNights": 1,
+        "nightlyUsd": 140,
+        "transitMode": "train",
+        "destinationId": "england-north",
+        "transitFromHubMin": 55,
+        "transitFromHubUsd": 11
+      },
+      {
+        "id": "england-north-keswick",
+        "lat": 54.6003,
+        "lng": -3.138,
+        "base": "The town centre around Lake Road and St John's Street: the boat landings, the meals and the bus station all on foot.",
+        "name": "Keswick",
+        "scale": "walkable",
+        "maxNights": 3,
+        "minNights": 2,
+        "nightlyUsd": 200,
+        "transitMode": "train",
+        "destinationId": "england-north",
+        "transitFromHubMin": 250,
+        "transitFromHubUsd": 33
+      },
+      {
+        "id": "england-north-liverpool",
+        "lat": 53.4032,
+        "lng": -2.983,
+        "base": "Ropewalks or Hope Street: between the two cathedrals and the Bold Street restaurants.",
+        "name": "Liverpool",
+        "scale": "walkable",
+        "maxNights": 2,
+        "minNights": 1,
+        "nightlyUsd": 170,
+        "transitMode": "train",
+        "destinationId": "england-north",
+        "transitFromHubMin": 130,
+        "transitFromHubUsd": 24
+      },
+      {
+        "id": "england-north-chester",
+        "lat": 53.1904,
+        "lng": -2.89,
+        "base": "Inside the walls near the Rows, where everything is walkable.",
+        "name": "Chester",
+        "scale": "walkable",
+        "maxNights": 2,
+        "minNights": 1,
+        "nightlyUsd": 164,
+        "transitMode": "train",
+        "destinationId": "england-north",
+        "transitFromHubMin": 155,
+        "transitFromHubUsd": 20
+      }
+    ],
+    "places": [
+      {
+        "id": "england-north-yor-minster",
+        "lat": 53.9622,
+        "lng": -1.0821,
+        "kind": "sight",
+        "name": "York Minster",
+        "note": "The cathedral of the northern province. Minster only GBP 20, or 26 with the Central Tower. Allow 2h and be there at 09:30 on a weekday. Sunday sightseeing is 12:45 to 14:30 alone, and it is shut to sightseers on 25 Dec.",
+        "tags": [
+          "church",
+          "history",
+          "architecture"
+        ],
+        "opens": "09:30",
+        "cityId": "england-north-york",
+        "closes": "16:00",
+        "costUsd": 26,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 120,
+        "neighborhood": "Minster quarter"
+      },
+      {
+        "id": "england-north-yor-jorvik",
+        "lat": 53.9575,
+        "lng": -1.0803,
+        "kind": "museum",
+        "name": "JORVIK Viking Centre",
+        "note": "Viking York, on Coppergate. USD 32 is the GBP 25 Pastport (JORVIK, Barley Hall and DIG); no single JORVIK price was seen. 75 min. Last entry 16:30 to 25 Oct, 15:30 in winter, when it shuts at 16:00. Shut 24 to 26 Dec.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "10:00",
+        "cityId": "england-north-york",
+        "closes": "17:00",
+        "costUsd": 32,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Coppergate"
+      },
+      {
+        "id": "england-north-yor-castle-museum",
+        "lat": 53.9556,
+        "lng": -1.0783,
+        "kind": "museum",
+        "name": "York Castle Museum",
+        "note": "Don't miss Kirkgate, the Victorian street recreated here in 1938. GBP 18, ticket valid 12 months; pre-book Saturdays and school holidays. Allow 2h. Opens 11:00 on Mondays. Shut 25 and 26 Dec, 1 Jan and 5 to 7 Jan.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "10:00",
+        "cityId": "england-north-york",
+        "closes": "17:00",
+        "costUsd": 23,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 120,
+        "neighborhood": "by Clifford's Tower"
+      },
+      {
+        "id": "england-north-yor-yorkshire-museum",
+        "lat": 53.9618,
+        "lng": -1.0875,
+        "kind": "museum",
+        "name": "Yorkshire Museum",
+        "note": "Home of the Coppergate Helmet, the Middleham Jewel, the Ryedale and Vale of York hoards and the Ninth Legion inscription. GBP 10, 90 min. Closed Mondays and Tuesdays, and 24 to 29 Dec and 1 Jan.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "10:00",
+        "cityId": "england-north-york",
+        "closes": "17:00",
+        "costUsd": 13,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [
+          1,
+          2
+        ],
+        "durationMin": 90,
+        "neighborhood": "Museum Gardens"
+      },
+      {
+        "id": "england-north-yor-railway-museum",
+        "lat": 53.9598,
+        "lng": -1.0977,
+        "kind": "museum",
+        "name": "National Railway Museum",
+        "note": "Free. Mallard, a Japanese Shinkansen and the royal carriages; Station Hall reopened in 2025. Allow 2.5h. Its open days are unclear (one source says Wednesday to Sunday outside February half-term), so check before you build a Monday or Tuesday on it.",
+        "tags": [
+          "museum"
+        ],
+        "opens": "10:00",
+        "cityId": "england-north-york",
+        "closes": "17:00",
+        "costUsd": 0,
+        "bestTime": "midday",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 150,
+        "neighborhood": "behind the station"
+      },
+      {
+        "id": "england-north-yor-merchant-adventurers",
+        "lat": 53.9579,
+        "lng": -1.0788,
+        "kind": "sight",
+        "name": "Merchant Adventurers' Hall",
+        "note": "A medieval guild hall on Fossgate, GBP 7.50, about 45 min. The ticket page gives no opening times, so hours vary, check before you go.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "england-north-york",
+        "costUsd": 10,
+        "bestTime": "any",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Fossgate"
+      },
+      {
+        "id": "england-north-yor-treasurers-house",
+        "lat": 53.963,
+        "lng": -1.0808,
+        "kind": "sight",
+        "name": "Treasurer's House",
+        "note": "National Trust house behind the Minster, GBP 12 (13 at Christmas), an hour. April to October it is by guided tour, last tour 15:00; self-guided in Nov and Dec with limited winter opening. Opens about 11:00; hours vary, check. Shut 26 Dec.",
+        "tags": [
+          "history"
+        ],
+        "cityId": "england-north-york",
+        "costUsd": 15,
+        "bestTime": "midday",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "behind the Minster"
+      },
+      {
+        "id": "england-north-yor-cliffords-tower",
+        "lat": 53.9558,
+        "lng": -1.0801,
+        "kind": "sight",
+        "name": "Clifford's Tower",
+        "note": "English Heritage tower in the castle area, for the view as much as the history. GBP 10.79 peak online, 8.50 Super Saver off-peak (third-party guide, May 2026). 45 min. 10:00 to 18:00, to 16:00 from November to March.",
+        "tags": [
+          "history",
+          "castle",
+          "viewpoint"
+        ],
+        "opens": "10:00",
+        "cityId": "england-north-york",
+        "closes": "18:00",
+        "costUsd": 14,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Castle area"
+      },
+      {
+        "id": "england-north-yor-shambles",
+        "lat": 53.9594,
+        "lng": -1.0801,
+        "kind": "walk",
+        "name": "The Shambles",
+        "note": "The old butchers' street: many buildings date from about 1350 to 1475, and it had 31 butchers in 1885. Free, 30 min. Go before the shops open, when you see the street rather than the crowd.",
+        "tags": [
+          "history",
+          "architecture",
+          "walk"
+        ],
+        "cityId": "england-north-york",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "city centre"
+      },
+      {
+        "id": "england-north-yor-museum-gardens",
+        "lat": 53.9622,
+        "lng": -1.088,
+        "kind": "outdoor",
+        "name": "Museum Gardens: St Mary's Abbey and Multangular Tower",
+        "note": "Free park holding the ruined church of St Mary's Abbey and the Multangular Tower, the Roman corner tower. 45 min. 09:00 to 18:00, to dusk in winter. Pair it with the Yorkshire Museum in the same gardens.",
+        "tags": [
+          "garden",
+          "history"
+        ],
+        "opens": "09:00",
+        "cityId": "england-north-york",
+        "closes": "18:00",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Museum Gardens"
+      },
+      {
+        "id": "england-north-yor-walls",
+        "lat": 53.9621,
+        "lng": -1.0775,
+        "kind": "walk",
+        "name": "City walls (Monk Bar stretch)",
+        "note": "Free, no ticket. The stretch by Monk Bar, with the Roman wall 20m south-east of the gate. Allow 90 min. Open until dusk, and shut in bad weather.",
+        "tags": [
+          "history",
+          "viewpoint",
+          "walk"
+        ],
+        "cityId": "england-north-york",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "walls, north-east side"
+      },
+      {
+        "id": "england-north-yor-skosh",
+        "lat": 53.9569,
+        "lng": -1.0895,
+        "kind": "meal",
+        "name": "Skosh",
+        "note": "Michelin Bib Gourmand: small sharing plates, order 6 or 7 between two, and book. USD 97 is Harden's figure with 3 courses, half a bottle and service. Closed Sunday, Monday and Tuesday.",
+        "tags": [
+          "food"
+        ],
+        "opens": "12:00",
+        "cityId": "england-north-york",
+        "closes": "22:00",
+        "costUsd": 97,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [
+          0,
+          1,
+          2
+        ],
+        "durationMin": 100,
+        "neighborhood": "98 Micklegate"
+      },
+      {
+        "id": "england-north-yor-mannion",
+        "lat": 53.9612,
+        "lng": -1.0847,
+        "kind": "meal",
+        "name": "Mannion & Co",
+        "note": "Cafe and bistro by the Minster for lunch, Google 4.7 from 1,064 reviews; Harden's puts it at GBP 30 a head. Opens 09:00 Saturday, and stays to 16:00 at weekends.",
+        "tags": [
+          "food",
+          "coffee"
+        ],
+        "opens": "09:30",
+        "cityId": "england-north-york",
+        "closes": "15:30",
+        "costUsd": 38,
+        "bestTime": "midday",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "1 Blake Street"
+      },
+      {
+        "id": "england-north-yor-cafe-no8",
+        "lat": 53.9632,
+        "lng": -1.085,
+        "kind": "meal",
+        "name": "Cafe No.8 Bistro",
+        "note": "Good Food Guide Local Gem, Google 4.8. Evening mains GBP 23.50 to 32; the cost is one mid-range main. Dinner from 17:00, Sunday lunch 12:00 to 16:00. Closed Monday and Tuesday.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "17:00",
+        "cityId": "england-north-york",
+        "closes": "22:00",
+        "costUsd": 36,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [
+          1,
+          2
+        ],
+        "durationMin": 100,
+        "neighborhood": "8 Gillygate"
+      },
+      {
+        "id": "england-north-yor-bettys",
+        "lat": 53.9601,
+        "lng": -1.0842,
+        "kind": "meal",
+        "name": "Bettys Cafe Tea Rooms",
+        "note": "The York tea room, Google 4.6 from 9,214 reviews. Expect a queue, worst at weekends, and prices reviewers call steep: Harden's has it at GBP 48 a head. Opens 08:30 Saturday, and stays to 21:00 Thursday to Saturday.",
+        "tags": [
+          "food",
+          "coffee"
+        ],
+        "opens": "09:00",
+        "cityId": "england-north-york",
+        "closes": "17:30",
+        "costUsd": 61,
+        "bestTime": "afternoon",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "St Helen's Square"
+      },
+      {
+        "id": "england-north-yor-brew-brownie",
+        "lat": 53.961,
+        "lng": -1.0856,
+        "kind": "meal",
+        "name": "Brew & Brownie",
+        "note": "Pancakes and brunch by Museum Gardens, Google 4.7 from 2,405 reviews. The USD 20 is one reviewer's undated breakfast, so treat it as rough. Opens 09:00 at weekends, to 17:00 Saturday.",
+        "tags": [
+          "food",
+          "coffee"
+        ],
+        "opens": "08:30",
+        "cityId": "england-north-york",
+        "closes": "16:30",
+        "costUsd": 20,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "5 Museum Street"
+      },
+      {
+        "id": "england-north-dur-cathedral",
+        "lat": 54.7733,
+        "lng": -1.5764,
+        "kind": "sight",
+        "name": "Durham Cathedral",
+        "note": "UNESCO-listed with the castle. Free, with a GBP 5 donation suggested. Allow 100 min. From 12:00 on Sundays. The central tower is 325 steps; its price and hours were not seen, so check.",
+        "tags": [
+          "church",
+          "history",
+          "architecture"
+        ],
+        "opens": "10:00",
+        "cityId": "england-north-durham",
+        "closes": "16:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 100,
+        "neighborhood": "Peninsula"
+      },
+      {
+        "id": "england-north-dur-castle",
+        "lat": 54.7754,
+        "lng": -1.5757,
+        "kind": "sight",
+        "name": "Durham Castle (guided tour)",
+        "note": "A working college, so you see it on a 50 to 60 min guided tour, GBP 7.50. Tours are released one month ahead and often sell out: book. Self-guided on some July to September dates. Hours vary, check.",
+        "tags": [
+          "castle",
+          "history"
+        ],
+        "cityId": "england-north-durham",
+        "costUsd": 10,
+        "bestTime": "any",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Palace Green"
+      },
+      {
+        "id": "england-north-dur-cathedral-museum",
+        "lat": 54.7737,
+        "lng": -1.5771,
+        "kind": "museum",
+        "name": "Durham Cathedral Museum",
+        "note": "The cathedral treasures and 2,000 years of North East history, in the cloister. GBP 7.50, under 18s free with an adult. 75 min. Last entry 15:30; hours vary, check. Highlights tours on some Saturdays.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "cityId": "england-north-durham",
+        "costUsd": 10,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Cathedral cloister"
+      },
+      {
+        "id": "england-north-dur-oriental",
+        "lat": 54.7638,
+        "lng": -1.5813,
+        "kind": "museum",
+        "name": "Oriental Museum",
+        "note": "Free. The Korea and Silk Roads galleries are shut from November 2026 to 28 January 2027. 75 min. 10:00 to 17:00 on Wednesday, from 12:00 at weekends. Closed Mondays, and 24 Dec to 1 Jan.",
+        "tags": [
+          "museum"
+        ],
+        "opens": "11:00",
+        "cityId": "england-north-durham",
+        "closes": "16:00",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 75,
+        "neighborhood": "Elvet Hill"
+      },
+      {
+        "id": "england-north-dur-beamish",
+        "lat": 54.8818,
+        "lng": -1.6583,
+        "kind": "museum",
+        "name": "Beamish, The Living Museum of the North",
+        "note": "Open-air museum on 350 acres: a 1900s town, a pit village with a drift mine, and trams. GBP 35, and the ticket gives a year of entry. Give it 5 hours. Last admission 1h before closing; hours vary, check.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "cityId": "england-north-durham",
+        "costUsd": 45,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 300,
+        "neighborhood": "13 km north"
+      },
+      {
+        "id": "england-north-dur-finchale",
+        "lat": 54.8181,
+        "lng": -1.5404,
+        "kind": "sight",
+        "name": "Finchale Priory",
+        "note": "Free English Heritage priory ruin on the Wear. 75 min. 10:00 to 17:00, to 16:00 from October to March, though the same page also shows 10 to 4 every day, so check.",
+        "tags": [
+          "history"
+        ],
+        "opens": "10:00",
+        "cityId": "england-north-durham",
+        "closes": "17:00",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "on the Wear, north of the city"
+      },
+      {
+        "id": "england-north-dur-prebends",
+        "lat": 54.7709,
+        "lng": -1.5796,
+        "kind": "walk",
+        "name": "Prebends Bridge walk",
+        "note": "The classic look back up at the cathedral from the riverbank. Free, 45 min. Come in the morning or in late light.",
+        "tags": [
+          "viewpoint",
+          "walk"
+        ],
+        "cityId": "england-north-durham",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "riverbank below the cathedral"
+      },
+      {
+        "id": "england-north-dur-elvet-bridge",
+        "lat": 54.776,
+        "lng": -1.5735,
+        "kind": "walk",
+        "name": "Elvet Bridge",
+        "note": "Grade I bridge into the old city from Old Elvet. Free, 20 min; it is filler, so pair it with the riverside walk to Prebends Bridge.",
+        "tags": [
+          "history",
+          "walk"
+        ],
+        "cityId": "england-north-durham",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 20,
+        "neighborhood": "Old Elvet"
+      },
+      {
+        "id": "england-north-dur-cellar-door",
+        "lat": 54.7758,
+        "lng": -1.5746,
+        "kind": "meal",
+        "name": "The Cellar Door",
+        "note": "On Saddler Street, Google 4.5 from 934 reviews. The USD 41 is a 3-course special quoted in an undated review. Shuts at 18:00 on Sundays.",
+        "tags": [
+          "food"
+        ],
+        "opens": "12:00",
+        "cityId": "england-north-durham",
+        "closes": "21:15",
+        "costUsd": 41,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 100,
+        "neighborhood": "41 Saddler Street"
+      },
+      {
+        "id": "england-north-dur-spaghettata",
+        "lat": 54.7761,
+        "lng": -1.5752,
+        "kind": "meal",
+        "name": "La Spaghettata",
+        "note": "Italian, Google 4.4 from 1,294 reviews; one review paid GBP 55 for two, with two courses and drinks. Dinner from 17:00, plus lunch 11:30 to 14:00 on Friday and Sunday, and from 11:30 on Saturday.",
+        "tags": [
+          "food"
+        ],
+        "opens": "17:00",
+        "cityId": "england-north-durham",
+        "closes": "22:30",
+        "costUsd": 35,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "66 Saddler Street"
+      },
+      {
+        "id": "england-north-dur-coarse",
+        "lat": 54.777,
+        "lng": -1.5802,
+        "kind": "meal",
+        "name": "Coarse",
+        "note": "Modern British, Google 4.9 from 820 reviews; Harden's puts it at GBP 71 a head. Book. Wednesday is dinner from 17:00. Closed Sunday, Monday and Tuesday.",
+        "tags": [
+          "food"
+        ],
+        "opens": "12:00",
+        "cityId": "england-north-durham",
+        "closes": "22:00",
+        "costUsd": 91,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [
+          0,
+          1,
+          2
+        ],
+        "durationMin": 120,
+        "neighborhood": "Reform Place, North Road"
+      },
+      {
+        "id": "england-north-dur-fat-hippo",
+        "lat": 54.7761,
+        "lng": -1.5747,
+        "kind": "meal",
+        "name": "Fat Hippo Durham",
+        "note": "Burgers from a regional chain, Google 4.5 from 3,017 reviews. The USD 20 is one burger, from a review. Open to 22:00 Friday and Saturday.",
+        "tags": [
+          "food"
+        ],
+        "opens": "11:30",
+        "cityId": "england-north-durham",
+        "closes": "21:30",
+        "costUsd": 20,
+        "bestTime": "any",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "36 Saddler Street"
+      },
+      {
+        "id": "england-north-dur-head-of-steam",
+        "lat": 54.7771,
+        "lng": -1.58,
+        "kind": "drink",
+        "name": "The Head of Steam",
+        "note": "Beer pub, Google 4.4 from 1,443 reviews. The USD 13 is one reviewer's pint and looks high, so verify. Weekend closing times were garbled on the source.",
+        "tags": [
+          "nightlife",
+          "local"
+        ],
+        "opens": "12:00",
+        "cityId": "england-north-durham",
+        "closes": "22:00",
+        "costUsd": 13,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "3 North Road"
+      },
+      {
+        "id": "england-north-kes-castlerigg",
+        "lat": 54.6028,
+        "lng": -3.0984,
+        "kind": "sight",
+        "name": "Castlerigg Stone Circle",
+        "note": "A stone circle from about 3200 BC, free and looked after by English Heritage. 45 min. Open dawn to dusk; go early or at sunset, before and after the crowd.",
+        "tags": [
+          "history",
+          "nature"
+        ],
+        "cityId": "england-north-keswick",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "east of Keswick"
+      },
+      {
+        "id": "england-north-kes-museum",
+        "lat": 54.6031,
+        "lng": -3.1329,
+        "kind": "museum",
+        "name": "Keswick Museum & Art Gallery",
+        "note": "The town museum and art gallery. GBP 8.50, ticket valid 12 months. An hour. Last admission 15:30.",
+        "tags": [
+          "museum",
+          "art"
+        ],
+        "opens": "10:00",
+        "cityId": "england-north-keswick",
+        "closes": "16:00",
+        "costUsd": 11,
+        "bestTime": "any",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Station Road"
+      },
+      {
+        "id": "england-north-kes-pencil-museum",
+        "lat": 54.6039,
+        "lng": -3.1419,
+        "kind": "museum",
+        "name": "Derwent Pencil Museum",
+        "note": "The pencil museum, and Keswick's rain option. GBP 6.65, tickets on site, none online. An hour; last entry 16:00. Closed Monday and Tuesday from 2 Nov to 31 Mar, and 24 to 26 Dec and 1 Jan.",
+        "tags": [
+          "museum"
+        ],
+        "opens": "09:30",
+        "cityId": "england-north-keswick",
+        "closes": "17:00",
+        "costUsd": 9,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [
+          1,
+          2
+        ],
+        "durationMin": 60,
+        "neighborhood": "Southey Works, west Keswick"
+      },
+      {
+        "id": "england-north-kes-launch",
+        "lat": 54.5948,
+        "lng": -3.1405,
+        "kind": "experience",
+        "name": "Keswick Launch, Derwentwater round trip",
+        "note": "The 50 min cruise round Derwentwater, GBP 16, or a day ticket; a single to Hawse End for Catbells is GBP 6.95. First sailing 10:30. No sailings in Dec or Jan, limited dates in Nov, Feb and Mar; the summer timetable starts 20 March.",
+        "tags": [
+          "boat",
+          "nature"
+        ],
+        "cityId": "england-north-keswick",
+        "costUsd": 20,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Keswick boat landings"
+      },
+      {
+        "id": "england-north-kes-catbells",
+        "lat": 54.5682,
+        "lng": -3.1707,
+        "kind": "outdoor",
+        "name": "Catbells summit",
+        "note": "The 451m fell over Derwentwater, usually climbed from Hawse End: take the launch there. Free, allow 3.5h. Loose rock on the top, and the parking fills, another reason for the boat.",
+        "tags": [
+          "hike",
+          "viewpoint",
+          "nature"
+        ],
+        "cityId": "england-north-keswick",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 210,
+        "neighborhood": "west side of Derwentwater"
+      },
+      {
+        "id": "england-north-kes-honister",
+        "lat": 54.5113,
+        "lng": -3.1993,
+        "kind": "experience",
+        "name": "Honister Slate Mine tour",
+        "note": "90 min underground at the slate mine, GBP 20, tours at 10:30, 12:30 and 14:30. Book. About 14 km from Keswick, and needs a car or slow buses. Phone ahead in winter. The map point comes from the tourist board; check it against the mine's own site.",
+        "tags": [
+          "history",
+          "adventure"
+        ],
+        "cityId": "england-north-keswick",
+        "costUsd": 26,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 120,
+        "neighborhood": "Honister Pass, Borrowdale"
+      },
+      {
+        "id": "england-north-kes-dove-cottage",
+        "lat": 54.4543,
+        "lng": -3.0164,
+        "kind": "museum",
+        "name": "Wordsworth Grasmere: Dove Cottage and Museum",
+        "note": "Wordsworth's cottage and the museum beside it. GBP 16, 2h; last house entry 15:20. Winter: closed Sunday and Monday, and 24 to 28 Dec and 3 to 19 Jan. Summer may be daily to 17:00, but the tourist board contradicts itself, so check.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "10:00",
+        "cityId": "england-north-keswick",
+        "closes": "16:00",
+        "costUsd": 20,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [
+          0,
+          1
+        ],
+        "durationMin": 120,
+        "neighborhood": "Grasmere, about 18 km south"
+      },
+      {
+        "id": "england-north-kes-wordsworth-house",
+        "lat": 54.6637,
+        "lng": -3.3679,
+        "kind": "sight",
+        "name": "Wordsworth House and Garden, Cockermouth",
+        "note": "Wordsworth's birthplace, National Trust, GBP 6, seen on a guided tour. It opens on selected days, so check the calendar before you drive the 20 km. Allow 90 min.",
+        "tags": [
+          "history",
+          "garden"
+        ],
+        "cityId": "england-north-keswick",
+        "costUsd": 8,
+        "bestTime": "midday",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Cockermouth, about 20 km west"
+      },
+      {
+        "id": "england-north-kes-fellpack",
+        "lat": 54.599,
+        "lng": -3.1375,
+        "kind": "meal",
+        "name": "Fellpack",
+        "note": "On Harden's Keswick list at GBP 64 a head, Google 4.7 from 1,343 reviews. Book for dinner.",
+        "tags": [
+          "food"
+        ],
+        "opens": "12:00",
+        "cityId": "england-north-keswick",
+        "closes": "22:30",
+        "costUsd": 82,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "34 Lake Road"
+      },
+      {
+        "id": "england-north-kes-the-round",
+        "lat": 54.6008,
+        "lng": -3.1374,
+        "kind": "meal",
+        "name": "The Round",
+        "note": "Burgers GBP 12 to 14, fries GBP 4; Google 4.7 from 1,419 reviews. From 12:00 at weekends. Food stops at 21:00, and on Sunday at 18:00, when the bar shuts at 19:00.",
+        "tags": [
+          "food"
+        ],
+        "opens": "15:00",
+        "cityId": "england-north-keswick",
+        "closes": "22:30",
+        "costUsd": 22,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "21 Main Street"
+      },
+      {
+        "id": "england-north-kes-kirkstile",
+        "lat": 54.5762,
+        "lng": -3.33,
+        "kind": "meal",
+        "name": "Kirkstile Inn",
+        "note": "Fell pub with food, on Harden's list at GBP 43 a head. Needs a car; pair it with a Loweswater or Crummock walk. Shut 25 Dec, and to 22:30 on Sundays.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "10:00",
+        "cityId": "england-north-keswick",
+        "closes": "23:00",
+        "costUsd": 55,
+        "bestTime": "midday",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Loweswater, about 15 km west"
+      },
+      {
+        "id": "england-north-kes-mizu",
+        "lat": 54.5597,
+        "lng": -3.1391,
+        "kind": "meal",
+        "name": "Mizu (Lodore Falls)",
+        "note": "Pan-Asian at the Lodore Falls Hotel, on Harden's list at GBP 39 a head. Hours vary, check: none were found, so confirm before you plan a night on it.",
+        "tags": [
+          "food"
+        ],
+        "cityId": "england-north-keswick",
+        "costUsd": 50,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Borrowdale, about 5 km south"
+      },
+      {
+        "id": "england-north-liv-anglican-cathedral",
+        "lat": 53.3974,
+        "lng": -2.9732,
+        "kind": "sight",
+        "name": "Liverpool Cathedral",
+        "note": "The Anglican cathedral. Free, with the Tower Experience GBP 8. Allow 75 min. Sunday worship runs 10:00 to 12:00, so visit after 12:00 that day. Hours vary, check.",
+        "tags": [
+          "church",
+          "architecture"
+        ],
+        "cityId": "england-north-liverpool",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "Hope Street south"
+      },
+      {
+        "id": "england-north-liv-metropolitan",
+        "lat": 53.4047,
+        "lng": -2.9688,
+        "kind": "sight",
+        "name": "Metropolitan Cathedral and Lutyens Crypt",
+        "note": "Free; the Lutyens Crypt is GBP 5, 10:00 to 16:00 Monday to Saturday, not Sunday. An hour. Walk Hope Street to the Anglican cathedral at the other end.",
+        "tags": [
+          "church",
+          "architecture"
+        ],
+        "opens": "07:30",
+        "cityId": "england-north-liverpool",
+        "closes": "18:00",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Hope Street north"
+      },
+      {
+        "id": "england-north-liv-albert-dock",
+        "lat": 53.4,
+        "lng": -2.9911,
+        "kind": "walk",
+        "name": "Royal Albert Dock",
+        "note": "Grade I dock warehouses on the waterfront, free to walk. An hour; pair it with Pier Head. The Maritime Museum and International Slavery Museum here are shut until about 2028.",
+        "tags": [
+          "history",
+          "architecture",
+          "walk"
+        ],
+        "cityId": "england-north-liverpool",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "waterfront"
+      },
+      {
+        "id": "england-north-liv-world-museum",
+        "lat": 53.41,
+        "lng": -2.9817,
+        "kind": "museum",
+        "name": "World Museum",
+        "note": "Free, with the planetarium extra. Egyptian and natural history collections. Allow 2h. 10:00 to 16:00 from 2 Nov 2026. Closed Mondays except school holidays.",
+        "tags": [
+          "museum"
+        ],
+        "opens": "10:00",
+        "cityId": "england-north-liverpool",
+        "closes": "16:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 120,
+        "neighborhood": "William Brown Street"
+      },
+      {
+        "id": "england-north-liv-walker",
+        "lat": 53.41,
+        "lng": -2.9797,
+        "kind": "museum",
+        "name": "Walker Art Gallery",
+        "note": "Free. Go for the Pre-Raphaelites and Dante's Dream. 90 min. Closed Mondays except school holidays.",
+        "tags": [
+          "museum",
+          "art"
+        ],
+        "opens": "10:00",
+        "cityId": "england-north-liverpool",
+        "closes": "16:00",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 90,
+        "neighborhood": "William Brown Street"
+      },
+      {
+        "id": "england-north-liv-museum-of-liverpool",
+        "lat": 53.4031,
+        "lng": -2.9956,
+        "kind": "museum",
+        "name": "Museum of Liverpool",
+        "note": "Free. The city's history, with the steam locomotive Lion. 100 min, and Albert Dock is next door for after. Closed Mondays except school holidays.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "10:00",
+        "cityId": "england-north-liverpool",
+        "closes": "16:00",
+        "costUsd": 0,
+        "bestTime": "midday",
+        "touristy": 3,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 100,
+        "neighborhood": "Pier Head"
+      },
+      {
+        "id": "england-north-liv-western-approaches",
+        "lat": 53.4075,
+        "lng": -2.9931,
+        "kind": "museum",
+        "name": "Western Approaches Museum",
+        "note": "The WWII command bunker for the Battle of the Atlantic. GBP 16.50, 90 min. Last entry 17:00, open every day.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "10:00",
+        "cityId": "england-north-liverpool",
+        "closes": "18:00",
+        "costUsd": 21,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "business district"
+      },
+      {
+        "id": "england-north-liv-beatles-story",
+        "lat": 53.3993,
+        "lng": -2.992,
+        "kind": "museum",
+        "name": "The Beatles Story",
+        "note": "The Beatles exhibition on Albert Dock. GBP 20; buy online with a timeslot, there is no cash at the desk. 100 min. To 18:30 Saturday; last entry 16:15 in winter. Shut 25 and 26 Dec.",
+        "tags": [
+          "museum",
+          "music"
+        ],
+        "opens": "09:00",
+        "cityId": "england-north-liverpool",
+        "closes": "17:30",
+        "costUsd": 26,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 100,
+        "neighborhood": "Royal Albert Dock"
+      },
+      {
+        "id": "england-north-liv-bundobust",
+        "lat": 53.4039,
+        "lng": -2.9795,
+        "kind": "meal",
+        "name": "Bundobust",
+        "note": "Vegetarian Indian street food and craft beer, Google 4.7 from 1,497 reviews; Harden's puts it at GBP 31 a head. To 23:00 Friday and Saturday, 20:00 Sunday.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "12:00",
+        "cityId": "england-north-liverpool",
+        "closes": "22:30",
+        "costUsd": 40,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "17-19 Bold Street"
+      },
+      {
+        "id": "england-north-liv-mowgli",
+        "lat": 53.4028,
+        "lng": -2.9774,
+        "kind": "meal",
+        "name": "Mowgli, Bold Street",
+        "note": "Indian home-style cooking from a small chain, Google 4.6 from 3,608 reviews; Harden's GBP 47 a head. To 22:30 Friday and Saturday, 21:30 Sunday.",
+        "tags": [
+          "food"
+        ],
+        "opens": "11:30",
+        "cityId": "england-north-liverpool",
+        "closes": "22:00",
+        "costUsd": 60,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "69 Bold Street"
+      },
+      {
+        "id": "england-north-liv-manifest",
+        "lat": 53.3968,
+        "lng": -2.9807,
+        "kind": "meal",
+        "name": "Manifest",
+        "note": "In the Baltic, Google 4.9 from 236 reviews; Harden's GBP 44 a head. Book. Shut 14:45 to 17:00 between lunch and dinner. Closed Sunday, Monday and Tuesday.",
+        "tags": [
+          "food"
+        ],
+        "opens": "12:00",
+        "cityId": "england-north-liverpool",
+        "closes": "21:00",
+        "costUsd": 56,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [
+          0,
+          1,
+          2
+        ],
+        "durationMin": 120,
+        "neighborhood": "4a Watkinson Street, Baltic"
+      },
+      {
+        "id": "england-north-liv-lunya",
+        "lat": 53.4035,
+        "lng": -2.9838,
+        "kind": "meal",
+        "name": "Lunya",
+        "note": "Catalan and Spanish deli-restaurant, Google 4.5 from 2,087 reviews; Harden's GBP 75 a head. From 10:00 at weekends; to 21:00 Friday and Saturday, 20:00 Sunday.",
+        "tags": [
+          "food"
+        ],
+        "opens": "12:00",
+        "cityId": "england-north-liverpool",
+        "closes": "20:30",
+        "costUsd": 96,
+        "bestTime": "midday",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "55 Hanover Street"
+      },
+      {
+        "id": "england-north-che-cathedral",
+        "lat": 53.1915,
+        "lng": -2.8891,
+        "kind": "sight",
+        "name": "Chester Cathedral",
+        "note": "General entry is free and the tower and tours are paid, per an aggregator, so check the price on the cathedral's own site. 75 min. Sunday 12:00 to 15:00.",
+        "tags": [
+          "church",
+          "history",
+          "architecture"
+        ],
+        "opens": "10:00",
+        "cityId": "england-north-chester",
+        "closes": "16:00",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 75,
+        "neighborhood": "St Werburgh Street"
+      },
+      {
+        "id": "england-north-che-walls",
+        "lat": 53.1933,
+        "lng": -2.8933,
+        "kind": "walk",
+        "name": "City walls circuit",
+        "note": "The full circuit of Chester's walls, free and no booking. Allow 90 min. Sections close for works, so expect a detour.",
+        "tags": [
+          "history",
+          "viewpoint",
+          "walk"
+        ],
+        "cityId": "england-north-chester",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Morgan's Mount to Northgate"
+      },
+      {
+        "id": "england-north-che-eastgate",
+        "lat": 53.1906,
+        "lng": -2.8875,
+        "kind": "sight",
+        "name": "Eastgate and Eastgate Clock",
+        "note": "The Eastgate archway, with the Eastgate Clock on top of it. Free, 15 min, and you pass it anyway.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "england-north-chester",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 5,
+        "closedDays": [],
+        "durationMin": 15,
+        "neighborhood": "Eastgate"
+      },
+      {
+        "id": "england-north-che-rows",
+        "lat": 53.1886,
+        "lng": -2.8901,
+        "kind": "walk",
+        "name": "The Rows (Three Old Arches, Bridge Street)",
+        "note": "Two-storey medieval galleries of shops; the point is Three Old Arches on Bridge Street. Free, 45 min.",
+        "tags": [
+          "history",
+          "architecture",
+          "shopping"
+        ],
+        "cityId": "england-north-chester",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Bridge Street"
+      },
+      {
+        "id": "england-north-che-amphitheatre",
+        "lat": 53.1892,
+        "lng": -2.8869,
+        "kind": "sight",
+        "name": "Chester Roman Amphitheatre",
+        "note": "The Roman amphitheatre, free and run by English Heritage. 30 min, open in daylight.",
+        "tags": [
+          "history"
+        ],
+        "cityId": "england-north-chester",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Little St John Street"
+      },
+      {
+        "id": "england-north-che-grosvenor",
+        "lat": 53.1873,
+        "lng": -2.8924,
+        "kind": "museum",
+        "name": "Grosvenor Museum",
+        "note": "Free. Roman tombstones and 23 Louise Rayner paintings. 75 min. Sunday 13:00 to 16:00. Closed Mondays and bank holidays (hours from an aggregator dated Jan 2026).",
+        "tags": [
+          "museum",
+          "history",
+          "art"
+        ],
+        "opens": "10:30",
+        "cityId": "england-north-chester",
+        "closes": "17:00",
+        "costUsd": 0,
+        "bestTime": "midday",
+        "touristy": 2,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 75,
+        "neighborhood": "Grosvenor Street"
+      },
+      {
+        "id": "england-north-che-dewa",
+        "lat": 53.1891,
+        "lng": -2.892,
+        "kind": "museum",
+        "name": "Dewa Roman Experience",
+        "note": "A reconstructed Roman street and excavation. GBP 5.95, an hour. From 10:00 on Sunday, and 10:00 to 16:00 in Dec and Jan. Shut 24 to 26 Dec, 31 Dec and 1 Jan.",
+        "tags": [
+          "museum",
+          "history"
+        ],
+        "opens": "09:00",
+        "cityId": "england-north-chester",
+        "closes": "17:00",
+        "costUsd": 8,
+        "bestTime": "any",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Pierpoint Lane, off Bridge Street"
+      },
+      {
+        "id": "england-north-che-agricola",
+        "lat": 53.1851,
+        "lng": -2.8908,
+        "kind": "sight",
+        "name": "Chester Castle: Agricola Tower",
+        "note": "Free, run by volunteers at weekends, 1 April to 31 October; shut November to March, and it may close unannounced. 30 min.",
+        "tags": [
+          "castle",
+          "history"
+        ],
+        "opens": "11:00",
+        "cityId": "england-north-chester",
+        "closes": "15:00",
+        "costUsd": 0,
+        "bestTime": "midday",
+        "touristy": 2,
+        "closedDays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "durationMin": 30,
+        "neighborhood": "Castle"
+      },
+      {
+        "id": "england-north-che-porta",
+        "lat": 53.1937,
+        "lng": -2.8932,
+        "kind": "meal",
+        "name": "Porta",
+        "note": "Tapas, Google 4.7 from 1,103 reviews; Harden's GBP 57 a head. To 21:00 Sunday. Closed Mondays.",
+        "tags": [
+          "food"
+        ],
+        "opens": "12:00",
+        "cityId": "england-north-chester",
+        "closes": "22:30",
+        "costUsd": 73,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [
+          1
+        ],
+        "durationMin": 90,
+        "neighborhood": "140 Northgate Street"
+      },
+      {
+        "id": "england-north-che-upstairs-grill",
+        "lat": 53.1898,
+        "lng": -2.8948,
+        "kind": "meal",
+        "name": "Upstairs at the Grill",
+        "note": "Steakhouse, Google 4.7 from 1,301 reviews; Harden's puts it at GBP 58 a head. 12:00 to 22:30 every day.",
+        "tags": [
+          "food"
+        ],
+        "opens": "12:00",
+        "cityId": "england-north-chester",
+        "closes": "22:30",
+        "costUsd": 74,
+        "bestTime": "evening",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 100,
+        "neighborhood": "70 Watergate Street"
+      },
+      {
+        "id": "england-north-che-sticky-walnut",
+        "lat": 53.1991,
+        "lng": -2.8753,
+        "kind": "meal",
+        "name": "Sticky Walnut",
+        "note": "Neighbourhood bistro in Hoole, Google 4.7 from 775 reviews; Harden's GBP 68 a head. Book. Lunch to 14:30, dinner from 17:00, Sunday to 17:00. Closed Monday and Tuesday.",
+        "tags": [
+          "food",
+          "local"
+        ],
+        "opens": "12:00",
+        "cityId": "england-north-chester",
+        "closes": "21:00",
+        "costUsd": 87,
+        "bestTime": "evening",
+        "touristy": 2,
+        "closedDays": [
+          1,
+          2
+        ],
+        "durationMin": 100,
+        "neighborhood": "11 Charles Street, Hoole"
+      },
+      {
+        "id": "england-north-che-architect",
+        "lat": 53.1876,
+        "lng": -2.8949,
+        "kind": "meal",
+        "name": "The Architect",
+        "note": "Pub-restaurant, Google 4.5 from 3,643 reviews; Harden's GBP 55 a head. To 23:30 Friday and Saturday, 22:30 Sunday.",
+        "tags": [
+          "food"
+        ],
+        "opens": "12:00",
+        "cityId": "england-north-chester",
+        "closes": "23:00",
+        "costUsd": 70,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "54 Nicholas Street"
+      },
+      {
+        "id": "england-north-dur-crook-hall",
+        "lat": 54.7826,
+        "lng": -1.5752,
+        "kind": "sight",
+        "name": "Crook Hall and Gardens",
+        "note": "National Trust medieval hall with gardens looking to the cathedral. Find the maze. Adults GBP 10, or GBP 11 with Gift Aid. Last entry is an hour before closing. Check the Trust's calendar for open days.",
+        "tags": [
+          "garden",
+          "history",
+          "architecture"
+        ],
+        "cityId": "england-north-durham",
+        "costUsd": 13,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 90,
+        "neighborhood": "Riverside, north of the peninsula"
+      },
+      {
+        "id": "england-north-dur-st-oswald",
+        "lat": 54.7714,
+        "lng": -1.5727,
+        "kind": "sight",
+        "name": "St Oswald's Church",
+        "note": "Parish church with late 12th-century origins, rebuilt in 1834. Look at the west window, Morris and Co glass with panels by Ford Madox Brown. No entry charge seen. Opening times not seen, so check before going.",
+        "tags": [
+          "church",
+          "history",
+          "art"
+        ],
+        "cityId": "england-north-durham",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 1,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Church Street, Elvet"
+      },
+      {
+        "id": "england-north-dur-st-giles",
+        "lat": 54.778,
+        "lng": -1.5602,
+        "kind": "sight",
+        "name": "St Giles Church",
+        "note": "Founded in 1112 as a hospital chapel. The north wall is from that first building. See the wooden effigy of John Heath, died 1591. No entry charge seen. Opening times not seen, so check before the uphill walk.",
+        "tags": [
+          "church",
+          "history"
+        ],
+        "cityId": "england-north-durham",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 1,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Gilesgate"
+      },
+      {
+        "id": "england-north-kes-friars-crag",
+        "lat": 54.5923,
+        "lng": -3.1407,
+        "kind": "sight",
+        "name": "Friar's Crag",
+        "note": "A short, easy path from the boat landings to a point over Derwentwater. Ruskin rated the view among the finest in Europe. National Trust land, free and open at all times. Go late in the day.",
+        "tags": [
+          "viewpoint",
+          "nature",
+          "walk",
+          "history"
+        ],
+        "cityId": "england-north-keswick",
+        "costUsd": 0,
+        "bestTime": "evening",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Derwentwater shore"
+      },
+      {
+        "id": "england-north-kes-crosthwaite",
+        "lat": 54.6083,
+        "lng": -3.1512,
+        "kind": "sight",
+        "name": "Crosthwaite Church (St Kentigern)",
+        "note": "Keswick's old parish church. The poet Robert Southey is buried in the churchyard and has a monument inside. Look for the Tudor consecration crosses. No entry charge seen. Check opening times.",
+        "tags": [
+          "church",
+          "history"
+        ],
+        "cityId": "england-north-keswick",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 40,
+        "neighborhood": "Great Crosthwaite"
+      },
+      {
+        "id": "england-north-kes-ashness-bridge",
+        "lat": 54.5672,
+        "lng": -3.1301,
+        "kind": "sight",
+        "name": "Ashness Bridge",
+        "note": "Narrow humped packhorse bridge of slate, 18th century, on the Borrowdale side of Derwentwater. Free. Walk to it from Keswick via Walla Crag on the National Trust trail, or drive. Go early.",
+        "tags": [
+          "history",
+          "nature",
+          "viewpoint"
+        ],
+        "cityId": "england-north-keswick",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "Borrowdale"
+      },
+      {
+        "id": "england-north-kes-moot-hall",
+        "lat": 54.6006,
+        "lng": -3.1372,
+        "kind": "sight",
+        "name": "Moot Hall",
+        "note": "The 1813 hall with a clock tower in the middle of Market Place. See it from outside, free. The tourist office inside closed in January 2026 and the building was unused in May, so check what is there now.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "england-north-keswick",
+        "costUsd": 0,
+        "bestTime": "any",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 15,
+        "neighborhood": "Market Place"
+      },
+      {
+        "id": "england-north-liv-st-georges-hall",
+        "lat": 53.4086,
+        "lng": -2.9801,
+        "kind": "sight",
+        "name": "St George's Hall",
+        "note": "Neoclassical hall built 1841 to 1854, across from Lime Street station. Harvey Lonsdale Elmes won the design contest; Cockerell finished much of the inside. Guided tours are offered. Check the price and opening days.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "england-north-liverpool",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "St George's Place"
+      },
+      {
+        "id": "england-north-liv-liver-building",
+        "lat": 53.4058,
+        "lng": -2.9958,
+        "kind": "sight",
+        "name": "Royal Liver Building 360 tower tour",
+        "note": "Tour up the west clock tower of the 1911 waterfront building, under one of the two copper Liver birds. Adults GBP 16, no under-5s. Book online; peak tours can sell out. Online booking adds GBP 1.75.",
+        "tags": [
+          "history",
+          "architecture",
+          "viewpoint",
+          "iconic"
+        ],
+        "cityId": "england-north-liverpool",
+        "costUsd": 20,
+        "bestTime": "afternoon",
+        "touristy": 4,
+        "closedDays": [],
+        "durationMin": 60,
+        "neighborhood": "Pier Head"
+      },
+      {
+        "id": "england-north-liv-speke-hall",
+        "lat": 53.3365,
+        "lng": -2.8735,
+        "kind": "sight",
+        "name": "Speke Hall",
+        "note": "Tudor house with a priest hole and William Morris wallpaper. House and grounds GBP 18, grounds GBP 13. In 2026 the house opened Wed to Sun, 12:30 to 17:00, March to 1 November. Gardens open daily. Check dates.",
+        "tags": [
+          "history",
+          "architecture",
+          "garden"
+        ],
+        "cityId": "england-north-liverpool",
+        "costUsd": 23,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 150,
+        "neighborhood": "Speke, southeast of the centre"
+      },
+      {
+        "id": "england-north-che-st-john",
+        "lat": 53.189,
+        "lng": -2.8856,
+        "kind": "sight",
+        "name": "St John the Baptist's Church and ruins",
+        "note": "Chester's cathedral for a time from 1075. Walk round to the east end for the ruined Norman choir and chapels. No entry charge seen. Check opening times with the church.",
+        "tags": [
+          "church",
+          "history",
+          "architecture"
+        ],
+        "cityId": "england-north-chester",
+        "costUsd": 0,
+        "bestTime": "morning",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "Vicars Lane"
+      },
+      {
+        "id": "england-north-che-water-tower",
+        "lat": 53.1925,
+        "lng": -2.8994,
+        "kind": "sight",
+        "name": "Water Tower and Bonewaldesthorne's Tower",
+        "note": "Built in the 1320s out in the River Dee to guard the port; the river has since moved away. See it from the walls, free. The Sick to Death medical museum has used the tower since 2016; check its hours and price.",
+        "tags": [
+          "history",
+          "architecture"
+        ],
+        "cityId": "england-north-chester",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 2,
+        "closedDays": [],
+        "durationMin": 30,
+        "neighborhood": "City walls, northwest corner"
+      },
+      {
+        "id": "england-north-che-grosvenor-park",
+        "lat": 53.1905,
+        "lng": -2.8815,
+        "kind": "sight",
+        "name": "Grosvenor Park",
+        "note": "Victorian park opened in 1867, designed by Edward Kemp. See the relocated medieval arches and John Douglas's lodge, now a cafe. Entry is free. Open 8:00 to 18:00 in winter, to 20:00 from May.",
+        "tags": [
+          "garden",
+          "history"
+        ],
+        "opens": "08:00",
+        "cityId": "england-north-chester",
+        "closes": "18:00",
+        "costUsd": 0,
+        "bestTime": "afternoon",
+        "touristy": 3,
+        "closedDays": [],
+        "durationMin": 45,
+        "neighborhood": "East of the centre, above the Dee"
+      }
+    ],
+    "outings": [],
+    "sources": [
+      "https://yorkminster.org/visit/plan-your-visit/",
+      "https://www.yorkcastlemuseum.org.uk/your-visit/tickets/",
+      "https://www.yorkshiremuseum.org.uk/your-visit/tickets/",
+      "https://www.barleyhall.co.uk/visit/opening-hours-prices/",
+      "https://www.nationaltrust.org.uk/visit/yorkshire/treasurers-house-york",
+      "https://guide.michelin.com/en/york-region/york/restaurant/skosh",
+      "https://www.thisisdurham.com/things-to-do/durham-cathedral-p23081",
+      "https://dur.ac.uk/things-to-do/venues/durham-castle/visit/tickets-and-times/",
+      "https://dur.ac.uk/things-to-do/venues/oriental-museum/visit/tickets-and-times/",
+      "https://english-heritage.org.uk/visit/places/castlerigg-stone-circle",
+      "https://keswick-launch.co.uk/cruises/fares/",
+      "https://wordsworth.org.uk/?p=6044",
+      "https://www.hardens.com/restaurants/Keswick/",
+      "https://liverpoolcathedral.org.uk/plan-your-visit",
+      "https://www.liverpooltourism.org/museums-galleries/",
+      "https://www.beatlesstory.com/plan-your-visit/prices/",
+      "https://hardens.com/restaurants/liverpool",
+      "https://www.visit-chester.co.uk/things-to-do/chester-attractions/dewa-roman-experience/",
+      "https://www.hardens.com/restaurants/chester",
+      "https://liverpoolexpress.co.uk/planning-approved-for-museums-redevelopment/",
+      "https://www.nationaltrust.org.uk/visit/north-east/crook-hall-gardens",
+      "https://britishlistedbuildings.co.uk/101120678-church-of-st-oswald-city-of-durham",
+      "https://britishlistedbuildings.co.uk/101159991-church-of-st-giles-city-of-durham",
+      "https://www.waymarking.com/waymarks/WM12QER_Friars_Crag_Keswick_Cumbria_UK",
+      "https://en.wikipedia.org/wiki/St_Kentigern%27s_Church,_Crosthwaite",
+      "https://britishlistedbuildings.co.uk/101327118-church-of-st-kentigern-keswick/maps",
+      "https://britishlistedbuildings.co.uk/101106307-ashness-bridge-borrowdale",
+      "https://www.nationaltrust.org.uk/visit/lake-district/borrowdale-and-derwent-water/walla-crag-to-ashness-bridge-walk",
+      "https://en.wikipedia.org/wiki/Moot_Hall,_Keswick",
+      "https://en.wikipedia.org/wiki/St_George%27s_Hall,_Liverpool",
+      "https://en.wikipedia.org/wiki/Liver_Building",
+      "https://rlb360.com/times-prices/",
+      "https://www.nationaltrust.org.uk/visit/liverpool-lancashire/speke-hall",
+      "https://en.wikipedia.org/wiki/St_John_the_Baptist%27s_Church,_Chester",
+      "https://www.cheshirewestandchester.gov.uk/news/st-johns-ruins-re-opened",
+      "https://en.wikipedia.org/wiki/Water_Tower,_Chester",
+      "https://en.wikipedia.org/wiki/Grosvenor_Park,_Chester",
+      "https://www.cheshirewestandchester.gov.uk/residents/leisure-parks-and-events/parks-and-open-spaces/parks-and-green-spaces-chester/grosvenor-park",
+      "https://www.yha.org.uk/experience/grosvenor-park",
+      "sights-v2 2026-12-25 (Google Maps categories, official sites, English Heritage, National Trust; per-bed sights/museums counts)"
+    ],
+    "destination": {
+      "id": "england-north",
+      "name": "Northern England: York, Durham, Keswick, Liverpool, Chester",
+      "pitch": "Two cathedral cities, a lake town and two walkable cities, joined by train: the Minster and walls in York, Durham's peninsula, Catbells from Keswick, Liverpool's waterfront, Chester's Rows. Seven nights at the least, ten is better.",
+      "caveat": "Keswick has no railway: train to Penrith, then an X4 or X5 bus. Honister, Grasmere and Kirkstile need a car. Winter means short hours, Monday closures and no lake boats in Dec and Jan. Liverpool's Maritime and Slavery museums are shut to about 2028, so check anything you're pinning the trip on.",
+      "warmth": 2,
+      "aliases": [
+        "Northern England",
+        "North of England",
+        "York",
+        "Durham",
+        "Keswick",
+        "Lake District",
+        "Lakes",
+        "Cumbria",
+        "Derwentwater",
+        "Liverpool",
+        "Chester",
+        "Yorkshire"
+      ],
+      "arrival": "fly",
+      "because": {
+        "city": "York and Chester inside their walls, Liverpool's Albert Dock and Bold Street, Durham's Saddler Street below the peninsula; every base walkable from the station.",
+        "food": "Skosh's Bib Gourmand small plates on Micklegate, tea at Bettys, Coarse in Durham, Bundobust and Manifest in Liverpool, tapas at Porta in Chester.",
+        "nature": "Derwentwater by launch, Catbells at 451m from Hawse End, and Castlerigg's stone circle from about 3200 BC at sunset, all within a few kilometres of Keswick.",
+        "culture": "York Minster, the Coppergate Helmet in the Yorkshire Museum, Durham's cathedral and castle, Dove Cottage in Grasmere, and four free museums in Liverpool, from the Walker's Pre-Raphaelites to the locomotive Lion."
+      },
+      "minDays": 7,
+      "paceFit": [
+        "light",
+        "mixed"
+      ],
+      "flightUsd": 750,
+      "hubCityId": "england-north-york",
+      "strengths": {
+        "city": 3,
+        "food": 3,
+        "nature": 3,
+        "culture": 5,
+        "adventure": 2,
+        "relaxation": 2,
+        "exploration": 3
+      },
+      "floorPerDayUsd": 160
+    }
+  }
+}
